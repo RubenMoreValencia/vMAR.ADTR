@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use the vMAR.ADTR C23 implementation in research, please cite this software and its ADTR-DSNeuralRNAS theoretical source."
+title: "vMAR.ADTR: Transformational-Referential Dynamic Learning"
+type: software
+authors:
+  - family-names: More Valencia
+    given-names: Rubén Alexander
+version: 0.3.0
+license: MIT
