@@ -1,0 +1,14 @@
+Internal ctest changing into directory: /Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.ADTR/build-vmar-adtr
+Test project /Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.ADTR/build-vmar-adtr
+    Start 1: adtr_f2_contracts
+1/4 Test #1: adtr_f2_contracts ................   Passed    0.40 sec
+    Start 2: adtr_f3_dynamics
+2/4 Test #2: adtr_f3_dynamics .................   Passed    0.32 sec
+    Start 3: adtr_f2_shared
+3/4 Test #3: adtr_f2_shared ...................   Passed    0.70 sec
+    Start 4: adtr_f3_shared
+4/4 Test #4: adtr_f3_shared ...................   Passed    0.34 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   1.77 sec

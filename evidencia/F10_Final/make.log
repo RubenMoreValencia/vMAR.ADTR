@@ -1,0 +1,28 @@
+mkdir -p build
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/model.c -o build/model.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/transformations.c -o build/transformations.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/metrics.c -o build/metrics.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/graph.c -o build/graph.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/dynamics.c -o build/dynamics.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/ffi.c -o build/ffi.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/maturity.c -o build/maturity.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/maturity_science.c -o build/maturity_science.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/trajectory.c -o build/trajectory.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/trajectory_sha256.c -o build/trajectory_sha256.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/trajectory_archive.c -o build/trajectory_archive.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/relational_network.c -o build/relational_network.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/network_science.c -o build/network_science.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/engine_observation.c -o build/engine_observation.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/engine_observation_v2.c -o build/engine_observation_v2.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/consumer.c -o build/consumer.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -fPIC -shared src/model.c src/transformations.c src/metrics.c src/graph.c src/dynamics.c src/ffi.c src/maturity.c src/maturity_science.c src/trajectory.c src/trajectory_sha256.c src/trajectory_archive.c src/relational_network.c src/network_science.c src/engine_observation.c src/engine_observation_v2.c src/consumer.c  -lm -o build/libvmar_adtr.so
+ar rcs build/libvmar_adtr.a build/model.o build/transformations.o build/metrics.o build/graph.o build/dynamics.o build/ffi.o build/maturity.o build/maturity_science.o build/trajectory.o build/trajectory_sha256.o build/trajectory_archive.o build/relational_network.o build/network_science.o build/engine_observation.o build/engine_observation_v2.o build/consumer.o
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror tests/test_adtr.c build/libvmar_adtr.a  -lm -o build/test_adtr
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror tests/test_dynamics.c build/libvmar_adtr.a  -lm -o build/test_dynamics
+clang -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror tests/test_ffi.c build/libvmar_adtr.a  -lm -o build/test_ffi
+./build/test_adtr
+test_adtr PASS
+./build/test_dynamics
+test_dynamics PASS
+./build/test_ffi
+test_ffi PASS

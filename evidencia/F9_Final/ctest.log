@@ -1,0 +1,50 @@
+Internal ctest changing into directory: /tmp/f9build
+Test project /tmp/f9build
+      Start  1: adtr_f2_contracts
+ 1/22 Test  #1: adtr_f2_contracts ................   Passed    0.00 sec
+      Start  2: adtr_f3_dynamics
+ 2/22 Test  #2: adtr_f3_dynamics .................   Passed    0.00 sec
+      Start  3: adtr_f4_ffi
+ 3/22 Test  #3: adtr_f4_ffi ......................   Passed    0.00 sec
+      Start  4: adtr_f2_shared
+ 4/22 Test  #4: adtr_f2_shared ...................   Passed    0.00 sec
+      Start  5: adtr_f3_shared
+ 5/22 Test  #5: adtr_f3_shared ...................   Passed    0.00 sec
+      Start  6: adtr_f4_ffi_shared
+ 6/22 Test  #6: adtr_f4_ffi_shared ...............   Passed    0.00 sec
+      Start  7: adtr_f6_maturity
+ 7/22 Test  #7: adtr_f6_maturity .................   Passed    0.00 sec
+      Start  8: adtr_f6_maturity_shared
+ 8/22 Test  #8: adtr_f6_maturity_shared ..........   Passed    0.00 sec
+      Start  9: adtr_f6_science
+ 9/22 Test  #9: adtr_f6_science ..................   Passed    0.00 sec
+      Start 10: adtr_f6_science_shared
+10/22 Test #10: adtr_f6_science_shared ...........   Passed    0.00 sec
+      Start 11: adtr_f7_trajectory
+11/22 Test #11: adtr_f7_trajectory ...............   Passed    0.00 sec
+      Start 12: adtr_f7_trajectory_shared
+12/22 Test #12: adtr_f7_trajectory_shared ........   Passed    0.00 sec
+      Start 13: adtr_f7_archive
+13/22 Test #13: adtr_f7_archive ..................   Passed    0.00 sec
+      Start 14: adtr_f7_archive_shared
+14/22 Test #14: adtr_f7_archive_shared ...........   Passed    0.00 sec
+      Start 15: adtr_f8_network
+15/22 Test #15: adtr_f8_network ..................   Passed    0.01 sec
+      Start 16: adtr_f8_network_shared
+16/22 Test #16: adtr_f8_network_shared ...........   Passed    0.01 sec
+      Start 17: adtr_f8_final
+17/22 Test #17: adtr_f8_final ....................   Passed    0.03 sec
+      Start 18: adtr_f8_final_shared
+18/22 Test #18: adtr_f8_final_shared .............   Passed    0.05 sec
+      Start 19: adtr_f9_observation_static
+19/22 Test #19: adtr_f9_observation_static .......   Passed    0.00 sec
+      Start 20: adtr_f9_observation_shared
+20/22 Test #20: adtr_f9_observation_shared .......   Passed    0.00 sec
+      Start 21: adtr_f9_final_static
+21/22 Test #21: adtr_f9_final_static .............   Passed    0.00 sec
+      Start 22: adtr_f9_final_shared
+22/22 Test #22: adtr_f9_final_shared .............   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 22
+
+Total Test time (real) =   0.13 sec

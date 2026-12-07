@@ -1,0 +1,53 @@
+{
+  "distribution": "1.0.0",
+  "native_kernel": "0.3.0",
+  "ffi_abi": "1.0",
+  "soname_major": 0,
+  "baseline_files": 541,
+  "baseline_identical": 531,
+  "baseline_modified": [
+    ".gitignore",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "CMakeLists.txt",
+    "Makefile",
+    "README.es.md",
+    "README.md",
+    "docs/PUBLISHING.md",
+    "python/README.md",
+    "python/pyproject.toml"
+  ],
+  "release_run": "linux-release-100",
+  "native_release_ctest": {
+    "passed": 24,
+    "total": 24
+  },
+  "native_asan_ubsan_ctest": {
+    "passed": 24,
+    "total": 24
+  },
+  "python_unittest": {
+    "passed": 13,
+    "skipped": 2,
+    "errors": 0,
+    "total": 15
+  },
+  "version_gates": {
+    "passed": 6,
+    "total": 6
+  },
+  "native_symbols_preserved": 94,
+  "installed_cmake_consumers": 3,
+  "make_shared_symbol_parity": 94,
+  "wheel_installed": "vmar-adtr 1.0.0",
+  "native_regression_f2_f5": 1016,
+  "f9_final_python_mathematical_checks": 1401,
+  "f9_final_recovery_metadata_checks": 3477,
+  "f9_final_ecosystem_fields": 18,
+  "r_new_linux": "NOT RUN: Rscript unavailable",
+  "r_baseline_macOS": "Researcher-reported HF1 PASS: 1332 numeric fields, 411 records, 198 relations, 18 ecosystem fields",
+  "optional_python_integration": "2 skipped; missing ML/RL packages in Linux",
+  "visual_engine": "not integrated",
+  "remote_publication": "not performed",
+  "ci_remote": "not executed"
+}

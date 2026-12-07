@@ -1,0 +1,11 @@
+{
+  "product": "vMAR.ADTR",
+  "distribution_version": "1.0.0",
+  "native_kernel_version": "0.3.0",
+  "ffi_abi": "1.0",
+  "native_soversion": 0,
+  "python_package_version": "1.0.0",
+  "scientific_consumer": "scientific_consumer_v1",
+  "observation_contract": "engine_observation_v2",
+  "status": "source distribution prepared for stable release; remote publication not performed"
+}

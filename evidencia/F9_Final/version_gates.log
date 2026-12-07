@@ -1,0 +1,4 @@
+Observed: strict_replay_v1 rejected the comment-only variant before creating its run directory (test proceeded to versioned run).
+Observed: versioned_experiment_v1 completed protocol_pass for the comment-only Prototypes fixture; receipt independently verified.
+contract_compatible_v1 execution interrupted by tool time limit; NOT approved in this run.
+Full version gate script (including negative numerical variant, missing source, duplicate run id) remains for local execution.

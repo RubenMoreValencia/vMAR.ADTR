@@ -1,0 +1,16 @@
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/model.c -o build/model.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/transformations.c -o build/transformations.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/metrics.c -o build/metrics.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/graph.c -o build/graph.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/dynamics.c -o build/dynamics.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/ffi.c -o build/ffi.o
+ar rcs build/libvmar_adtr.a build/model.o build/transformations.o build/metrics.o build/graph.o build/dynamics.o build/ffi.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror tests/test_adtr.c build/libvmar_adtr.a  -lm -o build/test_adtr
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror tests/test_dynamics.c build/libvmar_adtr.a  -lm -o build/test_dynamics
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror tests/test_ffi.c build/libvmar_adtr.a  -lm -o build/test_ffi
+./build/test_adtr
+test_adtr PASS
+./build/test_dynamics
+test_dynamics PASS
+./build/test_ffi
+test_ffi PASS

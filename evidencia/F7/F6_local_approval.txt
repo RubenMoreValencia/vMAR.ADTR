@@ -1,0 +1,1 @@
+Researcher reported macOS final CTest 10/10 PASS, total 2.53 s; earlier reported R-C23 70 indicators, scientific 12 scenarios and historical F2-F5 1016 comparisons. User explicitly approved closing F6. These are supplied console results, not execution in this Linux session.

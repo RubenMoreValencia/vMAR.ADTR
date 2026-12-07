@@ -1,0 +1,1 @@
+Researcher-reported F8 macOS acceptance: CTest 16/16, 4.86 s; historical F2-F5 1016/1016; F6 70 + 12; F7 72, SHA 15, F7-Final 152 fields, 10 invalid archives; F8 R and Python 5 scenarios, 110 fields. This is a transcription of provided console evidence, not independently collected local files.

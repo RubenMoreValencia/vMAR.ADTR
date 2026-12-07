@@ -1,0 +1,3 @@
+F7-Final trace/maturity independent Python: 152/152 PASS (8 scenarios)
+F7-Final canonical binary: complete byte-for-byte PASS
+F7-Final malformed/corrupt archive rejection: 10/10 PASS

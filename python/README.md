@@ -1,4 +1,8 @@
-# vmar-adtr (Python consumer of the C23 library)
+# vmar-adtr 1.0.0 — Python scientific consumer
+
+The 1.0.0 source distribution and Python package retain native kernel 0.3.0 and FFI ABI 1.0. The wheel contains Python source only; install the native C23 library and `adtr_inspect` separately via CMake. `ScientificConsumer` reads native scientific archives and networks through the CLI. Existing `ctypes` and optional ML/RL adapters remain available. See the repository `docs/API_PYTHON.md` for the current installation and usage guide.
+
+## Historical interface documentation
 
 This is a **thin, native ctypes consumer** of `vMAR.ADTR` 0.3.0. All scientific
 calculations run in compiled C23; Python provides input validation, lifetime

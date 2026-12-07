@@ -1,0 +1,7 @@
+generalized_trajectory_v1: same point, explicit precedence=1, integrity=2
+profile	generalized_trajectory_v1
+record	0	0	0	0	2	2	0	s0	example	prototype-1	dataset-1	run-1	observed	vector	input	measure	numeric		two_features	dimensionless	synthetic	example	sample.bin	controlled demonstration	af2bdbe1aa9b6ec1e2ade1d694f41fc71a831d0268e9891562113d8a62add1bf
+value	0	0	0.20000000000000001
+value	0	1	0.80000000000000004
+record	1	3	5	0	1	0	1	s1	example	prototype-1	dataset-1	run-1	learned	vector	reference	classify	numeric	role_change	two_features	dimensionless	synthetic	example	sample.bin	controlled demonstration	af2bdbe1aa9b6ec1e2ade1d694f41fc71a831d0268e9891562113d8a62add1bf
+edge	s0	s1

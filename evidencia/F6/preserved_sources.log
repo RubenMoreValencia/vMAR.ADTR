@@ -1,0 +1,10 @@
+src/model.c
+src/transformations.c
+src/graph.c
+src/ffi.c
+src/metrics.c
+src/dynamics.c
+include/vmar_adtr/dynamics.h
+include/vmar_adtr/ffi.h
+include/vmar_adtr/adtr.h
+PASS: byte identical

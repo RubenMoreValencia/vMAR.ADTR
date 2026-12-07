@@ -1,0 +1,5 @@
+Base F7 ZIP SHA256: 75ea7835cdf0d67cf5c2ed1696bd462fc0047d983a884efdd2b1a71be48e29c5
+Original files preserved byte-for-byte: 181/186
+Protected historical source/header/test files unchanged: 27
+Only changed prior files: CHANGELOG.md, CMakeLists.txt, Makefile, README.es.md, README.md
+No existing source, header, test, example, reference or historical evidence file modified.

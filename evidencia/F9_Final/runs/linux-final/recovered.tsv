@@ -1,0 +1,250 @@
+profile	generalized_trajectory_v1
+record	0	0	0	0	2	1	0	vMAR:decay:state:0	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:0	captured producer observation; not scientific validation	bc735328f2ea28b8cdb5e6c97b8ba147fd3b160e24b5e17edaa6c19d6b829197
+value	0	0	1
+record	1	0	0	0.10000000000000001	2	1	1	vMAR:decay:state:1	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:1	captured producer observation; not scientific validation	5ddbff3849744dd8a4baa0eafee9491df3de4251c0e6b1e18e809287639cd4dc
+value	1	0	0.90483749999999996
+edge	vMAR:decay:state:0	vMAR:decay:state:1
+record	2	0	0	0.20000000000000001	2	1	1	vMAR:decay:state:2	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:2	captured producer observation; not scientific validation	070de6a8c97db3617a388be1de55980ceaebacafc8ceb079087fad6df36401fd
+value	2	0	0.81873090140624993
+edge	vMAR:decay:state:1	vMAR:decay:state:2
+record	3	0	0	0.30000000000000004	2	1	1	vMAR:decay:state:3	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:3	captured producer observation; not scientific validation	376808e52d255f860ae4326e8633929f3e0864184d966454e29c4629d62e9ae7
+value	3	0	0.74081842200117765
+edge	vMAR:decay:state:2	vMAR:decay:state:3
+record	4	0	0	0.40000000000000002	2	1	1	vMAR:decay:state:4	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:4	captured producer observation; not scientific validation	bcf1f41cf74dce76aa6c1e20b0142962ae5aef353828b11bc6d905755d99b327
+value	4	0	0.67032028891749063
+edge	vMAR:decay:state:3	vMAR:decay:state:4
+record	5	0	0	0.5	2	1	1	vMAR:decay:state:5	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:5	captured producer observation; not scientific validation	13ba6cc7999a1998d57658ed75b7ee3c01d99414c9f908e15833ad8086befdc5
+value	5	0	0.60653093442337991
+edge	vMAR:decay:state:4	vMAR:decay:state:5
+record	6	0	0	0.60000000000000009	2	1	1	vMAR:decay:state:6	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:6	captured producer observation; not scientific validation	8caacadc911ac70c00143e3b31fa47db09ef18dc81b9b323fc7a87416d082c0a
+value	6	0	0.54881193437631504
+edge	vMAR:decay:state:5	vMAR:decay:state:6
+record	7	0	0	0.70000000000000007	2	1	1	vMAR:decay:state:7	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:7	captured producer observation; not scientific validation	2f3e4d893c11e21a6d9f13b85c254cb3070853073d13b5581c3d4c72a27e6639
+value	7	0	0.49658561867122897
+edge	vMAR:decay:state:6	vMAR:decay:state:7
+record	8	0	0	0.80000000000000004	2	1	1	vMAR:decay:state:8	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:8	captured producer observation; not scientific validation	23269638efaf68db32b7a57d5c925788cee5606abc895b5e4d6385417267cb76
+value	8	0	0.44932928973442815
+edge	vMAR:decay:state:7	vMAR:decay:state:8
+record	9	0	0	0.90000000000000002	2	1	1	vMAR:decay:state:9	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:9	captured producer observation; not scientific validation	47426a413d6221180d24f334d4d08fb6f91eb1951d58f3b5dc162aad3b2dce92
+value	9	0	0.40656999120007564
+edge	vMAR:decay:state:8	vMAR:decay:state:9
+record	10	0	0	1	2	1	1	vMAR:decay:state:10	4:vMAR71:0.1.16@2a00267d687af6dcf8a2d93ef92efc9ff289b62a91e5d4bdd40680073722995a	5:decay5:state	decay	linux-final	controlled	scalar	observed_output	state	numeric		state	dimensionless	vMAR	vmar_step	vMAR:decay:state:10	captured producer observation; not scientific validation	a417b0e28491baedaf0f949fd7ad62d3e9daedc424928eb0b8c167e717d3c5d9
+value	10	0	0.36787977441249842
+edge	vMAR:decay:state:9	vMAR:decay:state:10
+record	11	0	1	0	2	1	0	vMAR.MLP:xor:loss:0	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:0	captured producer observation; not scientific validation	80cc3144f03e01dcd57c8122b0b917d9622b334da5de53b6f2e32b80bdf42f1a
+value	11	0	0.37157096958983316
+record	12	0	1	0	2	1	0	vMAR.MLP:xor:gradient_norm:0	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:0	captured producer observation; not scientific validation	d937e527e5d26e00d8ece424268e991d547a3da5074221e3abaa0f93c946a378
+value	12	0	0.56094257606052011
+record	13	0	1	1	2	1	1	vMAR.MLP:xor:loss:1	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:1	captured producer observation; not scientific validation	d6193c5b03a7df513353893160f2a304ff47267027f3300c068540f2e60d8613
+value	13	0	0.35948684412160714
+edge	vMAR.MLP:xor:loss:0	vMAR.MLP:xor:loss:1
+record	14	0	1	1	2	1	1	vMAR.MLP:xor:gradient_norm:1	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:1	captured producer observation; not scientific validation	643501a258cd6ae07fe8e3f02a8eda9fa483c685ec2056eafb19c7cf4ece09d3
+value	14	0	0.56094257606052011
+edge	vMAR.MLP:xor:gradient_norm:0	vMAR.MLP:xor:gradient_norm:1
+record	15	0	1	2	2	1	1	vMAR.MLP:xor:loss:2	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:2	captured producer observation; not scientific validation	df87737b3859259e632fb9e8bc55ff97a3f7d1623e988dba4dd54e453ef76732
+value	15	0	0.34835368297408492
+edge	vMAR.MLP:xor:loss:1	vMAR.MLP:xor:loss:2
+record	16	0	1	2	2	1	1	vMAR.MLP:xor:gradient_norm:2	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:2	captured producer observation; not scientific validation	0ad971d25f67d621c48855bc5fb6e82dddbce29ad870ec34870f21bd3a45b76c
+value	16	0	0.53841427447318635
+edge	vMAR.MLP:xor:gradient_norm:1	vMAR.MLP:xor:gradient_norm:2
+record	17	0	1	3	2	1	1	vMAR.MLP:xor:loss:3	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:3	captured producer observation; not scientific validation	fe25b0766d06248983bccd7265f3d32be2e89c30b8fa9c23b08947366555d42c
+value	17	0	0.33809640275694031
+edge	vMAR.MLP:xor:loss:2	vMAR.MLP:xor:loss:3
+record	18	0	1	3	2	1	1	vMAR.MLP:xor:gradient_norm:3	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:3	captured producer observation; not scientific validation	5e60d4f131f0c746c3905c7c3bcfab1c16bc8f3eb1dcf09cd65e3e2e41a17330
+value	18	0	0.51679855689914755
+edge	vMAR.MLP:xor:gradient_norm:2	vMAR.MLP:xor:gradient_norm:3
+record	19	0	1	4	2	1	1	vMAR.MLP:xor:loss:4	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:4	captured producer observation; not scientific validation	c4ec26aecc8bb08949cd8edfc1dc69018687f760627c62e73e087edda2aa7689
+value	19	0	0.32864597619175351
+edge	vMAR.MLP:xor:loss:3	vMAR.MLP:xor:loss:4
+record	20	0	1	4	2	1	1	vMAR.MLP:xor:gradient_norm:4	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:4	captured producer observation; not scientific validation	3fe442a0e1107ba6fa546a1f458626d7c1f29e309352c9db7414e99ae82275ab
+value	20	0	0.49605511115249057
+edge	vMAR.MLP:xor:gradient_norm:3	vMAR.MLP:xor:gradient_norm:4
+record	21	0	1	5	2	1	1	vMAR.MLP:xor:loss:5	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:5	captured producer observation; not scientific validation	8dc288658d42036037971875f2305964f4b236bf0190787cfed57ce6406c012a
+value	21	0	0.31993891297993704
+edge	vMAR.MLP:xor:loss:4	vMAR.MLP:xor:loss:5
+record	22	0	1	5	2	1	1	vMAR.MLP:xor:gradient_norm:5	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:5	captured producer observation; not scientific validation	e17fb54ee7f6281f21ba0413b6eb9b11ee07ea87e7ff49782694692b598c8b5a
+value	22	0	0.4761460017251628
+edge	vMAR.MLP:xor:gradient_norm:4	vMAR.MLP:xor:gradient_norm:5
+record	23	0	1	6	2	1	1	vMAR.MLP:xor:loss:6	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:6	captured producer observation; not scientific validation	a55d40fd06ae7e2f02eda64c26bfd7ad3a10036f65fde8c3d0f880bea8d7ff0e
+value	23	0	0.31191679097007452
+edge	vMAR.MLP:xor:loss:5	vMAR.MLP:xor:loss:6
+record	24	0	1	6	2	1	1	vMAR.MLP:xor:gradient_norm:6	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:6	captured producer observation; not scientific validation	4e7fd3ef949e119f983639501958682068e4c0ca85d1d8b3bc0ea406a5903d29
+value	24	0	0.45703545364912085
+edge	vMAR.MLP:xor:gradient_norm:5	vMAR.MLP:xor:gradient_norm:6
+record	25	0	1	7	2	1	1	vMAR.MLP:xor:loss:7	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:7	captured producer observation; not scientific validation	99727bbcec41fb6f5d0243ad5cb181ce92ffb7a8f3067b808c247d5a593ec74c
+value	25	0	0.30452583176144044
+edge	vMAR.MLP:xor:loss:6	vMAR.MLP:xor:loss:7
+record	26	0	1	7	2	1	1	vMAR.MLP:xor:gradient_norm:7	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:7	captured producer observation; not scientific validation	a14f409fca82084c9f8e8b8ecfa257f056d5d3ab53cace1f5c4df0183b4baffc
+value	26	0	0.43868966414661981
+edge	vMAR.MLP:xor:gradient_norm:6	vMAR.MLP:xor:gradient_norm:7
+record	27	0	1	8	2	1	1	vMAR.MLP:xor:loss:8	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:8	captured producer observation; not scientific validation	31673fa572b8bbf10b5e519f8ed5a4ef91673cd0127880af8ca4904d95ca327b
+value	27	0	0.29771651572260283
+edge	vMAR.MLP:xor:loss:7	vMAR.MLP:xor:loss:8
+record	28	0	1	8	2	1	1	vMAR.MLP:xor:gradient_norm:8	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:8	captured producer observation; not scientific validation	700f36a6e35907de9f377b3ec94f9b18c1bc92735e02fc6ab65ba545c2c79dbd
+value	28	0	0.42107663763172448
+edge	vMAR.MLP:xor:gradient_norm:7	vMAR.MLP:xor:gradient_norm:8
+record	29	0	1	9	2	1	1	vMAR.MLP:xor:loss:9	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:9	captured producer observation; not scientific validation	dcbbadebace89586d38504916055ec5836222012c0affcb0a5166d4cbed12996
+value	29	0	0.29144323210052187
+edge	vMAR.MLP:xor:loss:8	vMAR.MLP:xor:loss:9
+record	30	0	1	9	2	1	1	vMAR.MLP:xor:gradient_norm:9	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:9	captured producer observation; not scientific validation	679bfbdb105bdcfdd78130c7d8ffadf900b8de9f0d80fdb4fb307532864d3502
+value	30	0	0.40416604044936039
+edge	vMAR.MLP:xor:gradient_norm:8	vMAR.MLP:xor:gradient_norm:9
+record	31	0	1	10	2	1	1	vMAR.MLP:xor:loss:10	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor4:loss	xor	linux-final	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:10	captured producer observation; not scientific validation	ac6d0b73aa91455da1f92153ee1e5693911689fc34403d8a8bce5a9727f8fe34
+value	31	0	0.28566396047549181
+edge	vMAR.MLP:xor:loss:9	vMAR.MLP:xor:loss:10
+record	32	0	1	10	2	1	1	vMAR.MLP:xor:gradient_norm:10	8:vMAR.MLP70:0.1.2@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	3:xor13:gradient_norm	xor	linux-final	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:10	captured producer observation; not scientific validation	2616f37d5b75ac7259d5fed5c5c6e132a1a2237384af6a9fcea545c65b013093
+value	32	0	0.38792907239376573
+edge	vMAR.MLP:xor:gradient_norm:9	vMAR.MLP:xor:gradient_norm:10
+record	33	0	1	0	2	1	0	vMAR.ML:xor-observer:energy_proxy:0	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:0	captured producer observation; not scientific validation	c379c4bc449ac5221cacd1b8174257bf338262fdd984dcf75562e06a89050aa5
+value	33	0	0.4030366269535744
+record	34	0	1	1	2	1	1	vMAR.ML:xor-observer:energy_proxy:1	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:1	captured producer observation; not scientific validation	da946acf9b312d94fda868773f8aa242c7dd3fe0945b07f57993ccf380420971
+value	34	0	0.39095250148534838
+edge	vMAR.ML:xor-observer:energy_proxy:0	vMAR.ML:xor-observer:energy_proxy:1
+record	35	0	1	1	2	1	0	vMAR.ML:xor-observer:delta_loss:1	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:1	captured producer observation; not scientific validation	d8e5bc59734f06c33cc3dce42275c05f570c44942f116e95b23509e757e4a1f8
+value	35	0	-0.012084125468226015
+record	36	0	1	2	2	1	1	vMAR.ML:xor-observer:energy_proxy:2	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:2	captured producer observation; not scientific validation	0ad4715830f53a599af03e19a704b930d7c019a243281de009634cd65cf36fba
+value	36	0	0.37734267606973371
+edge	vMAR.ML:xor-observer:energy_proxy:1	vMAR.ML:xor-observer:energy_proxy:2
+record	37	0	1	2	2	1	1	vMAR.ML:xor-observer:delta_loss:2	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:2	captured producer observation; not scientific validation	661a9ba94200f6f9a16e945d98b3cd5d1b21f1954ea726f479d54170302d2d8f
+value	37	0	-0.011133161147522219
+edge	vMAR.ML:xor-observer:delta_loss:1	vMAR.ML:xor-observer:delta_loss:2
+record	38	0	1	3	2	1	1	vMAR.ML:xor-observer:energy_proxy:3	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:3	captured producer observation; not scientific validation	e37f229cb5bcf3d072c19b397cf4a104c39208d5256588adba84603edc7cd79d
+value	38	0	0.36480447759824447
+edge	vMAR.ML:xor-observer:energy_proxy:2	vMAR.ML:xor-observer:energy_proxy:3
+record	39	0	1	3	2	1	1	vMAR.ML:xor-observer:delta_loss:3	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:3	captured producer observation; not scientific validation	d1ab52d1b4e39ba834021e08846ec4e1c7b5f429240005f648c43f2651f87723
+value	39	0	-0.010257280217144615
+edge	vMAR.ML:xor-observer:delta_loss:2	vMAR.ML:xor-observer:delta_loss:3
+record	40	0	1	4	2	1	1	vMAR.ML:xor-observer:energy_proxy:4	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:4	captured producer observation; not scientific validation	047c37c0a7a7b80d99b768df6d3ea990befdec6d85db0b850fd1ecfd2236a623
+value	40	0	0.35325304352180448
+edge	vMAR.ML:xor-observer:energy_proxy:3	vMAR.ML:xor-observer:energy_proxy:4
+record	41	0	1	4	2	1	1	vMAR.ML:xor-observer:delta_loss:4	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:4	captured producer observation; not scientific validation	820648e265c0f62f991574054dd980ccfd0c9c10e4db319d3940d284a498e17c
+value	41	0	-0.009450426565186798
+edge	vMAR.ML:xor-observer:delta_loss:3	vMAR.ML:xor-observer:delta_loss:4
+record	42	0	1	5	2	1	1	vMAR.ML:xor-observer:energy_proxy:5	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:5	captured producer observation; not scientific validation	3e31ed00594620a8b8540d3b468326a636104c27aa3ffd5bd0f19e653af99999
+value	42	0	0.34261041447582291
+edge	vMAR.ML:xor-observer:energy_proxy:4	vMAR.ML:xor-observer:energy_proxy:5
+record	43	0	1	5	2	1	1	vMAR.ML:xor-observer:delta_loss:5	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:5	captured producer observation; not scientific validation	6b9520efc69e28a4f344af84ca5a3dd7089e3a10530fccce94b1e7b3cd1f8895
+value	43	0	-0.0087070632118164681
+edge	vMAR.ML:xor-observer:delta_loss:4	vMAR.ML:xor-observer:delta_loss:5
+record	44	0	1	6	2	1	1	vMAR.ML:xor-observer:energy_proxy:6	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:6	captured producer observation; not scientific validation	1592c600e7cc981f1e1a6ada05c06fca8b969149237b10bfbc3a8f52552279c8
+value	44	0	0.3328049315593003
+edge	vMAR.ML:xor-observer:energy_proxy:5	vMAR.ML:xor-observer:energy_proxy:6
+record	45	0	1	6	2	1	1	vMAR.ML:xor-observer:delta_loss:6	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:6	captured producer observation; not scientific validation	2af8ae9685213ff7c474ea36b24426342c207d830dec3c5b11c6ce0d9494f932
+value	45	0	-0.0080221220098625201
+edge	vMAR.ML:xor-observer:delta_loss:5	vMAR.ML:xor-observer:delta_loss:6
+record	46	0	1	7	2	1	1	vMAR.ML:xor-observer:energy_proxy:7	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:7	captured producer observation; not scientific validation	6b83700c403021e6d572752c4fad15d2b597e61e9f61332ba437ee42fcf8a993
+value	46	0	0.32377069390434787
+edge	vMAR.ML:xor-observer:energy_proxy:6	vMAR.ML:xor-observer:energy_proxy:7
+record	47	0	1	7	2	1	1	vMAR.ML:xor-observer:delta_loss:7	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:7	captured producer observation; not scientific validation	01ec34e9c8c1e8478b95d5d3681bd69aa57cd70c29284e8c8687669654b43e95
+value	47	0	-0.0073909592086340847
+edge	vMAR.ML:xor-observer:delta_loss:6	vMAR.ML:xor-observer:delta_loss:7
+record	48	0	1	8	2	1	1	vMAR.ML:xor-observer:energy_proxy:8	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:8	captured producer observation; not scientific validation	e1b2d26d4b67d0b79089a9bb96f994ff8dde2ed98e41c96d2750f5577d64155e
+value	48	0	0.31544706919852666
+edge	vMAR.ML:xor-observer:energy_proxy:7	vMAR.ML:xor-observer:energy_proxy:8
+record	49	0	1	8	2	1	1	vMAR.ML:xor-observer:delta_loss:8	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:8	captured producer observation; not scientific validation	ee4a9df6d6a21393667ce34b19d6d57119151d67093d6f6edcb9f08e6a9aedb4
+value	49	0	-0.0068093160388376095
+edge	vMAR.ML:xor-observer:delta_loss:7	vMAR.ML:xor-observer:delta_loss:8
+record	50	0	1	9	2	1	1	vMAR.ML:xor-observer:energy_proxy:9	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:9	captured producer observation; not scientific validation	f5a5e8fe971d1f0231c1915f08aa7c0bb5d293cf20b3fea8bdc038ee3e7eb771
+value	50	0	0.30777825092577327
+edge	vMAR.ML:xor-observer:energy_proxy:8	vMAR.ML:xor-observer:energy_proxy:9
+record	51	0	1	9	2	1	1	vMAR.ML:xor-observer:delta_loss:9	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:9	captured producer observation; not scientific validation	6f78ad976ab1876e9896c2d02e5c87d8f3f064834e08a02460c904ce1668d23e
+value	51	0	-0.0062732836220809607
+edge	vMAR.ML:xor-observer:delta_loss:8	vMAR.ML:xor-observer:delta_loss:9
+record	52	0	1	10	2	1	1	vMAR.ML:xor-observer:energy_proxy:10	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer12:energy_proxy	xor-observer	linux-final	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:10	captured producer observation; not scientific validation	085c818191bb776aa432c2cd9ff3872cd934023dc65725181380a5225d6cf873
+value	52	0	0.30071285699632055
+edge	vMAR.ML:xor-observer:energy_proxy:9	vMAR.ML:xor-observer:energy_proxy:10
+record	53	0	1	10	2	1	1	vMAR.ML:xor-observer:delta_loss:10	7:vMAR.ML70:0.1.0@8a3543743d4291d08ed4a9b20d1309fcc9935cf19b3a0130e5ed8de7f88c931c	12:xor-observer10:delta_loss	xor-observer	linux-final	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:10	captured producer observation; not scientific validation	1e559e65d95feb6fd0fb481d8591848dedd11d8f9b5f7dfc7cce0dd619b4a154
+value	53	0	-0.005779271625030058
+edge	vMAR.ML:xor-observer:delta_loss:9	vMAR.ML:xor-observer:delta_loss:10
+record	54	0	1	0	2	1	0	vMAR.MLP.RL:frozen-batch:bellman_target:0	11:vMAR.MLP.RL70:0.0.1@3f5ca5ea692997442a3822c6fba9015e5efdb82f923d2629e7a5d85c71bd069c	12:frozen-batch14:bellman_target	frozen-batch	linux-final	controlled	scalar	observed_output	bellman_target	numeric		bellman_target	reward	vMAR.MLP.RL	vmar_mlp_rl_bellman_targets	vMAR.MLP.RL:frozen-batch:bellman_target:0	captured producer observation; not scientific validation	452f35db14e8468250fcc947afbb8db849cc93c8e470bfbede187ae4ba8ad4fe
+value	54	0	2.5
+record	55	0	1	1	2	1	0	vMAR.MLP.RL:frozen-batch:bellman_target:1	11:vMAR.MLP.RL70:0.0.1@3f5ca5ea692997442a3822c6fba9015e5efdb82f923d2629e7a5d85c71bd069c	12:frozen-batch14:bellman_target	frozen-batch	linux-final	controlled	scalar	observed_output	bellman_target	numeric		bellman_target	reward	vMAR.MLP.RL	vmar_mlp_rl_bellman_targets	vMAR.MLP.RL:frozen-batch:bellman_target:1	captured producer observation; not scientific validation	28bf14dd1f55cf923b5ed79be4823a1472c206ff0ba243cc4fd5a32958097323
+value	55	0	2
+record	56	0	1	2	2	1	0	vMAR.MLP.RL:frozen-batch:bellman_target:2	11:vMAR.MLP.RL70:0.0.1@3f5ca5ea692997442a3822c6fba9015e5efdb82f923d2629e7a5d85c71bd069c	12:frozen-batch14:bellman_target	frozen-batch	linux-final	controlled	scalar	observed_output	bellman_target	numeric		bellman_target	reward	vMAR.MLP.RL	vmar_mlp_rl_bellman_targets	vMAR.MLP.RL:frozen-batch:bellman_target:2	captured producer observation; not scientific validation	3f08e6a0c7d6ebf5dc7d4ca17f2a16d9016ac67adb3d8f0f006b3ae7945c38fe
+value	56	0	1
+record	57	0	1	3	2	1	0	vMAR.MLP.RL:frozen-batch:bellman_target:3	11:vMAR.MLP.RL70:0.0.1@3f5ca5ea692997442a3822c6fba9015e5efdb82f923d2629e7a5d85c71bd069c	12:frozen-batch14:bellman_target	frozen-batch	linux-final	controlled	scalar	observed_output	bellman_target	numeric		bellman_target	reward	vMAR.MLP.RL	vmar_mlp_rl_bellman_targets	vMAR.MLP.RL:frozen-batch:bellman_target:3	captured producer observation; not scientific validation	2898072fbd6a6f16ddb7649286558a7bdc602cd701098c260bbbb23f97fb5b38
+value	57	0	7.5
+record	58	0	0	0	2	1	0	vMAR.EQUDIF:oscillator:position:0	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:0	captured producer observation; not scientific validation	ab458d72cd8fa74d1105d232a8d8905727716edbf8a4b3de3fb18c17ba18cb3f
+value	58	0	1
+record	59	0	0	0	2	1	0	vMAR.EQUDIF:oscillator:velocity:0	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:0	captured producer observation; not scientific validation	8344be722a60f5937b818baef4e095de76a23a72615eeee0fe3a2e748e4ad19d
+value	59	0	0
+record	60	0	0	1	2	1	1	vMAR.EQUDIF:oscillator:position:1	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:1	captured producer observation; not scientific validation	031fa58d11acdcbef43f878491ea5918efd0130a55bc9010ad900c3831ba1c3d
+value	60	0	0.58228391194958129
+edge	vMAR.EQUDIF:oscillator:position:0	vMAR.EQUDIF:oscillator:position:1
+record	61	0	0	1	2	1	1	vMAR.EQUDIF:oscillator:velocity:1	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:1	captured producer observation; not scientific validation	2a10d86c63de63b3682e315fc58964a80fe5047a12f2e855600b5fdf1d173faa
+value	61	0	-0.72718037511387623
+edge	vMAR.EQUDIF:oscillator:velocity:0	vMAR.EQUDIF:oscillator:velocity:1
+record	62	0	0	2	2	1	1	vMAR.EQUDIF:oscillator:position:2	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:2	captured producer observation; not scientific validation	4576af815a14d63f2433eb05a643e56acae80380d38df74347fab4c1234b0cba
+value	62	0	-0.18973674383544986
+edge	vMAR.EQUDIF:oscillator:position:1	vMAR.EQUDIF:oscillator:position:2
+record	63	0	0	2	2	1	1	vMAR.EQUDIF:oscillator:velocity:2	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:2	captured producer observation; not scientific validation	75a6a6f530c5004c99b31ecd3b4b97c94ed4eb8373a4582606fe96cfd0f15e9c
+value	63	0	-0.68821347764331608
+edge	vMAR.EQUDIF:oscillator:velocity:1	vMAR.EQUDIF:oscillator:velocity:2
+record	64	0	0	3	2	1	1	vMAR.EQUDIF:oscillator:position:3	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:3	captured producer observation; not scientific validation	7eacdd9d92857b9a1d9d76db796cf0829a3802977c07138f804319f91211b445
+value	64	0	-0.61093598827217332
+edge	vMAR.EQUDIF:oscillator:position:2	vMAR.EQUDIF:oscillator:position:3
+record	65	0	0	3	2	1	1	vMAR.EQUDIF:oscillator:velocity:3	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:3	captured producer observation; not scientific validation	12c30fc6a98e75f7ef27c359ef7d1601aea31eb1cc91d3030e2a871758c6cdbf
+value	65	0	-0.11262619901410061
+edge	vMAR.EQUDIF:oscillator:velocity:2	vMAR.EQUDIF:oscillator:velocity:3
+record	66	0	0	4	2	1	1	vMAR.EQUDIF:oscillator:position:4	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:4	captured producer observation; not scientific validation	c4ce5a15abc8e44e7d40cb3f3f642b0aac8fa05d067fb4f517365c6e5da1cea3
+value	66	0	-0.43763775884862854
+edge	vMAR.EQUDIF:oscillator:position:3	vMAR.EQUDIF:oscillator:position:4
+record	67	0	0	4	2	1	1	vMAR.EQUDIF:oscillator:velocity:4	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:4	captured producer observation; not scientific validation	8c9f81c8a3b7b34a0fffc95f916f0c85413d7d59c160b76fed8b3fb6300210d4
+value	67	0	0.40325010586640037
+edge	vMAR.EQUDIF:oscillator:velocity:3	vMAR.EQUDIF:oscillator:velocity:4
+record	68	0	0	5	2	1	1	vMAR.EQUDIF:oscillator:position:5	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:5	captured producer observation; not scientific validation	272fa8090e74d11f7ef6795c1c990449d344b4c304177bec4cd9f4c5942d9562
+value	68	0	0.038406137009412311
+edge	vMAR.EQUDIF:oscillator:position:4	vMAR.EQUDIF:oscillator:position:5
+record	69	0	0	5	2	1	1	vMAR.EQUDIF:oscillator:velocity:5	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:5	captured producer observation; not scientific validation	7722727d999867fdeadd79ad916cfbf6cfb9e483f3a36c3454f92aec53d8f76d
+value	69	0	0.46507696980692059
+edge	vMAR.EQUDIF:oscillator:velocity:4	vMAR.EQUDIF:oscillator:velocity:5
+record	70	0	0	6	2	1	1	vMAR.EQUDIF:oscillator:position:6	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:6	captured producer observation; not scientific validation	290a4c02318dd8c4b34aad6c557959ea8020ebc6912fa0bbf512c43860cc0ce3
+value	70	0	0.36055812106173368
+edge	vMAR.EQUDIF:oscillator:position:5	vMAR.EQUDIF:oscillator:position:6
+record	71	0	0	6	2	1	1	vMAR.EQUDIF:oscillator:velocity:6	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:6	captured producer observation; not scientific validation	9a0e54fd2d9e321a3d4786cb383c73d1414aa0687c1db4d04ef97cf60d4a2f11
+value	71	0	0.14142019461134522
+edge	vMAR.EQUDIF:oscillator:velocity:5	vMAR.EQUDIF:oscillator:velocity:6
+record	72	0	0	7	2	1	1	vMAR.EQUDIF:oscillator:position:7	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:7	captured producer observation; not scientific validation	e7ee218f347e2563184b9475bf70c67da000247f30e6a82dd6a608418ac05c1b
+value	72	0	0.3127851833831724
+edge	vMAR.EQUDIF:oscillator:position:6	vMAR.EQUDIF:oscillator:position:7
+record	73	0	0	7	2	1	1	vMAR.EQUDIF:oscillator:velocity:7	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:7	captured producer observation; not scientific validation	ffdf02bcd7bf5b15482f151a99369832df9f7301ea5452e1e67b9cc7cf5263c0
+value	73	0	-0.21069548262690727
+edge	vMAR.EQUDIF:oscillator:velocity:6	vMAR.EQUDIF:oscillator:velocity:7
+record	74	0	0	8	2	1	1	vMAR.EQUDIF:oscillator:position:8	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:8	captured producer observation; not scientific validation	20694ccc862d4a34dc83fc60d2adc62857a22f9cd87bcee1b0dc0d1d80b56621
+value	74	0	0.028916160088787272
+edge	vMAR.EQUDIF:oscillator:position:7	vMAR.EQUDIF:oscillator:position:8
+record	75	0	0	8	2	1	1	vMAR.EQUDIF:oscillator:velocity:8	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:8	captured producer observation; not scientific validation	3610311794d1031f60070d349ef717ef8e42aad6acd894845407f44c4ac837bb
+value	75	0	-0.30417175080930825
+edge	vMAR.EQUDIF:oscillator:velocity:7	vMAR.EQUDIF:oscillator:velocity:8
+record	76	0	0	9	2	1	1	vMAR.EQUDIF:oscillator:position:9	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:9	captured producer observation; not scientific validation	aaa9fc9e5bff9baaa1e953a7090a3430b5f3d23d129efa007ea6450f00138ecf
+value	76	0	-0.20435031303749784
+edge	vMAR.EQUDIF:oscillator:position:8	vMAR.EQUDIF:oscillator:position:9
+record	77	0	0	9	2	1	1	vMAR.EQUDIF:oscillator:velocity:9	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:9	captured producer observation; not scientific validation	92fcab97aac57b775ab878b2c389813054646b150314e567ab1123855246a4de
+value	77	0	-0.13178526275024735
+edge	vMAR.EQUDIF:oscillator:velocity:8	vMAR.EQUDIF:oscillator:velocity:9
+record	78	0	0	10	2	1	1	vMAR.EQUDIF:oscillator:position:10	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:position	oscillator	linux-final	controlled	scalar	observed_output	position	numeric		position	model_position	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:position:10	captured producer observation; not scientific validation	82c285705af04dc239323acaca28742b5974d8a402bd160efa7ddc56735d33fe
+value	78	0	-0.21482155648480136
+edge	vMAR.EQUDIF:oscillator:position:9	vMAR.EQUDIF:oscillator:position:10
+record	79	0	0	10	2	1	1	vMAR.EQUDIF:oscillator:velocity:10	11:vMAR.EQUDIF70:0.2.0@7c720ea5c3c1f60758f9bcef7e22a5e014767e57e35dd32645918aa57d6c0d94	10:oscillator8:velocity	oscillator	linux-final	controlled	scalar	observed_output	velocity	numeric		velocity	model_position_per_time	vMAR.EQUDIF	vmar_equdif_ffi_trajectory_copy_state	vMAR.EQUDIF:oscillator:velocity:10	captured producer observation; not scientific validation	1f6bc3c3968b4d11b50b14fe0f01aa1d6ccdcc87508b44a3b6e6c3dcb784cbdb
+value	79	0	0.10061259599808992
+edge	vMAR.EQUDIF:oscillator:velocity:9	vMAR.EQUDIF:oscillator:velocity:10
+record	80	0	2	0	2	1	0	vMAR.Prototypes:class-11:centroid_x:0	15:vMAR.Prototypes70:0.3.2@19347abfb6b95b9bdd59021bfd06bf100bcd9cb33f3e4c7554ca3fd4db26cbcc	8:class-1110:centroid_x	class-11	linux-final	controlled	scalar	observed_output	centroid_x	numeric		centroid_x	feature_x	vMAR.Prototypes	vmar_proto_incremental_describe	vMAR.Prototypes:class-11:centroid_x:0	captured producer observation; not scientific validation	4100c417d518e5c1a0808071c6ff67ccd0fea1733ff9c58d63ab50f95ed8d5d8
+value	80	0	2
+record	81	0	2	0	2	1	0	vMAR.Prototypes:class-11:centroid_y:0	15:vMAR.Prototypes70:0.3.2@19347abfb6b95b9bdd59021bfd06bf100bcd9cb33f3e4c7554ca3fd4db26cbcc	8:class-1110:centroid_y	class-11	linux-final	controlled	scalar	observed_output	centroid_y	numeric		centroid_y	feature_y	vMAR.Prototypes	vmar_proto_incremental_describe	vMAR.Prototypes:class-11:centroid_y:0	captured producer observation; not scientific validation	36432332df487983fb2e360d557c326f27ef7893ed8301d9508eb6c3ebe4f846
+value	81	0	1
+record	82	0	2	0	2	1	0	vMAR.Prototypes:class-22:centroid_x:0	15:vMAR.Prototypes70:0.3.2@19347abfb6b95b9bdd59021bfd06bf100bcd9cb33f3e4c7554ca3fd4db26cbcc	8:class-2210:centroid_x	class-22	linux-final	controlled	scalar	observed_output	centroid_x	numeric		centroid_x	feature_x	vMAR.Prototypes	vmar_proto_incremental_describe	vMAR.Prototypes:class-22:centroid_x:0	captured producer observation; not scientific validation	5a4eb54865f7bee6b3d1391749c3229c81a947bd0034db6577af750df4b85757
+value	82	0	7
+record	83	0	2	0	2	1	0	vMAR.Prototypes:class-22:centroid_y:0	15:vMAR.Prototypes70:0.3.2@19347abfb6b95b9bdd59021bfd06bf100bcd9cb33f3e4c7554ca3fd4db26cbcc	8:class-2210:centroid_y	class-22	linux-final	controlled	scalar	observed_output	centroid_y	numeric		centroid_y	feature_y	vMAR.Prototypes	vmar_proto_incremental_describe	vMAR.Prototypes:class-22:centroid_y:0	captured producer observation; not scientific validation	0292e3d849206b5774dea1ec2d04cec904d73bf3d7fcad4f02a4e622ac392dd3
+value	83	0	5
+record	84	0	2	1	2	1	1	vMAR.Prototypes:class-11:centroid_x:1	15:vMAR.Prototypes70:0.3.2@19347abfb6b95b9bdd59021bfd06bf100bcd9cb33f3e4c7554ca3fd4db26cbcc	8:class-1110:centroid_x	class-11	linux-final	controlled	scalar	observed_output	centroid_x	numeric		centroid_x	feature_x	vMAR.Prototypes	vmar_proto_incremental_describe	vMAR.Prototypes:class-11:centroid_x:1	captured producer observation; not scientific validation	c75c74dd45dc8fd809321996f569e46324dbec1260c3626ac9f681ac41a4fa8c
+value	84	0	2
+edge	vMAR.Prototypes:class-11:centroid_x:0	vMAR.Prototypes:class-11:centroid_x:1
+record	85	0	2	1	2	1	1	vMAR.Prototypes:class-11:centroid_y:1	15:vMAR.Prototypes70:0.3.2@19347abfb6b95b9bdd59021bfd06bf100bcd9cb33f3e4c7554ca3fd4db26cbcc	8:class-1110:centroid_y	class-11	linux-final	controlled	scalar	observed_output	centroid_y	numeric		centroid_y	feature_y	vMAR.Prototypes	vmar_proto_incremental_describe	vMAR.Prototypes:class-11:centroid_y:1	captured producer observation; not scientific validation	b0f8e8e82f640b8b2f3253e4d906613eec3426fdf39ce59943d002171e375457
+value	85	0	1.3333333333333333
+edge	vMAR.Prototypes:class-11:centroid_y:0	vMAR.Prototypes:class-11:centroid_y:1
+record	86	0	2	1	2	1	1	vMAR.Prototypes:class-22:centroid_x:1	15:vMAR.Prototypes70:0.3.2@19347abfb6b95b9bdd59021bfd06bf100bcd9cb33f3e4c7554ca3fd4db26cbcc	8:class-2210:centroid_x	class-22	linux-final	controlled	scalar	observed_output	centroid_x	numeric		centroid_x	feature_x	vMAR.Prototypes	vmar_proto_incremental_describe	vMAR.Prototypes:class-22:centroid_x:1	captured producer observation; not scientific validation	6d69f1cb2b477454216949db54b9778e92c884b246593d98b5a1454008f44625
+value	86	0	7.666666666666667
+edge	vMAR.Prototypes:class-22:centroid_x:0	vMAR.Prototypes:class-22:centroid_x:1
+record	87	0	2	1	2	1	1	vMAR.Prototypes:class-22:centroid_y:1	15:vMAR.Prototypes70:0.3.2@19347abfb6b95b9bdd59021bfd06bf100bcd9cb33f3e4c7554ca3fd4db26cbcc	8:class-2210:centroid_y	class-22	linux-final	controlled	scalar	observed_output	centroid_y	numeric		centroid_y	feature_y	vMAR.Prototypes	vmar_proto_incremental_describe	vMAR.Prototypes:class-22:centroid_y:1	captured producer observation; not scientific validation	d971dcb6a3f6230216fef4074e35844120b50322b45d801b9a1f9551587b020a
+value	87	0	5
+edge	vMAR.Prototypes:class-22:centroid_y:0	vMAR.Prototypes:class-22:centroid_y:1

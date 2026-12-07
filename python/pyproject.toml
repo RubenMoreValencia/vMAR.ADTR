@@ -1,11 +1,11 @@
 [build-system]
-requires = ["setuptools>=64"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "vmar-adtr"
-version = "0.3.0.dev2"
-description = "Python ctypes interface to the vMAR.ADTR C23 observational kernel"
+version = "1.0.0"
+description = "Scientific consumer and ABI 1.0 ctypes interface to the vMAR.ADTR C23 observational kernel"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -14,7 +14,7 @@ authors = [{name = "Rubén Alexander More Valencia"}]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 5 - Production/Stable",
   "Topic :: Scientific/Engineering",
 ]
 

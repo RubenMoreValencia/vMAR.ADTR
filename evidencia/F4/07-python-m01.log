@@ -1,0 +1,3 @@
+real_gd_decreasing: L4=1 L5=1 regression_R2=0.94088 coupling=acoplamiento_interpretado_fuerte
+real_gd_alternating: L4=1 L5=1 regression_R2=0.89476 coupling=acoplamiento_interpretado_fuerte
+F4 evidence: 18 observed states, 104 native results

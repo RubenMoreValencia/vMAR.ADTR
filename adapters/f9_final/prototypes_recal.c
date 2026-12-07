@@ -1,0 +1,20 @@
+#include "ledger.h"
+#include "fixture_pt_f3_f2.h"
+#define TRY(x) do{if((x)!=0)goto done;}while(0)
+int main(int argc,char **argv){
+ if(argc!=8)return 1; /* fingerprint, run, centroids, decisions, calibrations, archive, tsv */
+ ledger *l=calloc(1,sizeof *l);if(!l)return 1;l->fingerprint=argv[1];l->run=argv[2];int rc=1;
+ FILE *f=fopen(argv[3],"w"),*g=fopen(argv[4],"w"),*cf=fopen(argv[5],"w");vmar_proto_model *m=NULL;vmar_proto_incremental_state *s[3]={0};vmar_proto_revision_calibration *c[2]={0};vmar_adtr_archive *archive=NULL;char ids[3][2][80];
+ if(!f||!g||!cf)goto done;TRY(f3_fixture(&m,&s[0],&s[1],&s[2]));
+ fputs("revision,class_id,x,y\n",f);fputs("revision,score_floor,margin_floor,radius_11,radius_22,correct\n",cf);fputs("revision,case_id,x,y,predicted,best_score,margin,distance,radius,score_floor,margin_floor,correct,decision,reason\n",g);
+ for(size_t rev=0;rev<3;rev++){
+  vmar_proto_incremental_description d={.struct_size=sizeof d};TRY(vmar_proto_incremental_describe(s[rev],&d));
+  for(size_t j=0;j<2;j++){char row[1024];const char *point=j?"centroid_22":"centroid_11";snprintf(row,sizeof row,"%zu,%u,%.17g,%.17g\n",rev,d.class_ids[j],d.centroids[2*j],d.centroids[2*j+1]);fputs(row,f);snprintf(ids[rev][j],80,"centroid:%zu:%zu",rev,j);TRY(add(l,"vMAR.Prototypes","0.3.2",ids[rev][j],point,point,"xy_v1","centroid","x,y","feature_x,feature_y","vmar_proto_incremental_describe",VMAR_ADTR_COORD_REVISION,rev,NULL,d.centroids+2*j,2,rev?ids[rev-1][j]:NULL,row));}
+  if(!rev)continue;TRY(f32_calibrate(s[rev],rev,&c[rev-1]));vmar_proto_revision_calibration_description cal={.struct_size=sizeof cal};TRY(vmar_proto_revision_calibration_describe(c[rev-1],&cal));char cr[1024],cid[80];double cv[]={cal.score_floor,cal.margin_floor,cal.class_radii[0],cal.class_radii[1]};snprintf(cr,sizeof cr,"%zu,%.17g,%.17g,%.17g,%.17g,%zu\n",rev,cv[0],cv[1],cv[2],cv[3],cal.correct_calibration_rows);fputs(cr,cf);snprintf(cid,sizeof cid,"calibration:%zu",rev);TRY(add(l,"vMAR.Prototypes","0.3.2",cid,"calibration","calibration","xy_v1","calibration","score_floor,margin_floor,radius_11,radius_22","score,margin,feature_distance,feature_distance","vmar_proto_revision_calibration_describe",VMAR_ADTR_COORD_REVISION,rev,NULL,cv,4,NULL,cr));
+  for(size_t i=0;i<5;i++){vmar_proto_matrix_view q={sizeof q,f32_queries+2*i,1,2,2,"xy_v1"};vmar_proto_decision d0={.struct_size=sizeof d0};TRY(vmar_proto_incremental_decide_calibrated(s[rev],c[rev-1],&q,&d0));char row[1024],id[80],label[80];snprintf(row,sizeof row,"%zu,%zu,%.17g,%.17g,%u,%.17g,%.17g,%.17g,%.17g,%.17g,%.17g,%zu,%d,%d\n",rev,i+1,q.features[0],q.features[1],d0.predicted_class_id,d0.best_score,d0.margin,d0.winning_distance,d0.winning_radius,cal.score_floor,cal.margin_floor,cal.correct_calibration_rows,d0.kind,d0.reason);fputs(row,g);snprintf(id,sizeof id,"query:%zu:%zu",rev,i+1);TRY(add(l,"F9.protocol","1",id,"query","query_batch","xy_v1","query","x,y","feature_x,feature_y","declared_query_fixture",VMAR_ADTR_COORD_ITERATION,i,NULL,q.features,2,NULL,row));snprintf(id,sizeof id,"decision:%zu:%zu",rev,i+1);snprintf(label,sizeof label,"%s",d0.kind==VMAR_PROTO_ACCEPT?"accept":d0.kind==VMAR_PROTO_CAUTIOUS_ACCEPT?"cautious_accept":d0.kind==VMAR_PROTO_REJECT?"reject":"not_operational");TRY(add(l,"vMAR.Prototypes","0.3.2",id,"decision","query_batch","xy_v1","decision","calibrated_decision","","vmar_proto_incremental_decide_calibrated",VMAR_ADTR_COORD_EVENT,0,label,NULL,0,NULL,row));}
+ }
+ /* A previous revision calibration must not be reused on the updated model. */
+ vmar_proto_matrix_view q={sizeof q,f32_queries,1,2,2,"xy_v1"};vmar_proto_decision d={.struct_size=sizeof d};if(vmar_proto_incremental_decide_calibrated(s[2],c[0],&q,&d)!=VMAR_PROTO_ERR_STATE)goto done;
+ TRY(persist(l,argv[6],argv[7],&archive));puts("F9-Final stale prototype calibration rejected PASS");rc=0;
+ done:if(f&&fclose(f))rc=1;if(g&&fclose(g))rc=1;if(cf&&fclose(cf))rc=1;vmar_proto_revision_calibration_destroy(c[0]);vmar_proto_revision_calibration_destroy(c[1]);f3_destroy(m,s[0],s[1],s[2]);vmar_adtr_archive_release(archive);free(l);return rc;
+}

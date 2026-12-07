@@ -1,0 +1,11 @@
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:0		controlled	dimensionless	model_time	vmar_step	time	0	1	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:1	vMAR:decay:state:0	controlled	dimensionless	model_time	vmar_step	time	0.10000000000000001	0.91843214285714281	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:2	vMAR:decay:state:1	controlled	dimensionless	model_time	vmar_step	time	0.20000000000000001	0.8435176010331632	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:3	vMAR:decay:state:2	controlled	dimensionless	model_time	vmar_step	time	0.30000000000000004	0.77471367785460454	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:4	vMAR:decay:state:3	controlled	dimensionless	model_time	vmar_step	time	0.40000000000000002	0.71152194325274265	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:5	vMAR:decay:state:4	controlled	dimensionless	model_time	vmar_step	time	0.5	0.65348462303149479	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:6	vMAR:decay:state:5	controlled	dimensionless	model_time	vmar_step	time	0.60000000000000009	0.60018128265500792	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:7	vMAR:decay:state:6	controlled	dimensionless	model_time	vmar_step	time	0.70000000000000007	0.55122578153158752	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:8	vMAR:decay:state:7	controlled	dimensionless	model_time	vmar_step	time	0.80000000000000004	0.50626347573015917	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:9	vMAR:decay:state:8	controlled	dimensionless	model_time	vmar_step	time	0.90000000000000002	0.46496864886515521	native
+vMAR	0.1.16	F9-controlled	decay	state	vMAR:decay:state:10	vMAR:decay:state:9	controlled	dimensionless	model_time	vmar_step	time	1	0.42704215253861494	native

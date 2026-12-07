@@ -1,0 +1,15 @@
+-- Install configuration: "Release"
+-- Installing: /tmp/f6install/lib/libvmar_adtr.a
+-- Installing: /tmp/f6install/lib/libvmar_adtr.so.0.3.0
+-- Installing: /tmp/f6install/lib/libvmar_adtr.so.0
+-- Installing: /tmp/f6install/lib/libvmar_adtr.so
+-- Installing: /tmp/f6install/include/vmar_adtr
+-- Installing: /tmp/f6install/include/vmar_adtr/dynamics.h
+-- Installing: /tmp/f6install/include/vmar_adtr/maturity.h
+-- Installing: /tmp/f6install/include/vmar_adtr/ffi.h
+-- Installing: /tmp/f6install/include/vmar_adtr/adtr.h
+-- Installing: /tmp/f6install/include/vmar_adtr/maturity_science.h
+-- Installing: /tmp/f6install/lib/cmake/vmar_adtr/vmar_adtrTargets.cmake
+-- Installing: /tmp/f6install/lib/cmake/vmar_adtr/vmar_adtrTargets-release.cmake
+-- Installing: /tmp/f6install/lib/cmake/vmar_adtr/vmar_adtrConfig.cmake
+-- Installing: /tmp/f6install/lib/cmake/vmar_adtr/vmar_adtrConfigVersion.cmake

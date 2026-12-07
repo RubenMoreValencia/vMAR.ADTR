@@ -1,0 +1,55 @@
+[  1%] Building C object CMakeFiles/vmar_adtr.dir/src/trajectory_archive.c.o
+[  2%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/trajectory_archive.c.o
+[  4%] Linking C static library libvmar_adtr.a
+[  5%] Linking C shared library libvmar_adtr.so
+[ 20%] Built target vmar_adtr
+[ 21%] Linking C executable test_maturity
+[ 22%] Linking C executable test_dynamics
+[ 24%] Linking C executable test_ffi
+[ 25%] Building C object CMakeFiles/test_trajectory_archive.dir/tests/test_trajectory_archive.c.o
+[ 27%] Linking C executable test_trajectory
+[ 28%] Linking C executable test_adtr
+[ 30%] Linking C executable test_maturity_science
+[ 44%] Built target vmar_adtr_shared
+[ 45%] Building C object CMakeFiles/example_adtr_f7_final.dir/examples/c/06_archive.c.o
+[ 47%] Linking C executable test_trajectory_archive
+[ 48%] Built target test_trajectory
+[ 50%] Linking C executable example_adtr_f7_final
+[ 51%] Linking C executable example_adtr_f7
+[ 52%] Built target test_adtr
+[ 54%] Linking C executable example_adtr_f6_science
+[ 55%] Built target test_maturity_science
+[ 57%] Built target test_ffi
+[ 60%] Built target test_maturity
+[ 58%] Built target test_dynamics
+[ 61%] Linking C executable emit_adtr_f2
+[ 62%] Linking C executable example_adtr_f6
+[ 64%] Linking C executable example_adtr_f2
+[ 65%] Linking C executable emit_adtr_f3
+[ 65%] Built target test_trajectory_archive
+[ 67%] Linking C executable example_adtr_f3
+[ 67%] Built target example_adtr_f7_final
+[ 68%] Built target example_adtr_f6_science
+[ 70%] Linking C executable test_adtr_shared
+[ 71%] Built target example_adtr_f2
+[ 72%] Built target example_adtr_f7
+[ 74%] Linking C executable example_adtr_ffi
+[ 75%] Built target emit_adtr_f3
+[ 77%] Linking C executable test_dynamics_shared
+[ 78%] Built target example_adtr_f6
+[ 80%] Linking C executable test_ffi_shared
+[ 81%] Linking C executable test_maturity_shared
+[ 82%] Linking C executable test_maturity_science_shared
+[ 84%] Built target emit_adtr_f2
+[ 85%] Built target example_adtr_f3
+[ 87%] Linking C executable test_trajectory_shared
+[ 88%] Built target test_dynamics_shared
+[ 90%] Building C object CMakeFiles/test_trajectory_archive_shared.dir/tests/test_trajectory_archive.c.o
+[ 91%] Built target example_adtr_ffi
+[ 92%] Built target test_adtr_shared
+[ 94%] Built target test_maturity_science_shared
+[ 95%] Built target test_ffi_shared
+[ 98%] Built target test_maturity_shared
+[ 98%] Linking C executable test_trajectory_archive_shared
+[100%] Built target test_trajectory_shared
+[100%] Built target test_trajectory_archive_shared

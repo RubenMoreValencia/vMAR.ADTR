@@ -1,0 +1,6 @@
+Researcher-reported macOS/RStudio validation supplied in conversation, not newly executed here.
+VMAR_ADTR_F9_FINAL_RUN=mac-f10
+ADTR-F10 R native consumer PASS
+ADTR-F9 R-C23 PASS: 66 numeric checks, 88 observations, 73 explicit edges, 22 functional relations
+ADTR-F9-Final R-C23 PASS: 1332 numeric fields, 411 recovered records, 198 relations, 18 ecosystem fields
+The consumer and independent R oracle were reported twice. mac-f10-hf1 was validated in Python, not separately reported in R.

@@ -1,0 +1,17 @@
+-- Install configuration: "Release"
+-- Installing: /tmp/f7final/stage/lib/libvmar_adtr.a
+-- Installing: /tmp/f7final/stage/lib/libvmar_adtr.so.0.3.0
+-- Up-to-date: /tmp/f7final/stage/lib/libvmar_adtr.so.0
+-- Up-to-date: /tmp/f7final/stage/lib/libvmar_adtr.so
+-- Up-to-date: /tmp/f7final/stage/include/vmar_adtr
+-- Up-to-date: /tmp/f7final/stage/include/vmar_adtr/maturity.h
+-- Up-to-date: /tmp/f7final/stage/include/vmar_adtr/maturity_science.h
+-- Installing: /tmp/f7final/stage/include/vmar_adtr/trajectory_archive.h
+-- Up-to-date: /tmp/f7final/stage/include/vmar_adtr/dynamics.h
+-- Up-to-date: /tmp/f7final/stage/include/vmar_adtr/ffi.h
+-- Up-to-date: /tmp/f7final/stage/include/vmar_adtr/adtr.h
+-- Up-to-date: /tmp/f7final/stage/include/vmar_adtr/trajectory.h
+-- Up-to-date: /tmp/f7final/stage/lib/cmake/vmar_adtr/vmar_adtrTargets.cmake
+-- Up-to-date: /tmp/f7final/stage/lib/cmake/vmar_adtr/vmar_adtrTargets-release.cmake
+-- Up-to-date: /tmp/f7final/stage/lib/cmake/vmar_adtr/vmar_adtrConfig.cmake
+-- Up-to-date: /tmp/f7final/stage/lib/cmake/vmar_adtr/vmar_adtrConfigVersion.cmake

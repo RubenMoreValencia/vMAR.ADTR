@@ -1,0 +1,3 @@
+#include <stdio.h>
+#include "vmar_adtr/maturity.h"
+int main(void){const vmar_adtr_maturity_node n[]={{"y","punto_factual_observado",1},{"loss","senal_interna_transformacional",1}};const vmar_adtr_maturity_edge e[]={{"y","loss","relacion_sistemico_funcional","shared function"}};const vmar_adtr_projection p[]={{"y","S_obs","dato","entrada","medir","factual","a",""},{"loss","S_apr","loss","aprendizaje","medir","senal","b",""}};vmar_adtr_maturity_result r;vmar_adtr_status s=vmar_adtr_maturity_compute(n,2,e,1,p,2,NULL,&r);if(s)return (int)s;printf("%s: %.6f (%s)\n%s\n",VMAR_ADTR_MATURITY_RULES,r.score,r.category,r.decision);return 0;}

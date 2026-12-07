@@ -1,0 +1,5 @@
+Evidence reported by user (not directly collected from their machine):
+mac-final-clean: 22/22 CTest, 6.89s, no deployment mismatch warning in supplied transcript.
+F9-Final 1401/1401 Python mathematical checks; 3477/3477 recovery/metadata checks; 411 records; 198 relations; 18 ecosystem fields.
+Version modes: 6/6 PASS (prior macOS execution).
+ADTR-F9-Final R-C23 PASS: 1332 numeric fields, 411 recovered records, 198 relations, 18 ecosystem fields.

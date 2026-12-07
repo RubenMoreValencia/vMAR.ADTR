@@ -1,0 +1,150 @@
+[  2%] Building C object CMakeFiles/vmar_adtr.dir/src/model.c.o
+[  2%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/transformations.c.o
+[  3%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/model.c.o
+[  4%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/dynamics.c.o
+[  5%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/metrics.c.o
+[  6%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/graph.c.o
+[  7%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/ffi.c.o
+[  7%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/maturity.c.o
+[  7%] Building C object CMakeFiles/vmar_adtr.dir/src/transformations.c.o
+[  8%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/maturity_science.c.o
+[  9%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/trajectory.c.o
+[ 10%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/trajectory_sha256.c.o
+[ 11%] Building C object CMakeFiles/vmar_adtr.dir/src/metrics.c.o
+[ 12%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/trajectory_archive.c.o
+[ 14%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/relational_network.c.o
+[ 14%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/network_science.c.o
+[ 15%] Building C object CMakeFiles/vmar_adtr.dir/src/graph.c.o
+[ 16%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/engine_observation.c.o
+[ 17%] Building C object CMakeFiles/vmar_adtr.dir/src/dynamics.c.o
+[ 18%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/engine_observation_v2.c.o
+[ 19%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/consumer.c.o
+[ 20%] Building C object CMakeFiles/vmar_adtr.dir/src/ffi.c.o
+[ 21%] Building C object CMakeFiles/vmar_adtr.dir/src/maturity.c.o
+[ 22%] Building C object CMakeFiles/vmar_adtr.dir/src/maturity_science.c.o
+[ 23%] Building C object CMakeFiles/vmar_adtr.dir/src/trajectory.c.o
+[ 24%] Linking C shared library libvmar_adtr.so
+[ 25%] Building C object CMakeFiles/vmar_adtr.dir/src/trajectory_sha256.c.o
+[ 26%] Building C object CMakeFiles/vmar_adtr.dir/src/relational_network.c.o
+[ 27%] Building C object CMakeFiles/vmar_adtr.dir/src/trajectory_archive.c.o
+[ 27%] Built target vmar_adtr_shared
+[ 27%] Building C object CMakeFiles/vmar_adtr.dir/src/network_science.c.o
+[ 28%] Building C object CMakeFiles/vmar_adtr.dir/src/engine_observation.c.o
+[ 29%] Building C object CMakeFiles/vmar_adtr.dir/src/engine_observation_v2.c.o
+[ 30%] Building C object CMakeFiles/vmar_adtr.dir/src/consumer.c.o
+[ 31%] Building C object CMakeFiles/test_adtr_shared.dir/tests/test_adtr.c.o
+[ 32%] Building C object CMakeFiles/test_dynamics_shared.dir/tests/test_dynamics.c.o
+[ 33%] Building C object CMakeFiles/test_ffi_shared.dir/tests/test_ffi.c.o
+[ 34%] Building C object CMakeFiles/test_maturity_shared.dir/tests/test_maturity.c.o
+[ 35%] Linking C executable test_ffi_shared
+[ 35%] Built target test_ffi_shared
+[ 36%] Linking C static library libvmar_adtr.a
+[ 37%] Building C object CMakeFiles/test_trajectory_shared.dir/tests/test_trajectory.c.o
+[ 38%] Linking C executable test_adtr_shared
+[ 39%] Linking C executable test_dynamics_shared
+[ 40%] Building C object CMakeFiles/test_maturity_science_shared.dir/tests/test_maturity_science.c.o
+[ 40%] Built target vmar_adtr
+[ 40%] Built target test_adtr_shared
+[ 41%] Linking C executable test_maturity_shared
+[ 41%] Built target test_dynamics_shared
+[ 42%] Building C object CMakeFiles/test_trajectory_archive_shared.dir/tests/test_trajectory_archive.c.o
+[ 43%] Linking C executable test_trajectory_shared
+[ 44%] Building C object CMakeFiles/example_adtr_f7_final.dir/examples/c/06_archive.c.o
+[ 45%] Linking C executable test_maturity_science_shared
+[ 45%] Built target test_maturity_shared
+[ 46%] Building C object CMakeFiles/example_adtr_f7.dir/examples/c/05_generalized_trajectory.c.o
+[ 47%] Building C object CMakeFiles/example_adtr_f6_science.dir/examples/c/04_scientific_maturity.c.o
+[ 47%] Built target test_maturity_science_shared
+[ 48%] Linking C executable example_adtr_f6_science
+[ 49%] Linking C executable example_adtr_f7_final
+[ 50%] Building C object CMakeFiles/example_adtr_f6.dir/examples/c/03_maturity.c.o
+[ 51%] Linking C executable example_adtr_f7
+[ 51%] Built target test_trajectory_shared
+[ 51%] Built target example_adtr_f7_final
+[ 52%] Building C object CMakeFiles/emit_adtr_f2.dir/tests/emit_adtr_f2.c.o
+[ 52%] Built target example_adtr_f6_science
+[ 53%] Linking C executable test_trajectory_archive_shared
+[ 54%] Linking C executable example_adtr_f6
+[ 55%] Building C object CMakeFiles/example_adtr_f2.dir/examples/c/01_referential_network.c.o
+[ 56%] Building C object CMakeFiles/emit_adtr_f3.dir/tests/emit_adtr_f3.c.o
+[ 56%] Linking C executable example_adtr_f2
+[ 56%] Built target example_adtr_f7
+[ 56%] Built target test_trajectory_archive_shared
+[ 56%] Built target example_adtr_f6
+[ 57%] Building C object CMakeFiles/example_adtr_ffi.dir/examples/consumer_cmake/main.c.o
+[ 58%] Building C object CMakeFiles/test_relational_network.dir/tests/test_relational_network.c.o
+[ 58%] Built target example_adtr_f2
+[ 59%] Linking C executable emit_adtr_f2
+[ 60%] Building C object CMakeFiles/example_adtr_f3.dir/examples/c/02_dynamic_coupling.c.o
+[ 61%] Linking C executable emit_adtr_f3
+[ 61%] Building C object CMakeFiles/test_relational_network_shared.dir/tests/test_relational_network.c.o
+[ 62%] Linking C executable example_adtr_ffi
+[ 62%] Built target emit_adtr_f3
+[ 63%] Linking C executable example_adtr_f3
+[ 64%] Linking C executable test_relational_network
+[ 64%] Built target emit_adtr_f2
+[ 65%] Linking C executable test_relational_network_shared
+[ 65%] Building C object CMakeFiles/example_adtr_f8.dir/examples/c/07_relational_network.c.o
+[ 65%] Built target example_adtr_ffi
+[ 66%] Building C object CMakeFiles/test_network_science.dir/tests/test_network_science.c.o
+[ 67%] Building C object CMakeFiles/test_network_science_shared.dir/tests/test_network_science.c.o
+[ 67%] Built target test_relational_network_shared
+[ 67%] Built target example_adtr_f3
+[ 67%] Built target test_relational_network
+[ 68%] Building C object CMakeFiles/example_adtr_f8_final.dir/examples/c/08_network_science.c.o
+[ 69%] Building C object CMakeFiles/test_engine_observation_static.dir/tests/test_engine_observation.c.o
+[ 70%] Linking C executable example_adtr_f8
+[ 71%] Building C object CMakeFiles/test_engine_observation_shared.dir/tests/test_engine_observation.c.o
+[ 72%] Linking C executable test_network_science_shared
+[ 73%] Linking C executable test_engine_observation_static
+[ 74%] Linking C executable test_network_science
+[ 75%] Linking C executable test_engine_observation_shared
+[ 75%] Built target test_network_science_shared
+[ 75%] Built target example_adtr_f8
+[ 75%] Built target test_network_science
+[ 75%] Building C object CMakeFiles/adtr_f9_capture.dir/adapters/f9/capture.c.o
+[ 75%] Built target test_engine_observation_shared
+[ 76%] Linking C executable example_adtr_f8_final
+[ 76%] Built target test_engine_observation_static
+[ 77%] Building C object CMakeFiles/test_engine_v2_static.dir/tests/test_engine_observation_v2.c.o
+[ 78%] Building C object CMakeFiles/adtr_f9_intermotor.dir/adapters/f9/intermotor.c.o
+[ 78%] Building C object CMakeFiles/test_engine_v2_shared.dir/tests/test_engine_observation_v2.c.o
+[ 79%] Building C object CMakeFiles/adtr_inspect.dir/tools/adtr_inspect.c.o
+[ 80%] Linking C executable adtr_f9_capture
+[ 81%] Linking C executable test_engine_v2_static
+[ 82%] Linking C executable test_engine_v2_shared
+[ 83%] Linking C executable adtr_inspect
+[ 83%] Built target example_adtr_f8_final
+[ 83%] Built target adtr_f9_capture
+[ 83%] Built target test_engine_v2_static
+[ 84%] Linking C executable adtr_f9_intermotor
+[ 85%] Building C object CMakeFiles/test_consumer_static.dir/tests/test_consumer.c.o
+[ 86%] Building C object CMakeFiles/test_consumer_shared.dir/tests/test_consumer.c.o
+[ 86%] Built target adtr_inspect
+[ 87%] Building C object CMakeFiles/test_adtr.dir/tests/test_adtr.c.o
+[ 87%] Built target test_engine_v2_shared
+[ 87%] Built target adtr_f9_intermotor
+[ 88%] Building C object CMakeFiles/test_dynamics.dir/tests/test_dynamics.c.o
+[ 89%] Building C object CMakeFiles/test_ffi.dir/tests/test_ffi.c.o
+[ 90%] Building C object CMakeFiles/test_maturity.dir/tests/test_maturity.c.o
+[ 91%] Linking C executable test_consumer_static
+[ 92%] Linking C executable test_ffi
+[ 92%] Linking C executable test_consumer_shared
+[ 93%] Linking C executable test_dynamics
+[ 93%] Built target test_consumer_static
+[ 94%] Building C object CMakeFiles/test_maturity_science.dir/tests/test_maturity_science.c.o
+[ 94%] Built target test_ffi
+[ 95%] Linking C executable test_maturity
+[ 96%] Building C object CMakeFiles/test_trajectory.dir/tests/test_trajectory.c.o
+[ 96%] Built target test_dynamics
+[ 97%] Linking C executable test_adtr
+[ 97%] Built target test_consumer_shared
+[ 98%] Building C object CMakeFiles/test_trajectory_archive.dir/tests/test_trajectory_archive.c.o
+[ 98%] Built target test_maturity
+[ 98%] Built target test_adtr
+[ 98%] Linking C executable test_maturity_science
+[ 98%] Built target test_maturity_science
+[ 99%] Linking C executable test_trajectory
+[100%] Linking C executable test_trajectory_archive
+[100%] Built target test_trajectory
+[100%] Built target test_trajectory_archive

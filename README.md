@@ -1,4 +1,29 @@
-# vMAR.ADTR — Transformational-Referential Dynamic Learning (C23)
+# vMAR.ADTR — Scientific infrastructure for heterogeneous knowledge
+
+**Source distribution 1.0.0 · native kernel 0.3.0 · FFI ABI 1.0 · MIT**
+
+vMAR.ADTR identifies, observes, preserves, relates and interprets knowledge produced by heterogeneous systems. It is not an additional learning or control engine. C23 is the single scientific implementation; Python and R consume it, while separate R/Python references independently check its experimental mathematics.
+
+[Español](README.es.md) · [Scientific specification](docs/SCIENTIFIC_SPECIFICATION.md) · [Architecture](docs/ARCHITECTURE.md) · [C23](docs/API_C23.md) · [Python](docs/API_PYTHON.md) · [R](docs/API_R.md) · [Evidence](docs/EXPERIMENTAL_EVIDENCE.md) · [Engine integration](docs/ENGINE_INTEGRATION.md) · [Validation](docs/VALIDATION_REPORT.md) · [Publication](docs/PUBLISHING.md)
+
+### Quick start (Linux/macOS)
+
+Use CMake >=3.25 (recommended), Clang supporting C23/C2x and Python >=3.10. On macOS set `MACOSX_DEPLOYMENT_TARGET` to the supported target before configuration (15.7 was validated locally); use the same target in CMake.
+
+```sh
+cmake -S . -B build-release -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYPE=Release -DVMAR_ADTR_BUILD_SHARED=ON -DVMAR_ADTR_BUILD_TESTS=ON
+cmake --build build-release -j 4
+ctest --test-dir build-release --output-on-failure
+./build-release/adtr_inspect network-summary evidencia/F9_Final/extended/linux-final/ecosystem.adtrnw
+python3 scripts/validate_release.py build-release my-release
+cmake --install build-release --prefix "$HOME/.local/vmar-adtr"
+```
+
+On macOS add `-DCMAKE_OSX_DEPLOYMENT_TARGET=15.7` (or the explicit target of your environment). Use a new run ID for each validation. The archive contains source, not a universal binary, and has not been uploaded to GitHub or PyPI by this delivery. Optional Python ML/RL integration and native Image integration are not prerequisites for the ADTR core; see validation scope. Release metadata and native compatibility versions are intentionally distinct.
+
+## Historical development record (F2–F10)
+
+The dated candidate statuses below describe earlier milestones, not outstanding failures of the current distribution. The release validation report supersedes those statuses.
 
 **ADTR-F2–F5 independently validated on the researcher's macOS C23/RStudio environment · C23 kernel 0.3.0 · stable FFI ABI 1.0 · MIT**
 
@@ -87,9 +112,6 @@ PASS (255 records), figure and hashes. **F4:** CTest 6/6, Python 8/8, R–C23
 PASS (104 records), 20 SHA-256 entries. **F5:** genuine `vMAR.MLP.RL` native
 integration, Python 11/11 PASS, independent R–C23 **PASS (312 records,
 150 states, six runs)**, RStudio figure generated, **21 SHA-256 entries**.
-The researcher also confirmed AppleClang **Release** CMake build and
-**CTest 6/6 PASS** after activating test assertions in both build modes,
-and successful consumption of the installed CMake package through FFI 1.0.
 These are fixed recorded test scenarios, not claims of domain-wide or causal
 validity. MIT License, © 2026 Rubén Alexander More Valencia.
 
@@ -196,3 +218,35 @@ Then generate continuous dynamics with `source("reference/plot_in_RStudio_F5.R")
 and run `scripts/sha256_f5.sh` with original ADTR R, vMAR.ML, and
 vMAR.MLP.RL paths. See [F5 contracts](docs/F5_RL_CONTRACTS_AND_VALIDATION.md)
 and the complete Spanish CLion/RStudio sequence in [README.es.md](README.es.md).
+
+## ADTR-F6 candidate
+See [scientific contract and validation](docs/F6_SCIENTIFIC_CONTRACT.md). Native maturity API is additive; R oracle pending.
+
+## ADTR-F6-Final candidate
+Additive C23 interval maturity API `evidence_interval_v1`; historical contracts remain intact. See [scientific contract and validation](docs/F6_FINAL.md) (Spanish). Run CTest and `reference/run_in_RStudio_F6_Final.R` from the root. Archived F2–F5 replay passed; extended R oracle and macOS validation remain pending. Not a published release.
+
+### ADTR-F7 integrated candidate
+
+Additive native `trajectory.h` API: persistent point identity, generalized coordinates, vector states, explicit precedence, artifact digest checks and TSV snapshots. See [F7 contract](docs/F7_CONTRACT.md), native example and independent R oracle. Historical F6 API/FFI preserved; candidate not a published release. R/macOS and full persistence review pending.
+
+## ADTR-F7-Final — integrated candidate
+
+The initial F7 candidate was approved on macOS and RStudio. Additive native `trajectory_archive.h`: bounded canonical persistence, append-only verification records with retained bytes, traceability intervals and F6 bridge. See [scientific contract and reproducible gates](docs/F7_FINAL.md) (Spanish). Build `build-f7-final`, run CTest, `python3 scripts/validate_f7_final.py build-f7-final`, and `source('reference/run_in_RStudio_F7_Final.R', encoding='UTF-8')`. Linux validation complete within the tested scope; final macOS/RStudio gates pending. Archive is not signed or encrypted; SHA-256 does not establish authenticity.
+
+## ADTR-F8 candidate
+Additive `relational_network_v1` native API. See [F8 contract](docs/F8_CONTRACT.md). Run `python3 scripts/validate_f8.py build-f8` after building.
+
+## ADTR-F8-Final candidate
+Additive native `network_bundle_v1` and `contextual_network_interval_v1`; see [contract](docs/F8_FINAL.md). Validate with `python3 scripts/validate_f8_final.py build-f8-final` after building. FFI ABI 1.0 unchanged.
+
+## F9 candidate
+
+Optional observational consumers of audited vMAR engine source snapshots, independent of the ADTR core. See [F9 contract](docs/F9_CONTRACT.md). `python3 scripts/validate_f9.py build-f9` replays archived native outputs; `scripts/run_f9_engines.py` runs the producers afresh. Image and full intermotor coverage are not yet complete.
+
+## F9-Final consolidation candidate
+
+See [docs/F9_FINAL.md](docs/F9_FINAL.md). Additive generalized engine observation API, optional pinned engine source subset (MIT licenses included), isolated version-aware scalar execution, extended native experiments and scoped F6–F7–F8 integration. Linux validation completed for strict protocol and extended experiments; full version gate, macOS/R and native Image integration remain open. `python3 scripts/validate_f9_final.py build-f9-final mac-final` (after CMake build) runs the historical regression and fresh engine experiments; no external ZIPs required.
+
+### F10 candidate — scientific consumer
+
+Additive read-only archive/network inspection and native maturity evaluation: see [F10 science](docs/F10_SCIENCE.md) and [F10 usage](docs/F10_USAGE.md). C23, Python subprocess consumer and base R interface. Historical ABI 1.0 retained; no new motor dependency. Image native integration remains pending.

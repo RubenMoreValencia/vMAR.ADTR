@@ -1,0 +1,8 @@
+Evidence reported by researcher in conversation (not direct inspection of Mac files), 2026-12-06:
+macOS CTest 12/12 PASS, 4.32 sec.
+F7 independent Python graph reference: 72/72 PASS
+F7 SHA-256 vs hashlib: 15/15 PASS
+F2 345/345; F3 255/255; F4 104/104; F5 312/312.
+F6 examples reproduced.
+ADTR-F7 R-C23 PASS: 72 records (8 summary, 64 precedence), executed twice.
+F7-Final implementation explicitly approved.

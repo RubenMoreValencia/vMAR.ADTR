@@ -1,0 +1,3 @@
+23 historical source/header/test files checked against F6 ZIP.
+Changed historical paths: ['Makefile', 'CMakeLists.txt']
+Historical F6 and scientific F6 CSV byte-identical.

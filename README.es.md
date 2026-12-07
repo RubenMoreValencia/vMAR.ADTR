@@ -1,4 +1,27 @@
-# vMAR.ADTR — Aprendizaje Dinámico Transformacional-Referencial en C23
+# vMAR.ADTR — Infraestructura científica transversal de DSNeuralRNAS
+
+**Distribución fuente 1.0.0 · núcleo C23 0.3.0 · ABI FFI 1.0 · MIT**
+
+ADTR identifica, observa, conserva, relaciona e interpreta el conocimiento de sistemas heterogéneos respetando sus fundamentos matemáticos, contexto, evolución y evidencias. No sustituye los mecanismos de producción de conocimiento ni interviene por sí mismo en el aprendizaje.
+
+[English](README.md) · [Especificación científica](docs/SCIENTIFIC_SPECIFICATION.md) · [Arquitectura](docs/ARCHITECTURE.md) · [API C23](docs/API_C23.md) · [Python](docs/API_PYTHON.md) · [R](docs/API_R.md) · [Evidencias](docs/EXPERIMENTAL_EVIDENCE.md) · [Nuevos motores](docs/ENGINE_INTEGRATION.md) · [Validación](docs/VALIDATION_REPORT.md) · [Publicación](docs/PUBLISHING.md)
+
+### Instalación rápida
+
+```sh
+# En macOS, ajuste la versión objetivo a su entorno; se verificó 15.7.
+export MACOSX_DEPLOYMENT_TARGET=15.7
+cmake -S . -B build-release -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=15.7 -DVMAR_ADTR_BUILD_SHARED=ON -DVMAR_ADTR_BUILD_TESTS=ON
+cmake --build build-release -j 4
+python3 scripts/validate_release.py build-release mi-release
+cmake --install build-release --prefix "$HOME/.local/vmar-adtr"
+```
+
+En Linux omita la variable y opción de macOS. Use una identidad nueva por ejecución. La distribución contiene fuentes, pruebas y evidencias; no binarios universales ni una publicación remota ya realizada. Python y R consumen el núcleo nativo; sus oráculos científicos son independientes. Las capacidades visuales nativas y las integraciones opcionales Python no probadas se declaran expresamente en el informe de validación.
+
+## Registro histórico del desarrollo F2–F10
+
+Los estados de candidatura siguientes corresponden a su etapa histórica. El informe de validación final establece el estado vigente.
 
 **ADTR-F2–F5 validados independientemente en macOS con C23 y RStudio · Núcleo C23 0.3.0 · ABI FFI estable 1.0 · Licencia MIT**
 
@@ -144,7 +167,7 @@ El contrato extendido y el alcance real del port se detallan en [F2_CONTRACTS_AN
 - La copia original R tiene campos de metadatos de paquete pendientes de revisión; este bundle no los modifica.
 - Esta versión no debe publicarse como validación empírica de causalidad ni como traslado completo de Nivel 4–5.
 
-**Estado F2:** CMake/AppleClang, CTest 2/2, Make y oráculo R–C23 (345 registros) PASS según evidencia comunicada por Rubén. **F3:** CTest 4/4, Make y R–C23 (255 registros) PASS; hashes y figura documentados. **F4:** Mac CTest 6/6, Python 8/8 y R–C23 (104 registros) PASS; 20 hashes documentados por Rubén. **F5:** integración real `vMAR.MLP.RL`, Python 11/11 PASS, oráculo R–C23 PASS (312 registros, 150 estados, seis trayectorias), figura dinámica generada y **21 huellas SHA-256**. **Publicación:** compilación CMake `Release` con AppleClang y CTest **6/6 PASS**, con aserciones de prueba activas, e instalación/consumo externo de la API FFI 1.0 confirmados. Se trata de validaciones reproducibles de estos escenarios, no de inferencia causal ni de generalización empírica universal.
+**Estado F2:** CMake/AppleClang, CTest 2/2, Make y oráculo R–C23 (345 registros) PASS según evidencia comunicada por Rubén. **F3:** CTest 4/4, Make y R–C23 (255 registros) PASS; hashes y figura documentados. **F4:** Mac CTest 6/6, Python 8/8 y R–C23 (104 registros) PASS; 20 hashes documentados por Rubén. **F5:** integración real `vMAR.MLP.RL`, Python 11/11 PASS, oráculo R–C23 PASS (312 registros, 150 estados, seis trayectorias), figura dinámica generada y **21 huellas SHA-256**. Se trata de validaciones reproducibles de estos escenarios, no de inferencia causal ni de generalización empírica universal.
 
 ---
 
@@ -368,3 +391,35 @@ La clasificación de ADTR es **observacional y exploratoria**: una etiqueta
 de acoplamiento fuerte no significa por sí sola que un agente aprendió una
 política mejor. Se conservan las series intermedias para estudiar ambas
 posibilidades sin modificar retrospectivamente este contraste.
+
+## Candidato ADTR-F6
+Consultar [contrato científico y validación](docs/F6_SCIENTIFIC_CONTRACT.md). API C adicional; oráculo R pendiente.
+
+## ADTR-F6-Final (candidato)
+API C23 complementaria de madurez por intervalos `evidence_interval_v1`, sin modificar contratos históricos. Consulte [contrato y validación](docs/F6_FINAL.md). Ejecute CTest y `reference/run_in_RStudio_F6_Final.R` desde la raíz. La equivalencia con los registros archivados F2–F5 se ha reproducido; el oráculo R ampliado y la ejecución macOS del candidato siguen pendientes. No es una versión publicada.
+
+### ADTR-F7 — candidato integrado
+
+Nuevo contrato C23 `include/vmar_adtr/trajectory.h`: identidad persistente, coordenadas generalizadas, estados vectoriales, precedencia explícita y verificación SHA-256 de bytes. Véase [contrato F7](docs/F7_CONTRACT.md), `examples/c/05_generalized_trajectory.c` y `reference/run_in_RStudio_F7.R`. F6 permanece intacto; no se amplía ABI FFI. Candidato no publicado, pendiente de validación R/macOS y revisión de persistencia completa.
+
+## ADTR-F7-Final — candidato integrado
+
+F7 inicial fue aprobado en macOS y RStudio (12/12 CTest, 72/72 referencia R y Python, 15/15 SHA-256, 1.016/1.016 regresión F2–F5). El nuevo módulo de persistencia, historial y trazabilidad no modifica los contratos históricos. Consulte [contrato científico y guía reproducible](docs/F7_FINAL.md). Compilar en `build-f7-final`, ejecutar CTest, `python3 scripts/validate_f7_final.py build-f7-final` y `source('reference/run_in_RStudio_F7_Final.R', encoding='UTF-8')`. Candidato final validado en Linux, pendiente de macOS/RStudio. Las verificaciones previas se conservan con sus bytes; el archivo no es firmado ni cifrado.
+
+## ADTR-F8 candidato
+API nativa aditiva `relational_network_v1`. Contrato: [F8](docs/F8_CONTRACT.md). Validación: `python3 scripts/validate_f8.py build-f8`.
+
+## ADTR-F8-Final candidato
+Persistencia integral de redes, comparación contextual e intervalos de diversidad y conectividad integrados con F6–F7. Véase [contrato](docs/F8_FINAL.md). Validación: `python3 scripts/validate_f8_final.py build-f8-final` después de compilar. ABI FFI 1.0 intacta.
+
+## F9 candidato
+
+Adaptadores observacionales opcionales para snapshots auditados de motores vMAR. Véase [contrato F9](docs/F9_CONTRACT.md). `python3 scripts/validate_f9.py build-f9` reproduce observaciones archivadas; `scripts/run_f9_engines.py` ejecuta los productores nativos. La integración visual y la cobertura intermotor completa quedan pendientes.
+
+## Candidato ADTR-F9-Final
+
+Consultar [docs/F9_FINAL.md](docs/F9_FINAL.md). API generalizada aditiva, fuentes auditadas opcionales con licencias MIT, ejecución aislada por versiones y experimentos nativos de RL/dinámica, meta-control y recalibración. Regresión y banco ampliado aprobados en Linux. Pendientes: batería completa de perfiles de versión, macOS/R e integración nativa vMAR.Image. Tras compilar con CMake, ejecutar `python3 scripts/validate_f9_final.py build-f9-final mac-final`, sin ZIP externos.
+
+### F10 Candidato — consumidor científico
+
+Consulta nativa de archivos, redes y madurez desde C23, Python y R. Véanse [especificación consolidada](docs/F10_SCIENCE.md) y [manual de utilización](docs/F10_USAGE.md). Se conserva la ABI FFI 1.0 y la independencia de los oráculos. Image continúa pendiente.

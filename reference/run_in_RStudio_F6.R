@@ -1,0 +1,16 @@
+# Run from project root after building CMake build-f6.
+source('reference/F6/original/01_validacion_adtr.R', encoding='UTF-8')
+source('reference/F6/original/08_ecosistema_adtr.R', encoding='UTF-8')
+exe <- Sys.getenv('ADTR_F6_EXE', 'build-f6/test_maturity')
+stopifnot(file.exists(exe))
+dir.create('evidencia/F6', recursive=TRUE, showWarnings=FALSE)
+lines <- system2(exe, '--csv', stdout=TRUE)
+stopifnot(is.null(attr(lines,'status')))
+actual <- read.csv(text=paste(lines,collapse='\n'), stringsAsFactors=FALSE)
+n <- data.frame(id=c('y','loss','eta'),tipo_punto=c('punto_factual_observado',rep('senal_interna_transformacional',2)),indice_trazabilidad=1,cobertura_referencial=1,diversidad_funcional=1)
+e <- data.frame(from=c('y','loss','loss','eta'),to=c('loss','eta','eta','y'),tipo_relacion=c('relacion_sistemico_funcional','relacion_por_sistema','relacion_dinamica_coordinada','acoplamiento_interpretado_fuerte'),peso=1,justificacion=letters[1:4])
+p <- data.frame(punto=c('y','loss','eta','y'),sistema=c('S_obs','S_apr','S_ctrl','S_learned'),representacion=c('dato','loss','tasa','evidencia aprendida'),rol=c('entrada','aprendizaje','control','salida'),funcion=c('medir','medir','ajustar','predecir'),naturaleza=c('factual','senal','senal','modelo'),fuente_programatica=letters[1:4])
+w <- setNames(c(.08,.12,.08,.08,.08,.06,.08,.08,.08,.06,.06,.08,.08,.06), evaluar_indicadores_madurez_adtr(n,e,p)$indicador)
+expected <- list()
+for(k in 1:5){nn<-n;ee<-e[seq_len(min(k,4)),,drop=FALSE];pp<-p;id<-paste0('full',k);if(k==5){id<-'sparse';nn<-n[1:2,];nn$tipo_punto[2]<-'otro';nn$indice_trazabilidad<-.5;ee<-e[1,,drop=FALSE];pp<-p[1,,drop=FALSE]};a<-analizar_madurez_ecosistemica_adtr(nn,ee,pp);i<-a$indicadores; l<-as.integer(a$niveles_relacion$evidencia_actual); flags<-as.integer(all(i$cumple[c(2,4,5)]))+2L*as.integer(i$cumple[11])+4L*(1L-l[4])+8L*(1L-l[5]);expected[[k]]<-data.frame(case=id,indicator=i$indicador,value=as.numeric(i$valor),meets=as.integer(i$cumple),weight=unname(w[i$indicador]/sum(w)),score=a$indice_madurez$indice_madurez_ecosistemica,category=a$indice_madurez$nivel_madurez,decision=a$decision_funcional$decision,l1=l[1],l2=l[2],l3=l[3],l4=l[4],l5=l[5],flags=flags)}
+ref<-do.call(rbind,expected); key<-function(x)paste(x$case,x$indicator);stopifnot(!anyDuplicated(key(actual)),setequal(key(actual),key(ref))); actual<-actual[match(key(ref),key(actual)),];for(col in names(ref)){if(is.numeric(ref[[col]]))stopifnot(all(abs(ref[[col]]-actual[[col]])<1e-10))else stopifnot(all(ref[[col]]==actual[[col]]))};write.csv(ref,'evidencia/F6/R_reference.csv',row.names=FALSE);write.csv(actual,'evidencia/F6/C23_comparison.csv',row.names=FALSE);cat('ADTR-F6 R-C23 PASS:',nrow(ref),'indicator records\n');capture.output(sessionInfo(),file='evidencia/F6/R_session.txt')

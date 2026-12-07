@@ -1,0 +1,7 @@
+factory_seed21_tp2: TD_fijo 2.1657 -> 2.0673; cambios_greedy=0, ADTR_L4=1, ADTR_L5=1
+factory_seed21_tp8: TD_fijo 2.1657 -> 2.0683; cambios_greedy=0, ADTR_L4=1, ADTR_L5=1
+factory_seed37_tp2: TD_fijo 2.2075 -> 2.0851; cambios_greedy=0, ADTR_L4=1, ADTR_L5=1
+factory_seed37_tp8: TD_fijo 2.2075 -> 2.0859; cambios_greedy=0, ADTR_L4=1, ADTR_L5=1
+factory_seed51_tp2: TD_fijo 2.51 -> 2.3821; cambios_greedy=0, ADTR_L4=1, ADTR_L5=1
+factory_seed51_tp8: TD_fijo 2.51 -> 2.3837; cambios_greedy=0, ADTR_L4=1, ADTR_L5=1
+ADTR-F5 exports: 150 states, 312 native results, 6 paired-arm runs

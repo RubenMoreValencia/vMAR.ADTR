@@ -1,0 +1,3 @@
+# Optional audited engine source subset
+
+`vMAR_F9_Auditados/` contains the exact 81 source/header files from the frozen F9 producer manifest (from the user-provided archives vMAR_Proyecto.zip and vMAR.Prototypes.zip). Six original MIT license files accompany the subset. This is not a distribution of the complete motor projects, and no engine source is an obligatory ADTR core dependency. The two prototype fixture headers used by the extended experiment are exact copies of PT-F3/PT-F3-F2 test fixtures (MIT license in prototypes/LICENSE). The run scripts check source hashes; files are not modified by them. Do not use this subset as a replacement for your active engine workspace. No vMAR.Image C23 sources were available.

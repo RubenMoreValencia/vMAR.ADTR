@@ -1,0 +1,1 @@
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -fPIC -dynamiclib src/model.c src/transformations.c src/metrics.c src/graph.c  -lm -o build/libvmar_adtr.dylib

@@ -1,0 +1,8 @@
+vMAR.Prototypes	0.3.2	F9-controlled	class-11	centroid_x	vMAR.Prototypes:class-11:centroid_x:0		controlled	feature_x	revision	vmar_proto_incremental_describe	revision	0	2	native
+vMAR.Prototypes	0.3.2	F9-controlled	class-11	centroid_y	vMAR.Prototypes:class-11:centroid_y:0		controlled	feature_y	revision	vmar_proto_incremental_describe	revision	0	1	native
+vMAR.Prototypes	0.3.2	F9-controlled	class-22	centroid_x	vMAR.Prototypes:class-22:centroid_x:0		controlled	feature_x	revision	vmar_proto_incremental_describe	revision	0	7	native
+vMAR.Prototypes	0.3.2	F9-controlled	class-22	centroid_y	vMAR.Prototypes:class-22:centroid_y:0		controlled	feature_y	revision	vmar_proto_incremental_describe	revision	0	5	native
+vMAR.Prototypes	0.3.2	F9-controlled	class-11	centroid_x	vMAR.Prototypes:class-11:centroid_x:1	vMAR.Prototypes:class-11:centroid_x:0	controlled	feature_x	revision	vmar_proto_incremental_describe	revision	1	2	native
+vMAR.Prototypes	0.3.2	F9-controlled	class-11	centroid_y	vMAR.Prototypes:class-11:centroid_y:1	vMAR.Prototypes:class-11:centroid_y:0	controlled	feature_y	revision	vmar_proto_incremental_describe	revision	1	1.3333333333333333	native
+vMAR.Prototypes	0.3.2	F9-controlled	class-22	centroid_x	vMAR.Prototypes:class-22:centroid_x:1	vMAR.Prototypes:class-22:centroid_x:0	controlled	feature_x	revision	vmar_proto_incremental_describe	revision	1	7.666666666666667	native
+vMAR.Prototypes	0.3.2	F9-controlled	class-22	centroid_y	vMAR.Prototypes:class-22:centroid_y:1	vMAR.Prototypes:class-22:centroid_y:0	controlled	feature_y	revision	vmar_proto_incremental_describe	revision	1	5	native

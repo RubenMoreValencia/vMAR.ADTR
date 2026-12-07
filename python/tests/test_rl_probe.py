@@ -70,8 +70,10 @@ class F5ProbeContracts(unittest.TestCase):
                                gamma=math.nan)
 
     def test_native_rl_m01_integration_when_available(self):
-        if importlib.util.find_spec("vmar_mlp_rl") is None:
-            self.skipTest("optional vMAR.MLP.RL not installed; run on Mac with native library")
+        missing = [name for name in ("vmar_mlp_rl", "vmar_ml")
+                   if importlib.util.find_spec(name) is None]
+        if missing:
+            self.skipTest("optional integration dependencies unavailable: " + ", ".join(missing))
         import importlib.util as util
         script = Path(__file__).resolve().parents[2] / "examples/python/03_fitted_q_adtr_f5.py"
         spec = util.spec_from_file_location("adtr_f5_example", script)

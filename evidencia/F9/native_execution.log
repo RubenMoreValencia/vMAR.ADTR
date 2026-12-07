@@ -1,0 +1,8 @@
+F9 native capture: 88 samples T=[1.000000,1.000000]
+F9 native capture: 43 samples T=[1.000000,1.000000]
+F9 independent recovery: 88/88 observations, 73 explicit edges, exact SHA-256 PASS
+F9 independent analytic/algebraic checks: 66/66 PASS; MLP training decrease observed (not independent optimizer parity)
+F9 independent intermotor network: 22/22 relations, 66/66 evidence bindings, bundle SHA PASS
+F9 scoped F6-F7-F8 maturity: independent interval PASS
+F9 MLP-ML functional network: nodes=33 points=3 supported=22 arcs=2
+F9 MLP-ML scoped maturity: [0.388889,0.722222], ED/RM unknown

@@ -1,0 +1,27 @@
+{
+  "protocol": "ADTR-F5-v1",
+  "source_engine": "vmar-mlp-rl",
+  "reviewed_upstream_revision": "8c1779ebaea77df594afd76be580c88c3346c47a",
+  "observed_source_revision": "unverified-local",
+  "seeds": [
+    21,
+    37,
+    51
+  ],
+  "rl_binary_sha256": "aa3710d29917205d7fe61ad9687eadd69ce35468563b7a7fc22c6e20fddbb87d",
+  "target_periods": [
+    2,
+    8
+  ],
+  "updates": 24,
+  "controlled_factor": "target_period",
+  "environment": "factory-C23",
+  "training_replay": "native factory; paired per seed",
+  "heldout_probe": "native factory; disjoint seed and fixed Bellman targets",
+  "probe_loss": "native Network.loss_gradient on fixed full-vector Bellman targets",
+  "gradient_norm": "L2 norm of native C23 gradient for this fixed probe",
+  "td_rmse": "separate fixed-bank Bellman diagnostic; not a gradient",
+  "total_observations": 150,
+  "native_results": 312,
+  "observational_only": true
+}

@@ -1,0 +1,126 @@
+profile	generalized_trajectory_v1
+record	0	0	1	0	2	1	0	vMAR.MLP:xor:loss:0	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:0	captured producer observation; not scientific validation	89fc580034a3c8a67753415839d2812cf85269f5da348a7b194791121285fc21
+value	0	0	0.37157096958983316
+record	1	0	1	0	2	1	0	vMAR.MLP:xor:gradient_norm:0	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:0	captured producer observation; not scientific validation	e9bf1be57a950028d0aadda2efbee14c5128f37a19e6ae28d8ef64a9ace4a3ab
+value	1	0	0.56094257606052011
+record	2	0	1	1	2	1	1	vMAR.MLP:xor:loss:1	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:1	captured producer observation; not scientific validation	be8576472cccb6a365fece9f4364c029d405c7ca43d4cb1393e26fee58da9df2
+value	2	0	0.35948684412160714
+edge	vMAR.MLP:xor:loss:0	vMAR.MLP:xor:loss:1
+record	3	0	1	1	2	1	1	vMAR.MLP:xor:gradient_norm:1	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:1	captured producer observation; not scientific validation	94babb1633dc3a17f0bbd307bfbeaf75b38ef01290978a3c665c5db09b733a85
+value	3	0	0.56094257606052011
+edge	vMAR.MLP:xor:gradient_norm:0	vMAR.MLP:xor:gradient_norm:1
+record	4	0	1	2	2	1	1	vMAR.MLP:xor:loss:2	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:2	captured producer observation; not scientific validation	add6aadcdc70bb1dc00efc97f5f027beb6e01bb8b5ef2dde910717c7235fada6
+value	4	0	0.34835368297408492
+edge	vMAR.MLP:xor:loss:1	vMAR.MLP:xor:loss:2
+record	5	0	1	2	2	1	1	vMAR.MLP:xor:gradient_norm:2	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:2	captured producer observation; not scientific validation	80a3c149c5617cf81759a2c68e3bb050e680a3d727030d99ee72b78aa7472b57
+value	5	0	0.53841427447318635
+edge	vMAR.MLP:xor:gradient_norm:1	vMAR.MLP:xor:gradient_norm:2
+record	6	0	1	3	2	1	1	vMAR.MLP:xor:loss:3	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:3	captured producer observation; not scientific validation	6b9d8b62c2985abc6e4a17aa0b65bf6237086f81ff9f8896e9e3435590c61ea4
+value	6	0	0.33809640275694031
+edge	vMAR.MLP:xor:loss:2	vMAR.MLP:xor:loss:3
+record	7	0	1	3	2	1	1	vMAR.MLP:xor:gradient_norm:3	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:3	captured producer observation; not scientific validation	a857e63686a344690d36c4d7b8ded8681724fff2fdfe42a17c7193db3b881713
+value	7	0	0.51679855689914755
+edge	vMAR.MLP:xor:gradient_norm:2	vMAR.MLP:xor:gradient_norm:3
+record	8	0	1	4	2	1	1	vMAR.MLP:xor:loss:4	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:4	captured producer observation; not scientific validation	ec2e3f33930b098f8895f1b4d19af80417fcce0ba87f7938c77ae6c2e014a004
+value	8	0	0.32864597619175351
+edge	vMAR.MLP:xor:loss:3	vMAR.MLP:xor:loss:4
+record	9	0	1	4	2	1	1	vMAR.MLP:xor:gradient_norm:4	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:4	captured producer observation; not scientific validation	8a4aef0a46c00e37d2d17f02f551a3133f5bd5588e29d391f45d791cfc9621bd
+value	9	0	0.49605511115249057
+edge	vMAR.MLP:xor:gradient_norm:3	vMAR.MLP:xor:gradient_norm:4
+record	10	0	1	5	2	1	1	vMAR.MLP:xor:loss:5	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:5	captured producer observation; not scientific validation	ff3da1373c2c50d5994edab289701cf473473ccbefe4f07384ed34becc68562a
+value	10	0	0.31993891297993704
+edge	vMAR.MLP:xor:loss:4	vMAR.MLP:xor:loss:5
+record	11	0	1	5	2	1	1	vMAR.MLP:xor:gradient_norm:5	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:5	captured producer observation; not scientific validation	b794ccba07adb6ed77ea49590c0e455511fd853c9e7c28bc1aef50a99f725498
+value	11	0	0.4761460017251628
+edge	vMAR.MLP:xor:gradient_norm:4	vMAR.MLP:xor:gradient_norm:5
+record	12	0	1	6	2	1	1	vMAR.MLP:xor:loss:6	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:6	captured producer observation; not scientific validation	5b96cbad8b6cd3ad28ac66f813b15dcc320e1eafb175af4f24291a093c4294a1
+value	12	0	0.31191679097007452
+edge	vMAR.MLP:xor:loss:5	vMAR.MLP:xor:loss:6
+record	13	0	1	6	2	1	1	vMAR.MLP:xor:gradient_norm:6	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:6	captured producer observation; not scientific validation	784078f4fdbb4ee0641a67eeefeb32f067092e8c68d937292b7a22c21c7a92f9
+value	13	0	0.45703545364912085
+edge	vMAR.MLP:xor:gradient_norm:5	vMAR.MLP:xor:gradient_norm:6
+record	14	0	1	7	2	1	1	vMAR.MLP:xor:loss:7	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:7	captured producer observation; not scientific validation	6ee55e71589df93efbe40364366e2889c54b8f408613ca518bed2063ca86f637
+value	14	0	0.30452583176144044
+edge	vMAR.MLP:xor:loss:6	vMAR.MLP:xor:loss:7
+record	15	0	1	7	2	1	1	vMAR.MLP:xor:gradient_norm:7	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:7	captured producer observation; not scientific validation	cca338b5064f95c485fe9536473341483e914011bb300e8e2d100e1db2252d3f
+value	15	0	0.43868966414661981
+edge	vMAR.MLP:xor:gradient_norm:6	vMAR.MLP:xor:gradient_norm:7
+record	16	0	1	8	2	1	1	vMAR.MLP:xor:loss:8	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:8	captured producer observation; not scientific validation	6429cef7948d443735be1dec90cbb95e290aba547ebbe27ae465dc7468b16645
+value	16	0	0.29771651572260283
+edge	vMAR.MLP:xor:loss:7	vMAR.MLP:xor:loss:8
+record	17	0	1	8	2	1	1	vMAR.MLP:xor:gradient_norm:8	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:8	captured producer observation; not scientific validation	7722871f03ce440ea11407335147e74addf2b23ca0c06aaf1f5f76d21fbdb317
+value	17	0	0.42107663763172448
+edge	vMAR.MLP:xor:gradient_norm:7	vMAR.MLP:xor:gradient_norm:8
+record	18	0	1	9	2	1	1	vMAR.MLP:xor:loss:9	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:9	captured producer observation; not scientific validation	a4d4a8be235d74bcbd34493336e34b6d31e9934bf3f42f7ed6dfca80889eaa39
+value	18	0	0.29144323210052187
+edge	vMAR.MLP:xor:loss:8	vMAR.MLP:xor:loss:9
+record	19	0	1	9	2	1	1	vMAR.MLP:xor:gradient_norm:9	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:9	captured producer observation; not scientific validation	ca992eab0f049c125511106f8863fe32773befe5b3336e2001357dd046c535b7
+value	19	0	0.40416604044936039
+edge	vMAR.MLP:xor:gradient_norm:8	vMAR.MLP:xor:gradient_norm:9
+record	20	0	1	10	2	1	1	vMAR.MLP:xor:loss:10	8:vMAR.MLP5:0.1.2	3:xor4:loss	xor	F9-controlled	controlled	scalar	observed_output	loss	numeric		loss	mse	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:loss:10	captured producer observation; not scientific validation	0564d97604d68f24cc0d0a4b098b3f7f1879a0da14629369f712b081a28cf717
+value	20	0	0.28566396047549181
+edge	vMAR.MLP:xor:loss:9	vMAR.MLP:xor:loss:10
+record	21	0	1	10	2	1	1	vMAR.MLP:xor:gradient_norm:10	8:vMAR.MLP5:0.1.2	3:xor13:gradient_norm	xor	F9-controlled	controlled	scalar	observed_output	gradient_norm	numeric		gradient_norm	parameter_gradient_norm	vMAR.MLP	vmar_mlp_train	vMAR.MLP:xor:gradient_norm:10	captured producer observation; not scientific validation	7d559cb30ee77a9c2fc6aa490bd1c23155f1933cd53fb5e6077a958d4f8a5aa5
+value	21	0	0.38792907239376573
+edge	vMAR.MLP:xor:gradient_norm:9	vMAR.MLP:xor:gradient_norm:10
+record	22	0	1	0	2	1	0	vMAR.ML:xor-observer:energy_proxy:0	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:0	captured producer observation; not scientific validation	2788983f8cf976da338b8fa640d65219006fcea6c892d9fe9ebd75ad050d5383
+value	22	0	0.4030366269535744
+record	23	0	1	1	2	1	1	vMAR.ML:xor-observer:energy_proxy:1	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:1	captured producer observation; not scientific validation	a43708f32ba452cd2974bf9697bffd4a0ce47a51302e3a9868a66f37abff897f
+value	23	0	0.39095250148534838
+edge	vMAR.ML:xor-observer:energy_proxy:0	vMAR.ML:xor-observer:energy_proxy:1
+record	24	0	1	1	2	1	0	vMAR.ML:xor-observer:delta_loss:1	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:1	captured producer observation; not scientific validation	823fb71288b827931b27f327fc5b31fc39db9a585292ba8b80aec15a009b8ddb
+value	24	0	-0.012084125468226015
+record	25	0	1	2	2	1	1	vMAR.ML:xor-observer:energy_proxy:2	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:2	captured producer observation; not scientific validation	12da6a6049c287aa8b6f48593ffde57705cc368cb5d1fba72d03119da38f074f
+value	25	0	0.37734267606973371
+edge	vMAR.ML:xor-observer:energy_proxy:1	vMAR.ML:xor-observer:energy_proxy:2
+record	26	0	1	2	2	1	1	vMAR.ML:xor-observer:delta_loss:2	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:2	captured producer observation; not scientific validation	b09c369ed9ce815f3423e698cf4d229e04ea8a7e9280b40f87981dd6fe7c469c
+value	26	0	-0.011133161147522219
+edge	vMAR.ML:xor-observer:delta_loss:1	vMAR.ML:xor-observer:delta_loss:2
+record	27	0	1	3	2	1	1	vMAR.ML:xor-observer:energy_proxy:3	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:3	captured producer observation; not scientific validation	27004d5b8eee6f37090afc543820d170339f767e9761bda71e33ca20c9ac18cf
+value	27	0	0.36480447759824447
+edge	vMAR.ML:xor-observer:energy_proxy:2	vMAR.ML:xor-observer:energy_proxy:3
+record	28	0	1	3	2	1	1	vMAR.ML:xor-observer:delta_loss:3	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:3	captured producer observation; not scientific validation	a67f128e37f1a059da8f0dcf34eec7e988b8fd994d359f497b8f726a1f40f5cc
+value	28	0	-0.010257280217144615
+edge	vMAR.ML:xor-observer:delta_loss:2	vMAR.ML:xor-observer:delta_loss:3
+record	29	0	1	4	2	1	1	vMAR.ML:xor-observer:energy_proxy:4	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:4	captured producer observation; not scientific validation	2367820933adbf016eb0f9b7792532e7e662af06326795daab522b6f06b07e2e
+value	29	0	0.35325304352180448
+edge	vMAR.ML:xor-observer:energy_proxy:3	vMAR.ML:xor-observer:energy_proxy:4
+record	30	0	1	4	2	1	1	vMAR.ML:xor-observer:delta_loss:4	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:4	captured producer observation; not scientific validation	5120215bb6353d5b7a0188a7c292ce766dbb97a941f1d9bb2030bb62f99705e9
+value	30	0	-0.009450426565186798
+edge	vMAR.ML:xor-observer:delta_loss:3	vMAR.ML:xor-observer:delta_loss:4
+record	31	0	1	5	2	1	1	vMAR.ML:xor-observer:energy_proxy:5	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:5	captured producer observation; not scientific validation	50c001eace51f668eff6aae9622ea1e5a54b8c647a7cfc28315cedc9934c40ab
+value	31	0	0.34261041447582291
+edge	vMAR.ML:xor-observer:energy_proxy:4	vMAR.ML:xor-observer:energy_proxy:5
+record	32	0	1	5	2	1	1	vMAR.ML:xor-observer:delta_loss:5	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:5	captured producer observation; not scientific validation	4f1770329b3c7afbca0364f9e88fe7ec5defb794c6326acf2e87d645ba4c08dd
+value	32	0	-0.0087070632118164681
+edge	vMAR.ML:xor-observer:delta_loss:4	vMAR.ML:xor-observer:delta_loss:5
+record	33	0	1	6	2	1	1	vMAR.ML:xor-observer:energy_proxy:6	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:6	captured producer observation; not scientific validation	69aaea9d0b359ef2fb02eda3a6c8fce8ea889d7e88105d0124f9dfb26dc7fdb9
+value	33	0	0.3328049315593003
+edge	vMAR.ML:xor-observer:energy_proxy:5	vMAR.ML:xor-observer:energy_proxy:6
+record	34	0	1	6	2	1	1	vMAR.ML:xor-observer:delta_loss:6	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:6	captured producer observation; not scientific validation	eb079c2124d53a7afd1033311bec6170d24a2e08fd6110f2b77c570be3cde7a1
+value	34	0	-0.0080221220098625201
+edge	vMAR.ML:xor-observer:delta_loss:5	vMAR.ML:xor-observer:delta_loss:6
+record	35	0	1	7	2	1	1	vMAR.ML:xor-observer:energy_proxy:7	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:7	captured producer observation; not scientific validation	6e0f74b79c95ed02bd99a3fff4175dd113fed8521736e8fe6d9f659ab0efbfbd
+value	35	0	0.32377069390434787
+edge	vMAR.ML:xor-observer:energy_proxy:6	vMAR.ML:xor-observer:energy_proxy:7
+record	36	0	1	7	2	1	1	vMAR.ML:xor-observer:delta_loss:7	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:7	captured producer observation; not scientific validation	d92051979588a85496640cc1e2f6eb5c612f12f4c83af6dc001fe3f1469ad795
+value	36	0	-0.0073909592086340847
+edge	vMAR.ML:xor-observer:delta_loss:6	vMAR.ML:xor-observer:delta_loss:7
+record	37	0	1	8	2	1	1	vMAR.ML:xor-observer:energy_proxy:8	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:8	captured producer observation; not scientific validation	ea4c60e5f169d58b5b488950499a3fdd7edd6cc3758ba7d97ce7a0026497df8b
+value	37	0	0.31544706919852666
+edge	vMAR.ML:xor-observer:energy_proxy:7	vMAR.ML:xor-observer:energy_proxy:8
+record	38	0	1	8	2	1	1	vMAR.ML:xor-observer:delta_loss:8	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:8	captured producer observation; not scientific validation	968227b2d336fffcd9841dcc28cae8ce83afcce4bf4552e56fca1718ab4b6aed
+value	38	0	-0.0068093160388376095
+edge	vMAR.ML:xor-observer:delta_loss:7	vMAR.ML:xor-observer:delta_loss:8
+record	39	0	1	9	2	1	1	vMAR.ML:xor-observer:energy_proxy:9	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:9	captured producer observation; not scientific validation	ccfa17d1c9eb8f518f34d59e048ad05182dfe3e51368190274052c05a3a29f4f
+value	39	0	0.30777825092577327
+edge	vMAR.ML:xor-observer:energy_proxy:8	vMAR.ML:xor-observer:energy_proxy:9
+record	40	0	1	9	2	1	1	vMAR.ML:xor-observer:delta_loss:9	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:9	captured producer observation; not scientific validation	f87a90ea185620ae798a5f363f7e809041120112c7b9cc85a32adb2a77528aeb
+value	40	0	-0.0062732836220809607
+edge	vMAR.ML:xor-observer:delta_loss:8	vMAR.ML:xor-observer:delta_loss:9
+record	41	0	1	10	2	1	1	vMAR.ML:xor-observer:energy_proxy:10	7:vMAR.ML5:0.1.0	12:xor-observer12:energy_proxy	xor-observer	F9-controlled	controlled	scalar	observed_output	energy_proxy	numeric		energy_proxy	loss_plus_scaled_gradient_squared	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:energy_proxy:10	captured producer observation; not scientific validation	29d91d9d7f77b86ae7b39e0ddce06af4db49947debbb2865992dd5ae5e0f8839
+value	41	0	0.30071285699632055
+edge	vMAR.ML:xor-observer:energy_proxy:9	vMAR.ML:xor-observer:energy_proxy:10
+record	42	0	1	10	2	1	1	vMAR.ML:xor-observer:delta_loss:10	7:vMAR.ML5:0.1.0	12:xor-observer10:delta_loss	xor-observer	F9-controlled	controlled	scalar	observed_output	delta_loss	numeric		delta_loss	mse	vMAR.ML	vmar_ml_metrics_compute	vMAR.ML:xor-observer:delta_loss:10	captured producer observation; not scientific validation	5a41061ffba788a8c42381e05cc002e764d59aac9a222bcce607b75ecbc0fe77
+value	42	0	-0.005779271625030058
+edge	vMAR.ML:xor-observer:delta_loss:9	vMAR.ML:xor-observer:delta_loss:10

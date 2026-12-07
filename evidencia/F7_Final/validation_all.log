@@ -1,0 +1,13 @@
+F2: 345/345 coincide (referencia R archivada)
+F3: 255/255 coincide (referencia R archivada)
+F4: 104/104 archived records agree
+F5: 312/312 archived records agree
+historical.csv: 70/70 archived rows agree
+science.csv: 12/12 archived rows agree
+trajectory.csv: 72/72 archived rows agree
+F7 independent Python graph reference: 72/72 PASS
+F7 SHA-256 vs hashlib: 15/15 PASS
+F7-Final trace/maturity independent Python: 152/152 PASS (8 scenarios)
+F7-Final canonical binary: complete byte-for-byte PASS
+F7-Final malformed/corrupt archive rejection: 10/10 PASS
+ADTR-F7-Final native regression and independent Python gates PASS

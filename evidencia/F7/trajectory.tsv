@@ -1,0 +1,23 @@
+profile	generalized_trajectory_v1
+record	0	0	0	0	2	2	0	a	demo	p	obj	run1	observed	vector	state	measure	numeric		xy	dimensionless	engine	public_api	a.bin	controlled	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+value	0	0	1
+value	0	1	2
+record	1	0	1	4	3	2	1	b	demo	p	obj	run1	observed	vector	state	measure	numeric		xy	dimensionless	engine	public_api	a.bin	controlled	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+value	1	0	1
+value	1	1	2
+edge	a	b
+record	2	1	3	0	1	0	1	c	demo	p	obj	run1	observed	vector	state	measure	numeric	rejected	xy	dimensionless	engine	public_api	a.bin	controlled	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+edge	a	c
+record	3	2	2	1	1	0	2	d	demo	p	obj	run1	observed	vector	state	measure	numeric		xy	dimensionless	engine	public_api	a.bin	controlled	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+edge	b	d
+edge	c	d
+record	4	3	5	0	1	0	1	e	demo	p	obj	run2	learned	prototype	reference	classify	categorical	role_change	xy	dimensionless	engine	public_api	a.bin	controlled	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+edge	d	e
+record	5	1	4	0	1	0	1	f	demo	p	obj	run1	observed	vector	state	measure	numeric	v2	xy	dimensionless	engine	public_api	a.bin	controlled	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+edge	e	f
+record	6	0	0	0	0	2	0	g	demo	q	obj	run1	observed	vector	state	measure	numeric		xy	dimensionless		public_api	a.bin	controlled	
+value	6	0	1
+value	6	1	2
+record	7	0	0	0	0	2	0	h	demo	p	obj	run1	observed	vector	state	measure	numeric		xy	dimensionless	engine	public_api	a.bin	controlled	
+value	7	0	1
+value	7	1	2

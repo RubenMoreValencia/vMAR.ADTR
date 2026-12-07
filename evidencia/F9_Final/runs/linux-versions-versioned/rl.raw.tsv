@@ -1,0 +1,4 @@
+vMAR.MLP.RL	0.0.1	F9-controlled	frozen-batch	bellman_target	vMAR.MLP.RL:frozen-batch:bellman_target:0		controlled	reward	batch_row	vmar_mlp_rl_bellman_targets	iteration	0	2.5	native
+vMAR.MLP.RL	0.0.1	F9-controlled	frozen-batch	bellman_target	vMAR.MLP.RL:frozen-batch:bellman_target:1		controlled	reward	batch_row	vmar_mlp_rl_bellman_targets	iteration	1	2	native
+vMAR.MLP.RL	0.0.1	F9-controlled	frozen-batch	bellman_target	vMAR.MLP.RL:frozen-batch:bellman_target:2		controlled	reward	batch_row	vmar_mlp_rl_bellman_targets	iteration	2	1	native
+vMAR.MLP.RL	0.0.1	F9-controlled	frozen-batch	bellman_target	vMAR.MLP.RL:frozen-batch:bellman_target:3		controlled	reward	batch_row	vmar_mlp_rl_bellman_targets	iteration	3	7.5	native

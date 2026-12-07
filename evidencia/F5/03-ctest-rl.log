@@ -1,0 +1,16 @@
+Internal ctest changing into directory: /Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/build-vmar-mlp-rl
+Test project /Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/build-vmar-mlp-rl
+    Start 1: vmar_mlp_rl_public_contracts
+1/5 Test #1: vmar_mlp_rl_public_contracts .....   Passed    0.38 sec
+    Start 2: vmar_mlp_232_contracts
+2/5 Test #2: vmar_mlp_232_contracts ...........   Passed    0.28 sec
+    Start 3: vmar_mlp_dynamics_contracts
+3/5 Test #3: vmar_mlp_dynamics_contracts ......   Passed    0.29 sec
+    Start 4: vmar_mlp_training_contracts
+4/5 Test #4: vmar_mlp_training_contracts ......   Passed    0.28 sec
+    Start 5: vmar_mlp_recovery_contracts
+5/5 Test #5: vmar_mlp_recovery_contracts ......   Passed    0.29 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   1.53 sec

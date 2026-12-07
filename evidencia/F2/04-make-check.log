@@ -1,0 +1,9 @@
+mkdir -p build
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/model.c -o build/model.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/transformations.c -o build/transformations.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/metrics.c -o build/metrics.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror -c src/graph.c -o build/graph.o
+ar rcs build/libvmar_adtr.a build/model.o build/transformations.o build/metrics.o build/graph.o
+cc -Iinclude -std=c2x -O2 -Wall -Wextra -Wpedantic -Werror tests/test_adtr.c build/libvmar_adtr.a  -lm -o build/test_adtr
+./build/test_adtr
+test_adtr PASS

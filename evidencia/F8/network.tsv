@@ -1,0 +1,22 @@
+profile	relational_network_v1
+node	0	a	archive1	a	demo	p1	observed	measure	obj	run	scalar	state	numeric
+node	1	b	archive1	b	demo	p2	observed	classify	obj	run	scalar	state	numeric
+node	2	c	archive1	c	demo	p3	observed	measure	obj	run	scalar	state	numeric
+node	3	d	archive1	d	demo	p4	observed	control	obj	run	scalar	state	numeric
+node	4	a2	archive1	a2	demo	p1	observed	classify	obj	run	scalar	state	numeric
+relation	0	r0	0	1	3	1	ctx	explicit protocol	1	0.69999999999999996	3
+relation	1	r1	1	2	4	0	ctx	explicit protocol	0	0	1
+relation	2	r2	4	0	0	0	ctx	same namespace and point	0	0	0
+relation	3	r3	2	3	2	1	ctx	protocol	0	0	0
+relation	4	r4	0	1	6	1	ctx	protocol	0	0	2
+relation	5	r5	2	0	5	1	ctx	protocol	0	0	1
+relation	6	r6	3	0	7	1	ctx	declared design only	0	0	0
+relation	7	r7	1	0	1	1	other	protocol	0	0	1
+evidence	e0	0	archive1	a	0	0	2	1	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	test	check	fixture supports
+evidence	e1	1	archive1	b	2	0	2	1	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	test	check	fixture supports
+evidence	e3	3	archive1	a	1	0	3	0	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	2f05d4b689d270cafb02285f35f44866f7dc8a2d368a3f9d1124373eeab31fb1	test	check	mismatch cannot support
+evidence	e4	4	archive1	c	3	1	2	1	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	test	check	fixture refutes
+evidence	e5	0	archive1	b	2	1	2	1	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	test	check	contradictory observation
+evidence	e6	5	archive1	c	3	0	2	1	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	test	check	fixture supports
+evidence	e7	6	archive1	a	0	2	2	0	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	test	check	insufficient design
+evidence	e8	7	archive1	a	0	0	2	1	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad	test	check	fixture supports

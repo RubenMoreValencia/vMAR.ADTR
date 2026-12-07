@@ -1,0 +1,16 @@
+Frozen HF1 baseline files: 541
+Byte-identical: 531
+Modified distribution/presentation files: 10
+Missing: 0
+All historical native sources, public headers, native/Python tests, references, adapters, archived evidence and pinned producer snapshots preserved.
+Modified files:
+.gitignore
+CHANGELOG.md
+CITATION.cff
+CMakeLists.txt
+Makefile
+README.es.md
+README.md
+docs/PUBLISHING.md
+python/README.md
+python/pyproject.toml

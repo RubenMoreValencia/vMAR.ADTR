@@ -1,0 +1,115 @@
+-- Install configuration: "Release"
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/lib/libvmar_adtr.a
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/lib/libvmar_adtr.so.0.3.0
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/lib/libvmar_adtr.so.0
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/lib/libvmar_adtr.so
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/trajectory.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/ffi.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/adtr.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/dynamics.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/trajectory_archive.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/network_science.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/consumer.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/engine_observation_v2.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/maturity.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/relational_network.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/maturity_science.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/include/vmar_adtr/engine_observation.h
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/lib/cmake/vmar_adtr/vmar_adtrTargets.cmake
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/lib/cmake/vmar_adtr/vmar_adtrTargets-release.cmake
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/lib/cmake/vmar_adtr/vmar_adtrConfig.cmake
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/lib/cmake/vmar_adtr/vmar_adtrConfigVersion.cmake
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/bin/adtr_inspect
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/R/adtr_scientific.R
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F6_SCIENTIFIC_CONTRACT.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F8_CONTRACT.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/VALIDATION_REPORT.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F9_CONTRACT.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/API_USAGE.es.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F9_FINAL.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/EXPERIMENTAL_EVIDENCE.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F6_DIAGNOSTICO_APROBADO.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/API_C23.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/API_USAGE.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/API_PYTHON.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F7_CONTRACT.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F6_FINAL.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/SCIENTIFIC_SPECIFICATION.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/API_R.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F8_FINAL.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F5_RL_CONTRACTS_AND_VALIDATION.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F4_CONTRACTS_AND_VALIDATION.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/PUBLISHING.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F10_USAGE.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/ENGINE_INTEGRATION.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F3_CONTRACTS_AND_VALIDATION.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F2_CONTRACTS_AND_VALIDATION.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F10_HF1.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F10_SCIENCE.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/F7_FINAL.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/docs/ARCHITECTURE.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/VERSION
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/RELEASE.json
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/LICENSE
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/CITATION.cff
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/README.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/README.es.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/CHANGELOG.md
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/examples/consumer_f10
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/examples/consumer_f10/main.c
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/examples/consumer_f10/CMakeLists.txt
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/examples/consumer_cmake
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/examples/consumer_cmake/main.c
+-- Installing: /tmp/adtr-install-tvhvoevl/installed/share/vmar_adtr/examples/consumer_cmake/CMakeLists.txt
+Release installed native ABI 1.0, kernel 0.3.0, 94/94 symbols and SONAME/install name 0 PASS
+Release installed CLI network PASS
+-- The C compiler identification is Clang 17.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/local/swift/usr/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/adtr-install-tvhvoevl/consumer_f10
+[ 50%] Building C object CMakeFiles/consumer_shared.dir/main.c.o
+[ 50%] Building C object CMakeFiles/consumer_static.dir/main.c.o
+[100%] Linking C executable consumer_shared
+[100%] Linking C executable consumer_static
+[100%] Built target consumer_shared
+[100%] Built target consumer_static
+archives=4 nodes=210 relations=198
+archives=4 nodes=210 relations=198
+-- The C compiler identification is Clang 17.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/local/swift/usr/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/adtr-install-tvhvoevl/consumer_cmake
+[ 50%] Building C object CMakeFiles/adtr_external_consumer.dir/main.c.o
+[100%] Linking C executable adtr_external_consumer
+[100%] Built target adtr_external_consumer
+ffi_abi=1.0 transitions=4 coupling=acoplamiento_interpretado_fuerte
+Release installed CMake consumers 3/3 PASS
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./python-source
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: vmar-adtr
+  Building wheel for vmar-adtr (pyproject.toml): started
+  Building wheel for vmar-adtr (pyproject.toml): finished with status 'done'
+  Created wheel for vmar-adtr: filename=vmar_adtr-1.0.0-py3-none-any.whl size=11033 sha256=7046ebd1b651e16de3d7ab8868050fa5f7f55fcefdc3a37e608d4653f3d2c17c
+  Stored in directory: /tmp/pip-ephem-wheel-cache-2esfn38j/wheels/7e/29/96/1d5d2985100e88e77a6c1a8b30ff41adbfac1bd6edcdd5db47
+Successfully built vmar-adtr
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./wheels/vmar_adtr-1.0.0-py3-none-any.whl
+Installing collected packages: vmar-adtr
+Successfully installed vmar-adtr-1.0.0
+Release installed Python wheel 1.0.0: ABI, CLI, graph, maturity PASS
+Release R gate NOT RUN: Rscript unavailable (historical macOS approval archived)
+ADTR-F10-Final installed distribution gates PASS (R status reported above)

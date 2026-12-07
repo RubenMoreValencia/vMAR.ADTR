@@ -1,0 +1,4 @@
+Baseline files: 304
+Byte-identical: 300
+Modified: CHANGELOG.md, CMakeLists.txt, README.es.md, README.md
+All prior sources, headers and tests preserved.

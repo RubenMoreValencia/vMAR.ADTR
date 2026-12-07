@@ -1,0 +1,56 @@
+Consolidate compiler generated dependencies of target vmar_adtr
+[  2%] Building C object CMakeFiles/vmar_adtr.dir/src/model.c.o
+[  5%] Building C object CMakeFiles/vmar_adtr.dir/src/transformations.c.o
+[  8%] Building C object CMakeFiles/vmar_adtr.dir/src/metrics.c.o
+[ 11%] Building C object CMakeFiles/vmar_adtr.dir/src/graph.c.o
+[ 14%] Building C object CMakeFiles/vmar_adtr.dir/src/dynamics.c.o
+[ 17%] Building C object CMakeFiles/vmar_adtr.dir/src/ffi.c.o
+[ 20%] Linking C static library libvmar_adtr.a
+[ 20%] Built target vmar_adtr
+Consolidate compiler generated dependencies of target example_adtr_f3
+[ 23%] Building C object CMakeFiles/example_adtr_f3.dir/examples/c/02_dynamic_coupling.c.o
+[ 26%] Linking C executable example_adtr_f3
+[ 26%] Built target example_adtr_f3
+Consolidate compiler generated dependencies of target vmar_adtr_shared
+[ 29%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/model.c.o
+[ 32%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/transformations.c.o
+[ 35%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/metrics.c.o
+[ 38%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/graph.c.o
+[ 41%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/dynamics.c.o
+[ 44%] Building C object CMakeFiles/vmar_adtr_shared.dir/src/ffi.c.o
+[ 47%] Linking C shared library libvmar_adtr.dylib
+[ 47%] Built target vmar_adtr_shared
+[ 50%] Building C object CMakeFiles/test_ffi_shared.dir/tests/test_ffi.c.o
+[ 52%] Linking C executable test_ffi_shared
+[ 52%] Built target test_ffi_shared
+Consolidate compiler generated dependencies of target example_adtr_f2
+[ 55%] Building C object CMakeFiles/example_adtr_f2.dir/examples/c/01_referential_network.c.o
+[ 58%] Linking C executable example_adtr_f2
+[ 58%] Built target example_adtr_f2
+Consolidate compiler generated dependencies of target test_dynamics
+[ 61%] Building C object CMakeFiles/test_dynamics.dir/tests/test_dynamics.c.o
+[ 64%] Linking C executable test_dynamics
+[ 64%] Built target test_dynamics
+Consolidate compiler generated dependencies of target emit_adtr_f3
+[ 67%] Building C object CMakeFiles/emit_adtr_f3.dir/tests/emit_adtr_f3.c.o
+[ 70%] Linking C executable emit_adtr_f3
+[ 70%] Built target emit_adtr_f3
+Consolidate compiler generated dependencies of target emit_adtr_f2
+[ 73%] Building C object CMakeFiles/emit_adtr_f2.dir/tests/emit_adtr_f2.c.o
+[ 76%] Linking C executable emit_adtr_f2
+[ 76%] Built target emit_adtr_f2
+Consolidate compiler generated dependencies of target test_dynamics_shared
+[ 79%] Building C object CMakeFiles/test_dynamics_shared.dir/tests/test_dynamics.c.o
+[ 82%] Linking C executable test_dynamics_shared
+[ 82%] Built target test_dynamics_shared
+Consolidate compiler generated dependencies of target test_adtr_shared
+[ 85%] Building C object CMakeFiles/test_adtr_shared.dir/tests/test_adtr.c.o
+[ 88%] Linking C executable test_adtr_shared
+[ 88%] Built target test_adtr_shared
+[ 91%] Building C object CMakeFiles/test_ffi.dir/tests/test_ffi.c.o
+[ 94%] Linking C executable test_ffi
+[ 94%] Built target test_ffi
+Consolidate compiler generated dependencies of target test_adtr
+[ 97%] Building C object CMakeFiles/test_adtr.dir/tests/test_adtr.c.o
+[100%] Linking C executable test_adtr
+[100%] Built target test_adtr

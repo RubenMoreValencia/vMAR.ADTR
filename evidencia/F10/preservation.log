@@ -1,0 +1,4 @@
+Original files: 474
+Unchanged byte for byte: 469
+Changed: CHANGELOG.md, CMakeLists.txt, README.es.md, README.md, python/src/vmar_adtr/__init__.py
+Historical source, public headers and native tests unchanged.

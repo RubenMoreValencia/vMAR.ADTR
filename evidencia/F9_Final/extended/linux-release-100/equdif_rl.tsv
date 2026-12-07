@@ -1,0 +1,782 @@
+profile	generalized_trajectory_v1
+record	0	0	1	0	2	2	0	state:0	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:0	native controlled experiment; row evidence supplied	601d9797d221b158ec9db90dfc1fa21db412ccfa597ef7d08178523180731e9d
+value	0	0	-1
+value	0	1	-1
+record	1	0	1	0	2	2	0	next:0	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:0	native controlled experiment; row evidence supplied	601d9797d221b158ec9db90dfc1fa21db412ccfa597ef7d08178523180731e9d
+value	1	0	-1.1928267630986802
+value	1	1	-0.92261104618782275
+record	2	1	3	0	2	0	0	action:0	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:0	native controlled experiment; row evidence supplied	601d9797d221b158ec9db90dfc1fa21db412ccfa597ef7d08178523180731e9d
+record	3	0	1	0	2	1	0	reward:0	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:0	native controlled experiment; row evidence supplied	601d9797d221b158ec9db90dfc1fa21db412ccfa597ef7d08178523180731e9d
+value	3	0	-1.6556384724014221
+record	4	0	1	1	2	2	0	state:1	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:1	native controlled experiment; row evidence supplied	6c1c818d378c434926a4b95b4019bae5f9a25be918abf6cbb6be49443cbabddc
+value	4	0	-1
+value	4	1	-1
+record	5	0	1	1	2	2	0	next:1	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:1	native controlled experiment; row evidence supplied	6c1c818d378c434926a4b95b4019bae5f9a25be918abf6cbb6be49443cbabddc
+value	5	0	-1.1537449133335342
+value	5	1	-0.53695751999046182
+record	6	1	3	0	2	0	0	action:1	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:1	native controlled experiment; row evidence supplied	6c1c818d378c434926a4b95b4019bae5f9a25be918abf6cbb6be49443cbabddc
+record	7	0	1	1	2	1	0	reward:1	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:1	native controlled experiment; row evidence supplied	6c1c818d378c434926a4b95b4019bae5f9a25be918abf6cbb6be49443cbabddc
+value	7	0	-1.4232081696115813
+record	8	0	1	2	2	2	0	state:2	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:2	native controlled experiment; row evidence supplied	842338b177b32c703c8c51816b2576e857650ff4f3532c228b6c7726607fb401
+value	8	0	-1
+value	8	1	0
+record	9	0	1	2	2	2	0	next:2	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:2	native controlled experiment; row evidence supplied	842338b177b32c703c8c51816b2576e857650ff4f3532c228b6c7726607fb401
+value	9	0	-1
+value	9	1	0
+record	10	1	3	0	2	0	0	action:2	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:2	native controlled experiment; row evidence supplied	842338b177b32c703c8c51816b2576e857650ff4f3532c228b6c7726607fb401
+record	11	0	1	2	2	1	0	reward:2	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:2	native controlled experiment; row evidence supplied	842338b177b32c703c8c51816b2576e857650ff4f3532c228b6c7726607fb401
+value	11	0	-1.02
+record	12	0	1	3	2	2	0	state:3	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:3	native controlled experiment; row evidence supplied	1960f7b59be1ea4cf67527364d259f15c608a7615e2f5b2da836b023f6fda1c1
+value	12	0	-1
+value	12	1	0
+record	13	0	1	3	2	2	0	next:3	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:3	native controlled experiment; row evidence supplied	1960f7b59be1ea4cf67527364d259f15c608a7615e2f5b2da836b023f6fda1c1
+value	13	0	-0.96091815023485394
+value	13	1	0.3856535261973611
+record	14	1	3	0	2	0	0	action:3	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:3	native controlled experiment; row evidence supplied	1960f7b59be1ea4cf67527364d259f15c608a7615e2f5b2da836b023f6fda1c1
+record	15	0	1	3	2	1	0	reward:3	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:3	native controlled experiment; row evidence supplied	1960f7b59be1ea4cf67527364d259f15c608a7615e2f5b2da836b023f6fda1c1
+value	15	0	-0.98054585201788802
+record	16	0	1	4	2	2	0	state:4	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:4	native controlled experiment; row evidence supplied	b94597db18540825cc2598436f679f8f2027a67e6313bd804cb04ad26876587b
+value	16	0	-1
+value	16	1	1
+record	17	0	1	4	2	2	0	next:4	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:4	native controlled experiment; row evidence supplied	b94597db18540825cc2598436f679f8f2027a67e6313bd804cb04ad26876587b
+value	17	0	-0.80717323690131937
+value	17	1	0.92261104618782275
+record	18	1	3	0	2	0	0	action:4	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:4	native controlled experiment; row evidence supplied	b94597db18540825cc2598436f679f8f2027a67e6313bd804cb04ad26876587b
+record	19	0	1	4	2	1	0	reward:4	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:4	native controlled experiment; row evidence supplied	b94597db18540825cc2598436f679f8f2027a67e6313bd804cb04ad26876587b
+value	19	0	-0.88433142000670062
+record	20	0	1	5	2	2	0	state:5	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:5	native controlled experiment; row evidence supplied	deb7a713101547c2dba987698416e032eab9045b1ed825a20240b8ba71a5e85c
+value	20	0	-1
+value	20	1	1
+record	21	0	1	5	2	2	0	next:5	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:5	native controlled experiment; row evidence supplied	deb7a713101547c2dba987698416e032eab9045b1ed825a20240b8ba71a5e85c
+value	21	0	-0.76809138713617331
+value	21	1	1.3082645723851838
+record	22	1	3	0	2	0	0	action:5	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:5	native controlled experiment; row evidence supplied	deb7a713101547c2dba987698416e032eab9045b1ed825a20240b8ba71a5e85c
+record	23	0	1	5	2	1	0	reward:5	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:5	native controlled experiment; row evidence supplied	deb7a713101547c2dba987698416e032eab9045b1ed825a20240b8ba71a5e85c
+value	23	0	-1.0378534268323178
+record	24	0	1	6	2	2	0	state:6	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:6	native controlled experiment; row evidence supplied	0fed170d7e2c4534c08bf304d18e32de5888fe5060e590700552ab0132aba917
+value	24	0	0
+value	24	1	-1
+record	25	0	1	6	2	2	0	next:6	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:6	native controlled experiment; row evidence supplied	0fed170d7e2c4534c08bf304d18e32de5888fe5060e590700552ab0132aba917
+value	25	0	-0.21236768798125363
+value	25	1	-1.1154378092865034
+record	26	1	3	0	2	0	0	action:6	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:6	native controlled experiment; row evidence supplied	0fed170d7e2c4534c08bf304d18e32de5888fe5060e590700552ab0132aba917
+record	27	0	1	6	2	1	0	reward:6	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:6	native controlled experiment; row evidence supplied	0fed170d7e2c4534c08bf304d18e32de5888fe5060e590700552ab0132aba917
+value	27	0	-0.37615041149497158
+record	28	0	1	7	2	2	0	state:7	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:7	native controlled experiment; row evidence supplied	533d61a042f0d0f194f9ee4b8ad292b862e2a70880f34d486076bd313106de08
+value	28	0	0
+value	28	1	-1
+record	29	0	1	7	2	2	0	next:7	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:7	native controlled experiment; row evidence supplied	533d61a042f0d0f194f9ee4b8ad292b862e2a70880f34d486076bd313106de08
+value	29	0	-0.17328583821610757
+value	29	1	-0.72978428308914234
+record	30	1	3	0	2	0	0	action:7	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:7	native controlled experiment; row evidence supplied	533d61a042f0d0f194f9ee4b8ad292b862e2a70880f34d486076bd313106de08
+record	31	0	1	7	2	1	0	reward:7	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:7	native controlled experiment; row evidence supplied	533d61a042f0d0f194f9ee4b8ad292b862e2a70880f34d486076bd313106de08
+value	31	0	-0.18317425668724235
+record	32	0	1	8	2	2	0	state:8	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:8	native controlled experiment; row evidence supplied	a142ebd1ec8fb533e12af4df50af02e6f4d245109ad3ac7bbbf5e65c7c13fffb
+value	32	0	0
+value	32	1	0
+record	33	0	1	8	2	2	0	next:8	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:8	native controlled experiment; row evidence supplied	a142ebd1ec8fb533e12af4df50af02e6f4d245109ad3ac7bbbf5e65c7c13fffb
+value	33	0	-0.019540924882573037
+value	33	1	-0.19282676309868055
+record	34	1	3	0	2	0	0	action:8	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:8	native controlled experiment; row evidence supplied	a142ebd1ec8fb533e12af4df50af02e6f4d245109ad3ac7bbbf5e65c7c13fffb
+record	35	0	1	8	2	1	0	reward:8	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:8	native controlled experiment; row evidence supplied	a142ebd1ec8fb533e12af4df50af02e6f4d245109ad3ac7bbbf5e65c7c13fffb
+value	35	0	-0.029677387887045031
+record	36	0	1	9	2	2	0	state:9	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:9	native controlled experiment; row evidence supplied	93e2f1dde77305111282d30583fbbc7a37f77dfed635351dcbfb9d811994a3d3
+value	36	0	0
+value	36	1	0
+record	37	0	1	9	2	2	0	next:9	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:9	native controlled experiment; row evidence supplied	93e2f1dde77305111282d30583fbbc7a37f77dfed635351dcbfb9d811994a3d3
+value	37	0	0.019540924882573037
+value	37	1	0.19282676309868055
+record	38	1	3	0	2	0	0	action:9	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:9	native controlled experiment; row evidence supplied	93e2f1dde77305111282d30583fbbc7a37f77dfed635351dcbfb9d811994a3d3
+record	39	0	1	9	2	1	0	reward:9	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:9	native controlled experiment; row evidence supplied	93e2f1dde77305111282d30583fbbc7a37f77dfed635351dcbfb9d811994a3d3
+value	39	0	-0.029677387887045031
+record	40	0	1	10	2	2	0	state:10	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:10	native controlled experiment; row evidence supplied	51bf14091d1d3c39fc44e821f39cc1a13a87e1082816184d7de482a3a602499e
+value	40	0	0
+value	40	1	1
+record	41	0	1	10	2	2	0	next:10	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:10	native controlled experiment; row evidence supplied	51bf14091d1d3c39fc44e821f39cc1a13a87e1082816184d7de482a3a602499e
+value	41	0	0.17328583821610757
+value	41	1	0.72978428308914234
+record	42	1	3	0	2	0	0	action:10	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:10	native controlled experiment; row evidence supplied	51bf14091d1d3c39fc44e821f39cc1a13a87e1082816184d7de482a3a602499e
+record	43	0	1	10	2	1	0	reward:10	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:10	native controlled experiment; row evidence supplied	51bf14091d1d3c39fc44e821f39cc1a13a87e1082816184d7de482a3a602499e
+value	43	0	-0.18317425668724235
+record	44	0	1	11	2	2	0	state:11	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:11	native controlled experiment; row evidence supplied	4ed5e2ff181d106a250bce104c1763d1cdfceadcbadd9789a327d6514e6d61fc
+value	44	0	0
+value	44	1	1
+record	45	0	1	11	2	2	0	next:11	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:11	native controlled experiment; row evidence supplied	4ed5e2ff181d106a250bce104c1763d1cdfceadcbadd9789a327d6514e6d61fc
+value	45	0	0.21236768798125363
+value	45	1	1.1154378092865034
+record	46	1	3	0	2	0	0	action:11	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:11	native controlled experiment; row evidence supplied	4ed5e2ff181d106a250bce104c1763d1cdfceadcbadd9789a327d6514e6d61fc
+record	47	0	1	11	2	1	0	reward:11	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:11	native controlled experiment; row evidence supplied	4ed5e2ff181d106a250bce104c1763d1cdfceadcbadd9789a327d6514e6d61fc
+value	47	0	-0.37615041149497158
+record	48	0	1	12	2	2	0	state:12	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:12	native controlled experiment; row evidence supplied	251a27ce6822a6c70e39f31521cabdad20df35e70bf06b679aa2b03eaa355cc4
+value	48	0	1
+value	48	1	-1
+record	49	0	1	12	2	2	0	next:12	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:12	native controlled experiment; row evidence supplied	251a27ce6822a6c70e39f31521cabdad20df35e70bf06b679aa2b03eaa355cc4
+value	49	0	0.76809138713617331
+value	49	1	-1.3082645723851838
+record	50	1	3	0	2	0	0	action:12	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:12	native controlled experiment; row evidence supplied	251a27ce6822a6c70e39f31521cabdad20df35e70bf06b679aa2b03eaa355cc4
+record	51	0	1	12	2	1	0	reward:12	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:12	native controlled experiment; row evidence supplied	251a27ce6822a6c70e39f31521cabdad20df35e70bf06b679aa2b03eaa355cc4
+value	51	0	-1.0378534268323178
+record	52	0	1	13	2	2	0	state:13	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:13	native controlled experiment; row evidence supplied	368ead69c705a9e5cd7d9b9bd5ce71cc264b8eb41e18e270b824a6c62a2b8b1a
+value	52	0	1
+value	52	1	-1
+record	53	0	1	13	2	2	0	next:13	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:13	native controlled experiment; row evidence supplied	368ead69c705a9e5cd7d9b9bd5ce71cc264b8eb41e18e270b824a6c62a2b8b1a
+value	53	0	0.80717323690131937
+value	53	1	-0.92261104618782275
+record	54	1	3	0	2	0	0	action:13	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:13	native controlled experiment; row evidence supplied	368ead69c705a9e5cd7d9b9bd5ce71cc264b8eb41e18e270b824a6c62a2b8b1a
+record	55	0	1	13	2	1	0	reward:13	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:13	native controlled experiment; row evidence supplied	368ead69c705a9e5cd7d9b9bd5ce71cc264b8eb41e18e270b824a6c62a2b8b1a
+value	55	0	-0.88433142000670062
+record	56	0	1	14	2	2	0	state:14	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:14	native controlled experiment; row evidence supplied	149c15772eadf3a5a4c1900a8e8ed47340cdd6a5e65715fd6829d7eb206f3713
+value	56	0	1
+value	56	1	0
+record	57	0	1	14	2	2	0	next:14	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:14	native controlled experiment; row evidence supplied	149c15772eadf3a5a4c1900a8e8ed47340cdd6a5e65715fd6829d7eb206f3713
+value	57	0	0.96091815023485394
+value	57	1	-0.3856535261973611
+record	58	1	3	0	2	0	0	action:14	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:14	native controlled experiment; row evidence supplied	149c15772eadf3a5a4c1900a8e8ed47340cdd6a5e65715fd6829d7eb206f3713
+record	59	0	1	14	2	1	0	reward:14	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:14	native controlled experiment; row evidence supplied	149c15772eadf3a5a4c1900a8e8ed47340cdd6a5e65715fd6829d7eb206f3713
+value	59	0	-0.98054585201788802
+record	60	0	1	15	2	2	0	state:15	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:15	native controlled experiment; row evidence supplied	e0d0b89f46a1375e535906aaf5458f6e813da5bbf95bc2537888f47a61327cb5
+value	60	0	1
+value	60	1	0
+record	61	0	1	15	2	2	0	next:15	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:15	native controlled experiment; row evidence supplied	e0d0b89f46a1375e535906aaf5458f6e813da5bbf95bc2537888f47a61327cb5
+value	61	0	1
+value	61	1	0
+record	62	1	3	0	2	0	0	action:15	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:15	native controlled experiment; row evidence supplied	e0d0b89f46a1375e535906aaf5458f6e813da5bbf95bc2537888f47a61327cb5
+record	63	0	1	15	2	1	0	reward:15	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:15	native controlled experiment; row evidence supplied	e0d0b89f46a1375e535906aaf5458f6e813da5bbf95bc2537888f47a61327cb5
+value	63	0	-1.02
+record	64	0	1	16	2	2	0	state:16	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:16	native controlled experiment; row evidence supplied	ff2965029b04508613503fad2c5745290dfc149ae536333fd4d578ca58a9f6c6
+value	64	0	1
+value	64	1	1
+record	65	0	1	16	2	2	0	next:16	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:16	native controlled experiment; row evidence supplied	ff2965029b04508613503fad2c5745290dfc149ae536333fd4d578ca58a9f6c6
+value	65	0	1.1537449133335342
+value	65	1	0.53695751999046182
+record	66	1	3	0	2	0	0	action:16	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_0	binary_force		F9.protocol	balanced_experimental_design	action:16	native controlled experiment; row evidence supplied	ff2965029b04508613503fad2c5745290dfc149ae536333fd4d578ca58a9f6c6
+record	67	0	1	16	2	1	0	reward:16	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:16	native controlled experiment; row evidence supplied	ff2965029b04508613503fad2c5745290dfc149ae536333fd4d578ca58a9f6c6
+value	67	0	-1.4232081696115813
+record	68	0	1	17	2	2	0	state:17	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_input	oscillator	linux-release-100	forced_batch	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	balanced_grid_initial_condition	state:17	native controlled experiment; row evidence supplied	8286ecca54498dad2bae8f3ac7016e85cf155e9f14f82aff219a0be93b51bbb9
+value	68	0	1
+value	68	1	1
+record	69	0	1	17	2	2	0	next:17	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_next	oscillator	linux-release-100	forced_batch	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	next:17	native controlled experiment; row evidence supplied	8286ecca54498dad2bae8f3ac7016e85cf155e9f14f82aff219a0be93b51bbb9
+value	69	0	1.1928267630986802
+value	69	1	0.92261104618782275
+record	70	1	3	0	2	0	0	action:17	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_action	training_batch	linux-release-100	forced_batch	categorical	observed_output	action	decision	action_1	binary_force		F9.protocol	balanced_experimental_design	action:17	native controlled experiment; row evidence supplied	8286ecca54498dad2bae8f3ac7016e85cf155e9f14f82aff219a0be93b51bbb9
+record	71	0	1	17	2	1	0	reward:17	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	batch_reward	training_batch	linux-release-100	forced_batch	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	reward:17	native controlled experiment; row evidence supplied	8286ecca54498dad2bae8f3ac7016e85cf155e9f14f82aff219a0be93b51bbb9
+value	71	0	-1.6556384724014221
+record	72	0	0	0	2	2	0	policy:initial:0:0:state	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	declared_initial_condition	policy:initial:0:0:state	native controlled experiment; row evidence supplied	1eebe5500ff3eacc644ce0e0e0e223d4774fb2ddc678756451d73d84f3d3524d
+value	72	0	1
+value	72	1	0
+record	73	0	0	0	2	2	0	policy:initial:0:0:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:0:q	native controlled experiment; row evidence supplied	1eebe5500ff3eacc644ce0e0e0e223d4774fb2ddc678756451d73d84f3d3524d
+value	73	0	0
+value	73	1	0
+record	74	1	3	0	2	0	0	policy:initial:0:0:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:0:action	native controlled experiment; row evidence supplied	1eebe5500ff3eacc644ce0e0e0e223d4774fb2ddc678756451d73d84f3d3524d
+record	75	0	0	0.20000000000000001	2	2	0	policy:initial:0:0:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:0:next	native controlled experiment; row evidence supplied	1eebe5500ff3eacc644ce0e0e0e223d4774fb2ddc678756451d73d84f3d3524d
+value	75	0	0.96091815023485394
+value	75	1	-0.3856535261973611
+record	76	0	0	0.20000000000000001	2	1	0	policy:initial:0:0:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:0:reward	native controlled experiment; row evidence supplied	1eebe5500ff3eacc644ce0e0e0e223d4774fb2ddc678756451d73d84f3d3524d
+value	76	0	-0.98054585201788802
+record	77	0	0	0.20000000000000001	2	2	0	policy:initial:0:1:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:1:state	native controlled experiment; row evidence supplied	a0efbbcda5de5003d08d45a475e8a7fbf50d90688a948c30d62bd3d118029a69
+value	77	0	0.96091815023485394
+value	77	1	-0.3856535261973611
+record	78	0	0	0.20000000000000001	2	2	0	policy:initial:0:1:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:1:q	native controlled experiment; row evidence supplied	a0efbbcda5de5003d08d45a475e8a7fbf50d90688a948c30d62bd3d118029a69
+value	78	0	0
+value	78	1	0
+record	79	1	3	0	2	0	0	policy:initial:0:1:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:1:action	native controlled experiment; row evidence supplied	a0efbbcda5de5003d08d45a475e8a7fbf50d90688a948c30d62bd3d118029a69
+record	80	0	0	0.40000000000000002	2	2	1	policy:initial:0:1:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:1:next	native controlled experiment; row evidence supplied	a0efbbcda5de5003d08d45a475e8a7fbf50d90688a948c30d62bd3d118029a69
+value	80	0	0.84823567482601125
+value	80	1	-0.7339257028822096
+edge	policy:initial:0:0:next	policy:initial:0:1:next
+record	81	0	0	0.40000000000000002	2	1	0	policy:initial:0:1:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:1:reward	native controlled experiment; row evidence supplied	a0efbbcda5de5003d08d45a475e8a7fbf50d90688a948c30d62bd3d118029a69
+value	81	0	-0.87416549438532509
+record	82	0	0	0.40000000000000002	2	2	0	policy:initial:0:2:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:2:state	native controlled experiment; row evidence supplied	374af14780155b25d06231525e181b1832454b5ea39c946c4dce4ada97896e02
+value	82	0	0.84823567482601125
+value	82	1	-0.7339257028822096
+record	83	0	0	0.40000000000000002	2	2	0	policy:initial:0:2:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:2:q	native controlled experiment; row evidence supplied	374af14780155b25d06231525e181b1832454b5ea39c946c4dce4ada97896e02
+value	83	0	0
+value	83	1	0
+record	84	1	3	0	2	0	0	policy:initial:0:2:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:2:action	native controlled experiment; row evidence supplied	374af14780155b25d06231525e181b1832454b5ea39c946c4dce4ada97896e02
+record	85	0	0	0.60000000000000009	2	2	1	policy:initial:0:2:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:2:next	native controlled experiment; row evidence supplied	374af14780155b25d06231525e181b1832454b5ea39c946c4dce4ada97896e02
+value	85	0	0.67059892269724419
+value	85	1	-1.0335172631804939
+edge	policy:initial:0:1:next	policy:initial:0:2:next
+record	86	0	0	0.60000000000000009	2	1	0	policy:initial:0:2:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:2:reward	native controlled experiment; row evidence supplied	374af14780155b25d06231525e181b1832454b5ea39c946c4dce4ada97896e02
+value	86	0	-0.73674239844572909
+record	87	0	0	0.60000000000000009	2	2	0	policy:initial:0:3:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:3:state	native controlled experiment; row evidence supplied	d47cc79ee5d09a916edb5b4d98e17b8e4169cd5b9d88fed5742cc29d35c7356c
+value	87	0	0.67059892269724419
+value	87	1	-1.0335172631804939
+record	88	0	0	0.60000000000000009	2	2	0	policy:initial:0:3:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:3:q	native controlled experiment; row evidence supplied	d47cc79ee5d09a916edb5b4d98e17b8e4169cd5b9d88fed5742cc29d35c7356c
+value	88	0	0
+value	88	1	0
+record	89	1	3	0	2	0	0	policy:initial:0:3:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:3:action	native controlled experiment; row evidence supplied	d47cc79ee5d09a916edb5b4d98e17b8e4169cd5b9d88fed5742cc29d35c7356c
+record	90	0	0	0.80000000000000004	2	2	1	policy:initial:0:3:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:3:next	native controlled experiment; row evidence supplied	d47cc79ee5d09a916edb5b4d98e17b8e4169cd5b9d88fed5742cc29d35c7356c
+value	90	0	0.43866408617420821
+value	90	1	-1.2756706261359831
+edge	policy:initial:0:2:next	policy:initial:0:3:next
+record	91	0	0	0.80000000000000004	2	1	0	policy:initial:0:3:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:3:reward	native controlled experiment; row evidence supplied	d47cc79ee5d09a916edb5b4d98e17b8e4169cd5b9d88fed5742cc29d35c7356c
+value	91	0	-0.619260067095596
+record	92	0	0	0.80000000000000004	2	2	0	policy:initial:0:4:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:4:state	native controlled experiment; row evidence supplied	f54f5a30868be9b56fda43fdffd68284d8c9f8bd98e70f53503833c6a45f88c8
+value	92	0	0.43866408617420821
+value	92	1	-1.2756706261359831
+record	93	0	0	0.80000000000000004	2	2	0	policy:initial:0:4:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:4:q	native controlled experiment; row evidence supplied	f54f5a30868be9b56fda43fdffd68284d8c9f8bd98e70f53503833c6a45f88c8
+value	93	0	0
+value	93	1	0
+record	94	1	3	0	2	0	0	policy:initial:0:4:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:4:action	native controlled experiment; row evidence supplied	f54f5a30868be9b56fda43fdffd68284d8c9f8bd98e70f53503833c6a45f88c8
+record	95	0	0	1	2	2	1	policy:initial:0:4:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:4:next	native controlled experiment; row evidence supplied	f54f5a30868be9b56fda43fdffd68284d8c9f8bd98e70f53503833c6a45f88c8
+value	95	0	0.16456782171715387
+value	95	1	-1.4543607498936881
+edge	policy:initial:0:3:next	policy:initial:0:4:next
+record	96	0	0	1	2	1	0	policy:initial:0:4:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:4:reward	native controlled experiment; row evidence supplied	f54f5a30868be9b56fda43fdffd68284d8c9f8bd98e70f53503833c6a45f88c8
+value	96	0	-0.57587386565256171
+record	97	0	0	1	2	2	0	policy:initial:0:5:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:5:state	native controlled experiment; row evidence supplied	85ed3dd063ed54e14e1ecdc0724ee1c030be7af283c7c4e26eb5a401f79c8d5a
+value	97	0	0.16456782171715387
+value	97	1	-1.4543607498936881
+record	98	0	0	1	2	2	0	policy:initial:0:5:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:5:q	native controlled experiment; row evidence supplied	85ed3dd063ed54e14e1ecdc0724ee1c030be7af283c7c4e26eb5a401f79c8d5a
+value	98	0	0
+value	98	1	0
+record	99	1	3	0	2	0	0	policy:initial:0:5:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:5:action	native controlled experiment; row evidence supplied	85ed3dd063ed54e14e1ecdc0724ee1c030be7af283c7c4e26eb5a401f79c8d5a
+record	100	0	0	1.2000000000000002	2	2	1	policy:initial:0:5:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:5:next	native controlled experiment; row evidence supplied	85ed3dd063ed54e14e1ecdc0724ee1c030be7af283c7c4e26eb5a401f79c8d5a
+value	100	0	-0.1386285863874524
+value	100	1	-1.5663691364645225
+edge	policy:initial:0:4:next	policy:initial:0:5:next
+record	101	0	0	1.2000000000000002	2	1	0	policy:initial:0:5:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:5:reward	native controlled experiment; row evidence supplied	85ed3dd063ed54e14e1ecdc0724ee1c030be7af283c7c4e26eb5a401f79c8d5a
+value	101	0	-0.65259595288093686
+record	102	0	0	1.2000000000000002	2	2	0	policy:initial:0:6:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:6:state	native controlled experiment; row evidence supplied	d7c8b890dcf44411da50c73a6f57e538d73a9d65661ea62e9df801bc1cc7fc84
+value	102	0	-0.1386285863874524
+value	102	1	-1.5663691364645225
+record	103	0	0	1.2000000000000002	2	2	0	policy:initial:0:6:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:6:q	native controlled experiment; row evidence supplied	d7c8b890dcf44411da50c73a6f57e538d73a9d65661ea62e9df801bc1cc7fc84
+value	103	0	0
+value	103	1	0
+record	104	1	3	0	2	0	0	policy:initial:0:6:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:6:action	native controlled experiment; row evidence supplied	d7c8b890dcf44411da50c73a6f57e538d73a9d65661ea62e9df801bc1cc7fc84
+record	105	0	0	1.4000000000000001	2	2	1	policy:initial:0:6:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:6:next	native controlled experiment; row evidence supplied	d7c8b890dcf44411da50c73a6f57e538d73a9d65661ea62e9df801bc1cc7fc84
+value	105	0	-0.45749847087898032
+value	105	1	-1.6112449292224917
+edge	policy:initial:0:5:next	policy:initial:0:6:next
+record	106	0	0	1.4000000000000001	2	1	0	policy:initial:0:6:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:6:reward	native controlled experiment; row evidence supplied	d7c8b890dcf44411da50c73a6f57e538d73a9d65661ea62e9df801bc1cc7fc84
+value	106	0	-0.87833240634290333
+record	107	0	0	1.4000000000000001	2	2	0	policy:initial:0:7:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:7:state	native controlled experiment; row evidence supplied	6541d35ac5439e036b8d2cbe770b043b5fbcfb4721eaf6bcd96e07a1442693d3
+value	107	0	-0.45749847087898032
+value	107	1	-1.6112449292224917
+record	108	0	0	1.4000000000000001	2	2	0	policy:initial:0:7:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:7:q	native controlled experiment; row evidence supplied	6541d35ac5439e036b8d2cbe770b043b5fbcfb4721eaf6bcd96e07a1442693d3
+value	108	0	0
+value	108	1	0
+record	109	1	3	0	2	0	0	policy:initial:0:7:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:7:action	native controlled experiment; row evidence supplied	6541d35ac5439e036b8d2cbe770b043b5fbcfb4721eaf6bcd96e07a1442693d3
+record	110	0	0	1.6000000000000001	2	2	1	policy:initial:0:7:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:7:next	native controlled experiment; row evidence supplied	6541d35ac5439e036b8d2cbe770b043b5fbcfb4721eaf6bcd96e07a1442693d3
+value	110	0	-0.77879059676935092
+value	110	1	-1.5911611836512785
+edge	policy:initial:0:6:next	policy:initial:0:7:next
+record	111	0	0	1.6000000000000001	2	1	0	policy:initial:0:7:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:7:reward	native controlled experiment; row evidence supplied	6541d35ac5439e036b8d2cbe770b043b5fbcfb4721eaf6bcd96e07a1442693d3
+value	111	0	-1.2594632717059961
+record	112	0	0	1.6000000000000001	2	2	0	policy:initial:0:8:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:8:state	native controlled experiment; row evidence supplied	691ba20a51e70f3e5b7798f62f91a3531908449b63e73670b82c336a2920a421
+value	112	0	-0.77879059676935092
+value	112	1	-1.5911611836512785
+record	113	0	0	1.6000000000000001	2	2	0	policy:initial:0:8:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:8:q	native controlled experiment; row evidence supplied	691ba20a51e70f3e5b7798f62f91a3531908449b63e73670b82c336a2920a421
+value	113	0	0
+value	113	1	0
+record	114	1	3	0	2	0	0	policy:initial:0:8:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:8:action	native controlled experiment; row evidence supplied	691ba20a51e70f3e5b7798f62f91a3531908449b63e73670b82c336a2920a421
+record	115	0	0	1.8	2	2	1	policy:initial:0:8:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:8:next	native controlled experiment; row evidence supplied	691ba20a51e70f3e5b7798f62f91a3531908449b63e73670b82c336a2920a421
+value	115	0	-1.0899316937129411
+value	115	1	-1.5106779774939172
+edge	policy:initial:0:7:next	policy:initial:0:8:next
+record	116	0	0	1.8	2	1	0	policy:initial:0:8:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:8:reward	native controlled experiment; row evidence supplied	691ba20a51e70f3e5b7798f62f91a3531908449b63e73670b82c336a2920a421
+value	116	0	-1.7784880848812386
+record	117	0	0	1.8	2	2	0	policy:initial:0:9:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_state	initial_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:0:9:state	native controlled experiment; row evidence supplied	6176ec9490320afd0c194d25ae0f7f7b64ca3ee028f8fa667be1e3e446d1baab
+value	117	0	-1.0899316937129411
+value	117	1	-1.5106779774939172
+record	118	0	0	1.8	2	2	0	policy:initial:0:9:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_q	initial_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:0:9:q	native controlled experiment; row evidence supplied	6176ec9490320afd0c194d25ae0f7f7b64ca3ee028f8fa667be1e3e446d1baab
+value	118	0	0
+value	118	1	0
+record	119	1	3	0	2	0	0	policy:initial:0:9:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_action	initial_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:0:9:action	native controlled experiment; row evidence supplied	6176ec9490320afd0c194d25ae0f7f7b64ca3ee028f8fa667be1e3e446d1baab
+record	120	0	0	2	2	2	1	policy:initial:0:9:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_next	initial_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:0:9:next	native controlled experiment; row evidence supplied	6176ec9490320afd0c194d25ae0f7f7b64ca3ee028f8fa667be1e3e446d1baab
+value	120	0	-1.3794734897261476
+value	120	1	-1.376426951869919
+edge	policy:initial:0:8:next	policy:initial:0:9:next
+record	121	0	0	2	2	1	0	policy:initial:0:9:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_0_reward	initial_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:0:9:reward	native controlled experiment; row evidence supplied	6176ec9490320afd0c194d25ae0f7f7b64ca3ee028f8fa667be1e3e446d1baab
+value	121	0	-2.3965848973157149
+record	122	0	0	0	2	2	0	policy:initial:1:0:state	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	declared_initial_condition	policy:initial:1:0:state	native controlled experiment; row evidence supplied	63f2c85b07ed4800e6b6a6e3fb4f90e117331715ea08aaddf56c1de5fa8f4aad
+value	122	0	-1
+value	122	1	0
+record	123	0	0	0	2	2	0	policy:initial:1:0:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:0:q	native controlled experiment; row evidence supplied	63f2c85b07ed4800e6b6a6e3fb4f90e117331715ea08aaddf56c1de5fa8f4aad
+value	123	0	0
+value	123	1	0
+record	124	1	3	0	2	0	0	policy:initial:1:0:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:0:action	native controlled experiment; row evidence supplied	63f2c85b07ed4800e6b6a6e3fb4f90e117331715ea08aaddf56c1de5fa8f4aad
+record	125	0	0	0.20000000000000001	2	2	0	policy:initial:1:0:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:0:next	native controlled experiment; row evidence supplied	63f2c85b07ed4800e6b6a6e3fb4f90e117331715ea08aaddf56c1de5fa8f4aad
+value	125	0	-1
+value	125	1	0
+record	126	0	0	0.20000000000000001	2	1	0	policy:initial:1:0:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:0:reward	native controlled experiment; row evidence supplied	63f2c85b07ed4800e6b6a6e3fb4f90e117331715ea08aaddf56c1de5fa8f4aad
+value	126	0	-1.02
+record	127	0	0	0.20000000000000001	2	2	0	policy:initial:1:1:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:1:state	native controlled experiment; row evidence supplied	03e72d56cb935fb12e48ca54b2098b11d5db8b23b257d079a0c833da2d937a42
+value	127	0	-1
+value	127	1	0
+record	128	0	0	0.20000000000000001	2	2	0	policy:initial:1:1:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:1:q	native controlled experiment; row evidence supplied	03e72d56cb935fb12e48ca54b2098b11d5db8b23b257d079a0c833da2d937a42
+value	128	0	0
+value	128	1	0
+record	129	1	3	0	2	0	0	policy:initial:1:1:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:1:action	native controlled experiment; row evidence supplied	03e72d56cb935fb12e48ca54b2098b11d5db8b23b257d079a0c833da2d937a42
+record	130	0	0	0.40000000000000002	2	2	1	policy:initial:1:1:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:1:next	native controlled experiment; row evidence supplied	03e72d56cb935fb12e48ca54b2098b11d5db8b23b257d079a0c833da2d937a42
+value	130	0	-1
+value	130	1	0
+edge	policy:initial:1:0:next	policy:initial:1:1:next
+record	131	0	0	0.40000000000000002	2	1	0	policy:initial:1:1:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:1:reward	native controlled experiment; row evidence supplied	03e72d56cb935fb12e48ca54b2098b11d5db8b23b257d079a0c833da2d937a42
+value	131	0	-1.02
+record	132	0	0	0.40000000000000002	2	2	0	policy:initial:1:2:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:2:state	native controlled experiment; row evidence supplied	fe42efc5f348f43e9d82c7adc424a6441a7259563bfdddd7b9ea49dfcd295561
+value	132	0	-1
+value	132	1	0
+record	133	0	0	0.40000000000000002	2	2	0	policy:initial:1:2:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:2:q	native controlled experiment; row evidence supplied	fe42efc5f348f43e9d82c7adc424a6441a7259563bfdddd7b9ea49dfcd295561
+value	133	0	0
+value	133	1	0
+record	134	1	3	0	2	0	0	policy:initial:1:2:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:2:action	native controlled experiment; row evidence supplied	fe42efc5f348f43e9d82c7adc424a6441a7259563bfdddd7b9ea49dfcd295561
+record	135	0	0	0.60000000000000009	2	2	1	policy:initial:1:2:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:2:next	native controlled experiment; row evidence supplied	fe42efc5f348f43e9d82c7adc424a6441a7259563bfdddd7b9ea49dfcd295561
+value	135	0	-1
+value	135	1	0
+edge	policy:initial:1:1:next	policy:initial:1:2:next
+record	136	0	0	0.60000000000000009	2	1	0	policy:initial:1:2:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:2:reward	native controlled experiment; row evidence supplied	fe42efc5f348f43e9d82c7adc424a6441a7259563bfdddd7b9ea49dfcd295561
+value	136	0	-1.02
+record	137	0	0	0.60000000000000009	2	2	0	policy:initial:1:3:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:3:state	native controlled experiment; row evidence supplied	6cf32f0a6f56a0b80069873fd669957cf61b311d9811d8ec9ee740dd149705b0
+value	137	0	-1
+value	137	1	0
+record	138	0	0	0.60000000000000009	2	2	0	policy:initial:1:3:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:3:q	native controlled experiment; row evidence supplied	6cf32f0a6f56a0b80069873fd669957cf61b311d9811d8ec9ee740dd149705b0
+value	138	0	0
+value	138	1	0
+record	139	1	3	0	2	0	0	policy:initial:1:3:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:3:action	native controlled experiment; row evidence supplied	6cf32f0a6f56a0b80069873fd669957cf61b311d9811d8ec9ee740dd149705b0
+record	140	0	0	0.80000000000000004	2	2	1	policy:initial:1:3:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:3:next	native controlled experiment; row evidence supplied	6cf32f0a6f56a0b80069873fd669957cf61b311d9811d8ec9ee740dd149705b0
+value	140	0	-1
+value	140	1	0
+edge	policy:initial:1:2:next	policy:initial:1:3:next
+record	141	0	0	0.80000000000000004	2	1	0	policy:initial:1:3:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:3:reward	native controlled experiment; row evidence supplied	6cf32f0a6f56a0b80069873fd669957cf61b311d9811d8ec9ee740dd149705b0
+value	141	0	-1.02
+record	142	0	0	0.80000000000000004	2	2	0	policy:initial:1:4:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:4:state	native controlled experiment; row evidence supplied	952bb00387ca2a27fa77cf9debc83a2dde33d493c657ce0a646f24fccc944dce
+value	142	0	-1
+value	142	1	0
+record	143	0	0	0.80000000000000004	2	2	0	policy:initial:1:4:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:4:q	native controlled experiment; row evidence supplied	952bb00387ca2a27fa77cf9debc83a2dde33d493c657ce0a646f24fccc944dce
+value	143	0	0
+value	143	1	0
+record	144	1	3	0	2	0	0	policy:initial:1:4:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:4:action	native controlled experiment; row evidence supplied	952bb00387ca2a27fa77cf9debc83a2dde33d493c657ce0a646f24fccc944dce
+record	145	0	0	1	2	2	1	policy:initial:1:4:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:4:next	native controlled experiment; row evidence supplied	952bb00387ca2a27fa77cf9debc83a2dde33d493c657ce0a646f24fccc944dce
+value	145	0	-1
+value	145	1	0
+edge	policy:initial:1:3:next	policy:initial:1:4:next
+record	146	0	0	1	2	1	0	policy:initial:1:4:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:4:reward	native controlled experiment; row evidence supplied	952bb00387ca2a27fa77cf9debc83a2dde33d493c657ce0a646f24fccc944dce
+value	146	0	-1.02
+record	147	0	0	1	2	2	0	policy:initial:1:5:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:5:state	native controlled experiment; row evidence supplied	4708a86b950416cb4d37a0e4a8878ac903ddbe85d46bf8e9c495f9cd1ee89797
+value	147	0	-1
+value	147	1	0
+record	148	0	0	1	2	2	0	policy:initial:1:5:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:5:q	native controlled experiment; row evidence supplied	4708a86b950416cb4d37a0e4a8878ac903ddbe85d46bf8e9c495f9cd1ee89797
+value	148	0	0
+value	148	1	0
+record	149	1	3	0	2	0	0	policy:initial:1:5:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:5:action	native controlled experiment; row evidence supplied	4708a86b950416cb4d37a0e4a8878ac903ddbe85d46bf8e9c495f9cd1ee89797
+record	150	0	0	1.2000000000000002	2	2	1	policy:initial:1:5:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:5:next	native controlled experiment; row evidence supplied	4708a86b950416cb4d37a0e4a8878ac903ddbe85d46bf8e9c495f9cd1ee89797
+value	150	0	-1
+value	150	1	0
+edge	policy:initial:1:4:next	policy:initial:1:5:next
+record	151	0	0	1.2000000000000002	2	1	0	policy:initial:1:5:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:5:reward	native controlled experiment; row evidence supplied	4708a86b950416cb4d37a0e4a8878ac903ddbe85d46bf8e9c495f9cd1ee89797
+value	151	0	-1.02
+record	152	0	0	1.2000000000000002	2	2	0	policy:initial:1:6:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:6:state	native controlled experiment; row evidence supplied	f4109425feb02d0d5ef92ade50b9d5a22c29989757f7a4738eeecb66c48881c9
+value	152	0	-1
+value	152	1	0
+record	153	0	0	1.2000000000000002	2	2	0	policy:initial:1:6:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:6:q	native controlled experiment; row evidence supplied	f4109425feb02d0d5ef92ade50b9d5a22c29989757f7a4738eeecb66c48881c9
+value	153	0	0
+value	153	1	0
+record	154	1	3	0	2	0	0	policy:initial:1:6:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:6:action	native controlled experiment; row evidence supplied	f4109425feb02d0d5ef92ade50b9d5a22c29989757f7a4738eeecb66c48881c9
+record	155	0	0	1.4000000000000001	2	2	1	policy:initial:1:6:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:6:next	native controlled experiment; row evidence supplied	f4109425feb02d0d5ef92ade50b9d5a22c29989757f7a4738eeecb66c48881c9
+value	155	0	-1
+value	155	1	0
+edge	policy:initial:1:5:next	policy:initial:1:6:next
+record	156	0	0	1.4000000000000001	2	1	0	policy:initial:1:6:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:6:reward	native controlled experiment; row evidence supplied	f4109425feb02d0d5ef92ade50b9d5a22c29989757f7a4738eeecb66c48881c9
+value	156	0	-1.02
+record	157	0	0	1.4000000000000001	2	2	0	policy:initial:1:7:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:7:state	native controlled experiment; row evidence supplied	9f45caa47731ceba5762e609b95b6ac04e5a3865d7bdae7ad86bcef92a8f3f60
+value	157	0	-1
+value	157	1	0
+record	158	0	0	1.4000000000000001	2	2	0	policy:initial:1:7:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:7:q	native controlled experiment; row evidence supplied	9f45caa47731ceba5762e609b95b6ac04e5a3865d7bdae7ad86bcef92a8f3f60
+value	158	0	0
+value	158	1	0
+record	159	1	3	0	2	0	0	policy:initial:1:7:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:7:action	native controlled experiment; row evidence supplied	9f45caa47731ceba5762e609b95b6ac04e5a3865d7bdae7ad86bcef92a8f3f60
+record	160	0	0	1.6000000000000001	2	2	1	policy:initial:1:7:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:7:next	native controlled experiment; row evidence supplied	9f45caa47731ceba5762e609b95b6ac04e5a3865d7bdae7ad86bcef92a8f3f60
+value	160	0	-1
+value	160	1	0
+edge	policy:initial:1:6:next	policy:initial:1:7:next
+record	161	0	0	1.6000000000000001	2	1	0	policy:initial:1:7:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:7:reward	native controlled experiment; row evidence supplied	9f45caa47731ceba5762e609b95b6ac04e5a3865d7bdae7ad86bcef92a8f3f60
+value	161	0	-1.02
+record	162	0	0	1.6000000000000001	2	2	0	policy:initial:1:8:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:8:state	native controlled experiment; row evidence supplied	13976a2c27ca02e37b70a8c7ce162af8cc92c907d97ea107cf5a569b58f0055f
+value	162	0	-1
+value	162	1	0
+record	163	0	0	1.6000000000000001	2	2	0	policy:initial:1:8:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:8:q	native controlled experiment; row evidence supplied	13976a2c27ca02e37b70a8c7ce162af8cc92c907d97ea107cf5a569b58f0055f
+value	163	0	0
+value	163	1	0
+record	164	1	3	0	2	0	0	policy:initial:1:8:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:8:action	native controlled experiment; row evidence supplied	13976a2c27ca02e37b70a8c7ce162af8cc92c907d97ea107cf5a569b58f0055f
+record	165	0	0	1.8	2	2	1	policy:initial:1:8:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:8:next	native controlled experiment; row evidence supplied	13976a2c27ca02e37b70a8c7ce162af8cc92c907d97ea107cf5a569b58f0055f
+value	165	0	-1
+value	165	1	0
+edge	policy:initial:1:7:next	policy:initial:1:8:next
+record	166	0	0	1.8	2	1	0	policy:initial:1:8:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:8:reward	native controlled experiment; row evidence supplied	13976a2c27ca02e37b70a8c7ce162af8cc92c907d97ea107cf5a569b58f0055f
+value	166	0	-1.02
+record	167	0	0	1.8	2	2	0	policy:initial:1:9:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_state	initial_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:initial:1:9:state	native controlled experiment; row evidence supplied	7f5e568259941d9b3dbcd3440e119604f36f8d083e3edc0d5c606a6277f805cd
+value	167	0	-1
+value	167	1	0
+record	168	0	0	1.8	2	2	0	policy:initial:1:9:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_q	initial_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:initial:1:9:q	native controlled experiment; row evidence supplied	7f5e568259941d9b3dbcd3440e119604f36f8d083e3edc0d5c606a6277f805cd
+value	168	0	0
+value	168	1	0
+record	169	1	3	0	2	0	0	policy:initial:1:9:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_action	initial_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:initial:1:9:action	native controlled experiment; row evidence supplied	7f5e568259941d9b3dbcd3440e119604f36f8d083e3edc0d5c606a6277f805cd
+record	170	0	0	2	2	2	1	policy:initial:1:9:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_next	initial_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:initial:1:9:next	native controlled experiment; row evidence supplied	7f5e568259941d9b3dbcd3440e119604f36f8d083e3edc0d5c606a6277f805cd
+value	170	0	-1
+value	170	1	0
+edge	policy:initial:1:8:next	policy:initial:1:9:next
+record	171	0	0	2	2	1	0	policy:initial:1:9:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	initial_1_reward	initial_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:initial:1:9:reward	native controlled experiment; row evidence supplied	7f5e568259941d9b3dbcd3440e119604f36f8d083e3edc0d5c606a6277f805cd
+value	171	0	-1.02
+record	172	0	1	0	2	6	0	theta:0	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:0	native controlled experiment; row evidence supplied	c25492557f65b46f8f68f56affe40f66a00944df33147f630499c4b9f90eec46
+value	172	0	0
+value	172	1	0
+value	172	2	0
+value	172	3	0
+value	172	4	0
+value	172	5	0
+record	173	0	1	1	2	6	1	theta:1	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:1	native controlled experiment; row evidence supplied	5855abcf2953d7bb3a44294f5720f8aa6ff3ca3b895e471c1ebbad8eef12f5af
+value	173	0	0.00032878456651759883
+value	173	1	-0.00032878456651759817
+value	173	2	0.0016081346233977425
+value	173	3	-0.0016081346233977425
+value	173	4	-0.021084942769275469
+value	173	5	-0.021084942769275469
+edge	theta:0	theta:1
+record	174	0	1	2	2	6	1	theta:2	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:2	native controlled experiment; row evidence supplied	f3da25dbe548f19cf6ca7d0ded0dcd66c384ca9ab94028c2e52c950fecb59098
+value	174	0	0.00065208939025990372
+value	174	1	-0.00065208939025990307
+value	174	2	0.0031894670030721893
+value	174	3	-0.0031894670030721897
+value	174	4	-0.041642761969319056
+value	174	5	-0.041642761969319056
+edge	theta:1	theta:2
+record	175	0	1	3	2	6	1	theta:3	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:3	native controlled experiment; row evidence supplied	48dbc870143517cda0e1b97a56914a3ed84bbbaf135722f52aaf7e0a342c87d0
+value	175	0	0.00097000580027317089
+value	175	1	-0.00097000580027317024
+value	175	2	0.004744443843085395
+value	175	3	-0.0047444438430853959
+value	175	4	-0.061686635689361551
+value	175	5	-0.061686635689361551
+edge	theta:2	theta:3
+record	176	0	1	4	2	6	1	theta:4	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:4	native controlled experiment; row evidence supplied	f63fc1d3450a5257e588ac4efd493d37c96793823b2a9788de81dce6e0968348
+value	176	0	0.001282623603452885
+value	176	1	-0.0012826236034528845
+value	176	2	0.0062735044024317156
+value	176	3	-0.0062735044024317156
+value	176	4	-0.081229412566402981
+value	176	5	-0.081229412566402981
+edge	theta:3	theta:4
+record	177	0	1	5	2	6	1	theta:5	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:5	native controlled experiment; row evidence supplied	7e5433e0a8896aad98dd911e07eebbdea11a10f1ea772e86d04376325fc31c5d
+value	177	0	0.0015898183970028963
+value	177	1	-0.0015898183970028958
+value	177	2	0.0077606171098063437
+value	177	3	-0.0077606171098063437
+value	177	4	-0.10181950546995222
+value	177	5	-0.10181950546995222
+edge	theta:4	theta:5
+record	178	0	1	6	2	6	1	theta:6	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:6	native controlled experiment; row evidence supplied	06995f96d9316accb6c95e788246fccf7f06a65ed7780e98b16fc6d0bfcbb851
+value	178	0	0.0018918932773270725
+value	178	1	-0.0018918932773270727
+value	178	2	0.0092229446053913953
+value	178	3	-0.0092229446053913953
+value	178	4	-0.12189484605091272
+value	178	5	-0.12189484605091272
+edge	theta:5	theta:6
+record	179	0	1	7	2	6	1	theta:7	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:7	native controlled experiment; row evidence supplied	06709d38796ebc379bd4288d4d762e39c014c74d28e8a1aa5b0ee448623b34bc
+value	179	0	0.002188933576312513
+value	179	1	-0.0021889335763125139
+value	179	2	0.010660899976050029
+value	179	3	-0.010660899976050029
+value	179	4	-0.1414683031173492
+value	179	5	-0.1414683031173492
+edge	theta:6	theta:7
+record	180	0	1	8	2	6	1	theta:8	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:8	native controlled experiment; row evidence supplied	b15b8a87e70bd857917e7e88ecba79feeac92b9e01046b4885b453b76f6bc513
+value	180	0	0.0024810232036481966
+value	180	1	-0.0024810232036481983
+value	180	2	0.012074889423864353
+value	180	3	-0.012074889423864352
+value	180	4	-0.16055242375712478
+value	180	5	-0.16055242375712478
+edge	theta:7	theta:8
+record	181	0	1	9	2	6	1	theta:9	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:9	native controlled experiment; row evidence supplied	11ad26ed6e6117ef68825bef2155f434b6edc6b75ea223a6e5383c234a1aed66
+value	181	0	0.0027679943617795895
+value	181	1	-0.002767994361779593
+value	181	2	0.013450084645791921
+value	181	3	-0.013450084645791918
+value	181	4	-0.18066384099824526
+value	181	5	-0.18066384099824526
+edge	theta:8	theta:9
+record	182	0	1	10	2	6	1	theta:10	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:10	native controlled experiment; row evidence supplied	849d4f1fe8afd1879644cb4b18c751979b31f5c0efce0f80f863789edb01b2fc
+value	182	0	0.0030501826672754582
+value	182	1	-0.0030501826672754647
+value	182	2	0.01480235994735403
+value	182	3	-0.014802359947354026
+value	182	4	-0.20027247280833774
+value	182	5	-0.20027247280833774
+edge	theta:9	theta:10
+record	183	0	1	11	2	6	1	theta:11	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:11	native controlled experiment; row evidence supplied	71e170300f09a2a836426fcdd5a4b11865b6af565025018c9a4943720998a3b3
+value	183	0	0.0033276678343463952
+value	183	1	-0.0033276678343464026
+value	183	2	0.016132097327223434
+value	183	3	-0.016132097327223434
+value	183	4	-0.21939088882317789
+value	183	5	-0.21939088882317789
+edge	theta:10	theta:11
+record	184	0	1	12	2	6	1	theta:12	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	online_parameters	linear_q	linux-release-100	forced_batch	vector	observed_output	parameters	numeric		W00,W01,W10,W11,b0,b1	Q_coefficients	vMAR.MLP.RL	vmar_mlp_rl_train_batch+vmar_mlp_parameters	theta:12	native controlled experiment; row evidence supplied	736d7716e277b42b8d3508ea36c99c38189558bc412e101521145c822c73c4d8
+value	184	0	0.0036005282486328196
+value	184	1	-0.003600528248632827
+value	184	2	0.017439672417428349
+value	184	3	-0.017439672417428352
+value	184	4	-0.23803134443764704
+value	184	5	-0.23803134443764704
+edge	theta:11	theta:12
+record	185	0	0	0	2	2	0	policy:trained:0:0:state	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	declared_initial_condition	policy:trained:0:0:state	native controlled experiment; row evidence supplied	63a8a1582ca2b023d5ed62ac0dc2e1250814afaaa526dc00a5042f3a175f77e1
+value	185	0	1
+value	185	1	0
+record	186	0	0	0	2	2	0	policy:trained:0:0:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:0:q	native controlled experiment; row evidence supplied	63a8a1582ca2b023d5ed62ac0dc2e1250814afaaa526dc00a5042f3a175f77e1
+value	186	0	-0.23443081618901421
+value	186	1	-0.24163187268627986
+record	187	1	3	0	2	0	0	policy:trained:0:0:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:0:action	native controlled experiment; row evidence supplied	63a8a1582ca2b023d5ed62ac0dc2e1250814afaaa526dc00a5042f3a175f77e1
+record	188	0	0	0.20000000000000001	2	2	0	policy:trained:0:0:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:0:next	native controlled experiment; row evidence supplied	63a8a1582ca2b023d5ed62ac0dc2e1250814afaaa526dc00a5042f3a175f77e1
+value	188	0	0.96091815023485394
+value	188	1	-0.3856535261973611
+record	189	0	0	0.20000000000000001	2	1	0	policy:trained:0:0:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:0:reward	native controlled experiment; row evidence supplied	63a8a1582ca2b023d5ed62ac0dc2e1250814afaaa526dc00a5042f3a175f77e1
+value	189	0	-0.98054585201788802
+record	190	0	0	0.20000000000000001	2	2	0	policy:trained:0:1:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:1:state	native controlled experiment; row evidence supplied	b34669f0c90e0418cdecec8c7a67f6f93c4fa10356f0b1d07592fbfaea502c22
+value	190	0	0.96091815023485394
+value	190	1	-0.3856535261973611
+record	191	0	0	0.20000000000000001	2	2	0	policy:trained:0:1:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:1:q	native controlled experiment; row evidence supplied	b34669f0c90e0418cdecec8c7a67f6f93c4fa10356f0b1d07592fbfaea502c22
+value	191	0	-0.24129720265661056
+value	191	1	-0.23476548621868351
+record	192	1	3	0	2	0	0	policy:trained:0:1:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:1:action	native controlled experiment; row evidence supplied	b34669f0c90e0418cdecec8c7a67f6f93c4fa10356f0b1d07592fbfaea502c22
+record	193	0	0	0.40000000000000002	2	2	1	policy:trained:0:1:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:1:next	native controlled experiment; row evidence supplied	b34669f0c90e0418cdecec8c7a67f6f93c4fa10356f0b1d07592fbfaea502c22
+value	193	0	0.88731752459115731
+value	193	1	-0.34827217668484833
+edge	policy:trained:0:0:next	policy:trained:0:1:next
+record	194	0	0	0.40000000000000002	2	1	0	policy:trained:0:1:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:1:reward	native controlled experiment; row evidence supplied	b34669f0c90e0418cdecec8c7a67f6f93c4fa10356f0b1d07592fbfaea502c22
+value	194	0	-0.83765576670977959
+record	195	0	0	0.40000000000000002	2	2	0	policy:trained:0:2:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:2:state	native controlled experiment; row evidence supplied	dd6b047700d656621ca3ad0ad44bff6b2e1c6956f5b6102ec2f2edb34704af3c
+value	195	0	0.88731752459115731
+value	195	1	-0.34827217668484833
+record	196	0	0	0.40000000000000002	2	2	0	policy:trained:0:2:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:2:q	native controlled experiment; row evidence supplied	dd6b047700d656621ca3ad0ad44bff6b2e1c6956f5b6102ec2f2edb34704af3c
+value	196	0	-0.24091028529833811
+value	196	1	-0.23515240357695597
+record	197	1	3	0	2	0	0	policy:trained:0:2:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:2:action	native controlled experiment; row evidence supplied	dd6b047700d656621ca3ad0ad44bff6b2e1c6956f5b6102ec2f2edb34704af3c
+record	198	0	0	0.60000000000000009	2	2	1	policy:trained:0:2:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:2:next	native controlled experiment; row evidence supplied	dd6b047700d656621ca3ad0ad44bff6b2e1c6956f5b6102ec2f2edb34704af3c
+value	198	0	0.82236324787123305
+value	198	1	-0.29959156029828443
+edge	policy:trained:0:1:next	policy:trained:0:2:next
+record	199	0	0	0.60000000000000009	2	1	0	policy:trained:0:2:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:2:reward	native controlled experiment; row evidence supplied	dd6b047700d656621ca3ad0ad44bff6b2e1c6956f5b6102ec2f2edb34704af3c
+value	199	0	-0.71872008719981328
+record	200	0	0	0.60000000000000009	2	2	0	policy:trained:0:3:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:3:state	native controlled experiment; row evidence supplied	aa90776b09476683862386ae16f474c5ef17a6d9dd17e6da075878ff12a648f2
+value	200	0	0.82236324787123305
+value	200	1	-0.29959156029828443
+record	201	0	0	0.60000000000000009	2	2	0	policy:trained:0:3:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:3:q	native controlled experiment; row evidence supplied	aa90776b09476683862386ae16f474c5ef17a6d9dd17e6da075878ff12a648f2
+value	201	0	-0.24029518100367755
+value	201	1	-0.23576750787161654
+record	202	1	3	0	2	0	0	policy:trained:0:3:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:3:action	native controlled experiment; row evidence supplied	aa90776b09476683862386ae16f474c5ef17a6d9dd17e6da075878ff12a648f2
+record	203	0	0	0.80000000000000004	2	2	1	policy:trained:0:3:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:3:next	native controlled experiment; row evidence supplied	aa90776b09476683862386ae16f474c5ef17a6d9dd17e6da075878ff12a648f2
+value	203	0	0.7680651634769643
+value	203	1	-0.24215336295548959
+edge	policy:trained:0:2:next	policy:trained:0:3:next
+record	204	0	0	0.80000000000000004	2	1	0	policy:trained:0:3:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:3:reward	native controlled experiment; row evidence supplied	aa90776b09476683862386ae16f474c5ef17a6d9dd17e6da075878ff12a648f2
+value	204	0	-0.62458365814455918
+record	205	0	0	0.80000000000000004	2	2	0	policy:trained:0:4:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:4:state	native controlled experiment; row evidence supplied	f70188916c579ea8a12cde029eaaa8e3c33990fc016b026b40c444fdd343beab
+value	205	0	0.7680651634769643
+value	205	1	-0.24215336295548959
+record	206	0	0	0.80000000000000004	2	2	0	policy:trained:0:4:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:4:q	native controlled experiment; row evidence supplied	f70188916c579ea8a12cde029eaaa8e3c33990fc016b026b40c444fdd343beab
+value	206	0	-0.23948897944447983
+value	206	1	-0.23657370943081427
+record	207	1	3	0	2	0	0	policy:trained:0:4:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:4:action	native controlled experiment; row evidence supplied	f70188916c579ea8a12cde029eaaa8e3c33990fc016b026b40c444fdd343beab
+record	208	0	0	1	2	2	1	policy:trained:0:4:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:4:next	native controlled experiment; row evidence supplied	f70188916c579ea8a12cde029eaaa8e3c33990fc016b026b40c444fdd343beab
+value	208	0	0.72590373554294585
+value	208	1	-0.17869012375770513
+edge	policy:trained:0:3:next	policy:trained:0:4:next
+record	209	0	0	1	2	1	0	policy:trained:0:4:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:4:reward	native controlled experiment; row evidence supplied	f70188916c579ea8a12cde029eaaa8e3c33990fc016b026b40c444fdd343beab
+value	209	0	-0.55491877335733908
+record	210	0	0	1	2	2	0	policy:trained:0:5:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:5:state	native controlled experiment; row evidence supplied	39fd88679c7cce09b6cf04e929a1d7086f73d004bf2b67707d6b432d0bff9727
+value	210	0	0.72590373554294585
+value	210	1	-0.17869012375770513
+record	211	0	0	1	2	2	0	policy:trained:0:5:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:5:q	native controlled experiment; row evidence supplied	39fd88679c7cce09b6cf04e929a1d7086f73d004bf2b67707d6b432d0bff9727
+value	211	0	-0.23853400475460065
+value	211	1	-0.23752868412069342
+record	212	1	3	0	2	0	0	policy:trained:0:5:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:5:action	native controlled experiment; row evidence supplied	39fd88679c7cce09b6cf04e929a1d7086f73d004bf2b67707d6b432d0bff9727
+record	213	0	0	1.2000000000000002	2	2	1	policy:trained:0:5:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:5:next	native controlled experiment; row evidence supplied	39fd88679c7cce09b6cf04e929a1d7086f73d004bf2b67707d6b432d0bff9727
+value	213	0	0.69680359189539387
+value	213	1	-0.11200838657083419
+edge	policy:trained:0:4:next	policy:trained:0:5:next
+record	214	0	0	1.2000000000000002	2	1	0	policy:trained:0:5:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:5:reward	native controlled experiment; row evidence supplied	39fd88679c7cce09b6cf04e929a1d7086f73d004bf2b67707d6b432d0bff9727
+value	214	0	-0.50867171534387301
+record	215	0	0	1.2000000000000002	2	2	0	policy:trained:0:6:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:6:state	native controlled experiment; row evidence supplied	809e1e1ad5397c07d38dc571dd4e1795add7bfbc9ab9534361ba5b1ffc9bf3a8
+value	215	0	0.69680359189539387
+value	215	1	-0.11200838657083419
+record	216	0	0	1.2000000000000002	2	2	0	policy:trained:0:6:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:6:q	native controlled experiment; row evidence supplied	809e1e1ad5397c07d38dc571dd4e1795add7bfbc9ab9534361ba5b1ffc9bf3a8
+value	216	0	-0.23747587299107889
+value	216	1	-0.23858681588421518
+record	217	1	3	0	2	0	0	policy:trained:0:6:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:6:action	native controlled experiment; row evidence supplied	809e1e1ad5397c07d38dc571dd4e1795add7bfbc9ab9534361ba5b1ffc9bf3a8
+record	218	0	0	1.4000000000000001	2	2	1	policy:trained:0:6:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:6:next	native controlled experiment; row evidence supplied	809e1e1ad5397c07d38dc571dd4e1795add7bfbc9ab9534361ba5b1ffc9bf3a8
+value	218	0	0.64204826574332619
+value	218	1	-0.43052931895533081
+edge	policy:trained:0:5:next	policy:trained:0:6:next
+record	219	0	0	1.4000000000000001	2	1	0	policy:trained:0:6:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:6:reward	native controlled experiment; row evidence supplied	809e1e1ad5397c07d38dc571dd4e1795add7bfbc9ab9534361ba5b1ffc9bf3a8
+value	219	0	-0.47856484916404807
+record	220	0	0	1.4000000000000001	2	2	0	policy:trained:0:7:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:7:state	native controlled experiment; row evidence supplied	2ef06a137a3987d3e813b58455022cca3468419b2e218776f6ace0c5bb65a960
+value	220	0	0.64204826574332619
+value	220	1	-0.43052931895533081
+record	221	0	0	1.4000000000000001	2	2	0	policy:trained:0:7:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:7:q	native controlled experiment; row evidence supplied	2ef06a137a3987d3e813b58455022cca3468419b2e218776f6ace0c5bb65a960
+value	221	0	-0.24322792180853198
+value	221	1	-0.23283476706676209
+record	222	1	3	0	2	0	0	policy:trained:0:7:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:7:action	native controlled experiment; row evidence supplied	2ef06a137a3987d3e813b58455022cca3468419b2e218776f6ace0c5bb65a960
+record	223	0	0	1.6000000000000001	2	2	1	policy:trained:0:7:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:7:next	native controlled experiment; row evidence supplied	2ef06a137a3987d3e813b58455022cca3468419b2e218776f6ace0c5bb65a960
+value	223	0	0.56602539870078683
+value	223	1	-0.32818843111363516
+edge	policy:trained:0:6:next	policy:trained:0:7:next
+record	224	0	0	1.6000000000000001	2	1	0	policy:trained:0:7:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:7:reward	native controlled experiment; row evidence supplied	2ef06a137a3987d3e813b58455022cca3468419b2e218776f6ace0c5bb65a960
+value	224	0	-0.36731166355359202
+record	225	0	0	1.6000000000000001	2	2	0	policy:trained:0:8:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:8:state	native controlled experiment; row evidence supplied	5fd61b081c01107a5893eac795f51699055d848953628d50827116ae534601e5
+value	225	0	0.56602539870078683
+value	225	1	-0.32818843111363516
+record	226	0	0	1.6000000000000001	2	2	0	policy:trained:0:8:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:8:q	native controlled experiment; row evidence supplied	5fd61b081c01107a5893eac795f51699055d848953628d50827116ae534601e5
+value	226	0	-0.24171685272999274
+value	226	1	-0.23434583614530133
+record	227	1	3	0	2	0	0	policy:trained:0:8:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:8:action	native controlled experiment; row evidence supplied	5fd61b081c01107a5893eac795f51699055d848953628d50827116ae534601e5
+record	228	0	0	1.8	2	2	1	policy:trained:0:8:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:8:next	native controlled experiment; row evidence supplied	5fd61b081c01107a5893eac795f51699055d848953628d50827116ae534601e5
+value	228	0	0.51122215092764289
+value	228	1	-0.21910835414092336
+edge	policy:trained:0:7:next	policy:trained:0:8:next
+record	229	0	0	1.8	2	1	0	policy:trained:0:8:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:8:reward	native controlled experiment; row evidence supplied	5fd61b081c01107a5893eac795f51699055d848953628d50827116ae534601e5
+value	229	0	-0.29335020531267175
+record	230	0	0	1.8	2	2	0	policy:trained:0:9:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_state	trained_0	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:0:9:state	native controlled experiment; row evidence supplied	ac32d6dcdeab5b0db04e609000e94180af665e1a68b8a73a16527d50119cdc9b
+value	230	0	0.51122215092764289
+value	230	1	-0.21910835414092336
+record	231	0	0	1.8	2	2	0	policy:trained:0:9:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_q	trained_0	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:0:9:q	native controlled experiment; row evidence supplied	ac32d6dcdeab5b0db04e609000e94180af665e1a68b8a73a16527d50119cdc9b
+value	231	0	-0.2400118525620448
+value	231	1	-0.23605083631324927
+record	232	1	3	0	2	0	0	policy:trained:0:9:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_action	trained_0	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:0:9:action	native controlled experiment; row evidence supplied	ac32d6dcdeab5b0db04e609000e94180af665e1a68b8a73a16527d50119cdc9b
+record	233	0	0	2	2	2	1	policy:trained:0:9:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_next	trained_0	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:0:9:next	native controlled experiment; row evidence supplied	ac32d6dcdeab5b0db04e609000e94180af665e1a68b8a73a16527d50119cdc9b
+value	233	0	0.47852336746375795
+value	233	1	-0.10790233733149129
+edge	policy:trained:0:8:next	policy:trained:0:9:next
+record	234	0	0	2	2	1	0	policy:trained:0:9:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_0_reward	trained_0	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:0:9:reward	native controlled experiment; row evidence supplied	ac32d6dcdeab5b0db04e609000e94180af665e1a68b8a73a16527d50119cdc9b
+value	234	0	-0.25189534180925444
+record	235	0	0	0	2	2	0	policy:trained:1:0:state	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	F9.protocol	declared_initial_condition	policy:trained:1:0:state	native controlled experiment; row evidence supplied	e50b20750c0194845eea2f4363fe3406bb8c1d0b1e69c840a17eaf4ef3459456
+value	235	0	-1
+value	235	1	0
+record	236	0	0	0	2	2	0	policy:trained:1:0:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:0:q	native controlled experiment; row evidence supplied	e50b20750c0194845eea2f4363fe3406bb8c1d0b1e69c840a17eaf4ef3459456
+value	236	0	-0.24163187268627986
+value	236	1	-0.23443081618901421
+record	237	1	3	0	2	0	0	policy:trained:1:0:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:0:action	native controlled experiment; row evidence supplied	e50b20750c0194845eea2f4363fe3406bb8c1d0b1e69c840a17eaf4ef3459456
+record	238	0	0	0.20000000000000001	2	2	0	policy:trained:1:0:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:0:next	native controlled experiment; row evidence supplied	e50b20750c0194845eea2f4363fe3406bb8c1d0b1e69c840a17eaf4ef3459456
+value	238	0	-0.96091815023485394
+value	238	1	0.3856535261973611
+record	239	0	0	0.20000000000000001	2	1	0	policy:trained:1:0:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:0:reward	native controlled experiment; row evidence supplied	e50b20750c0194845eea2f4363fe3406bb8c1d0b1e69c840a17eaf4ef3459456
+value	239	0	-0.98054585201788802
+record	240	0	0	0.20000000000000001	2	2	0	policy:trained:1:1:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:1:state	native controlled experiment; row evidence supplied	7fef9cd2f21a770205dfb7527c7b8b9775d75b70628aa58ad619c2ceb1cdd187
+value	240	0	-0.96091815023485394
+value	240	1	0.3856535261973611
+record	241	0	0	0.20000000000000001	2	2	0	policy:trained:1:1:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:1:q	native controlled experiment; row evidence supplied	7fef9cd2f21a770205dfb7527c7b8b9775d75b70628aa58ad619c2ceb1cdd187
+value	241	0	-0.23476548621868351
+value	241	1	-0.24129720265661056
+record	242	1	3	0	2	0	0	policy:trained:1:1:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:1:action	native controlled experiment; row evidence supplied	7fef9cd2f21a770205dfb7527c7b8b9775d75b70628aa58ad619c2ceb1cdd187
+record	243	0	0	0.40000000000000002	2	2	1	policy:trained:1:1:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:1:next	native controlled experiment; row evidence supplied	7fef9cd2f21a770205dfb7527c7b8b9775d75b70628aa58ad619c2ceb1cdd187
+value	243	0	-0.88731752459115731
+value	243	1	0.34827217668484833
+edge	policy:trained:1:0:next	policy:trained:1:1:next
+record	244	0	0	0.40000000000000002	2	1	0	policy:trained:1:1:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:1:reward	native controlled experiment; row evidence supplied	7fef9cd2f21a770205dfb7527c7b8b9775d75b70628aa58ad619c2ceb1cdd187
+value	244	0	-0.83765576670977959
+record	245	0	0	0.40000000000000002	2	2	0	policy:trained:1:2:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:2:state	native controlled experiment; row evidence supplied	6e918c611b430152217b464ae2286631bf4a613c952580ad8b14249117f9aaf3
+value	245	0	-0.88731752459115731
+value	245	1	0.34827217668484833
+record	246	0	0	0.40000000000000002	2	2	0	policy:trained:1:2:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:2:q	native controlled experiment; row evidence supplied	6e918c611b430152217b464ae2286631bf4a613c952580ad8b14249117f9aaf3
+value	246	0	-0.23515240357695597
+value	246	1	-0.24091028529833811
+record	247	1	3	0	2	0	0	policy:trained:1:2:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:2:action	native controlled experiment; row evidence supplied	6e918c611b430152217b464ae2286631bf4a613c952580ad8b14249117f9aaf3
+record	248	0	0	0.60000000000000009	2	2	1	policy:trained:1:2:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:2:next	native controlled experiment; row evidence supplied	6e918c611b430152217b464ae2286631bf4a613c952580ad8b14249117f9aaf3
+value	248	0	-0.82236324787123305
+value	248	1	0.29959156029828443
+edge	policy:trained:1:1:next	policy:trained:1:2:next
+record	249	0	0	0.60000000000000009	2	1	0	policy:trained:1:2:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:2:reward	native controlled experiment; row evidence supplied	6e918c611b430152217b464ae2286631bf4a613c952580ad8b14249117f9aaf3
+value	249	0	-0.71872008719981328
+record	250	0	0	0.60000000000000009	2	2	0	policy:trained:1:3:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:3:state	native controlled experiment; row evidence supplied	5c42a0678247fef608cf83e874b4f1bcaa83a3ad5595604175d75c27d040e6a7
+value	250	0	-0.82236324787123305
+value	250	1	0.29959156029828443
+record	251	0	0	0.60000000000000009	2	2	0	policy:trained:1:3:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:3:q	native controlled experiment; row evidence supplied	5c42a0678247fef608cf83e874b4f1bcaa83a3ad5595604175d75c27d040e6a7
+value	251	0	-0.23576750787161652
+value	251	1	-0.24029518100367753
+record	252	1	3	0	2	0	0	policy:trained:1:3:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:3:action	native controlled experiment; row evidence supplied	5c42a0678247fef608cf83e874b4f1bcaa83a3ad5595604175d75c27d040e6a7
+record	253	0	0	0.80000000000000004	2	2	1	policy:trained:1:3:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:3:next	native controlled experiment; row evidence supplied	5c42a0678247fef608cf83e874b4f1bcaa83a3ad5595604175d75c27d040e6a7
+value	253	0	-0.7680651634769643
+value	253	1	0.24215336295548959
+edge	policy:trained:1:2:next	policy:trained:1:3:next
+record	254	0	0	0.80000000000000004	2	1	0	policy:trained:1:3:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:3:reward	native controlled experiment; row evidence supplied	5c42a0678247fef608cf83e874b4f1bcaa83a3ad5595604175d75c27d040e6a7
+value	254	0	-0.62458365814455918
+record	255	0	0	0.80000000000000004	2	2	0	policy:trained:1:4:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:4:state	native controlled experiment; row evidence supplied	73c954a0d9c45b095e9aa182b7ef82f0ada3d79713cc523917548d042942ca39
+value	255	0	-0.7680651634769643
+value	255	1	0.24215336295548959
+record	256	0	0	0.80000000000000004	2	2	0	policy:trained:1:4:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:4:q	native controlled experiment; row evidence supplied	73c954a0d9c45b095e9aa182b7ef82f0ada3d79713cc523917548d042942ca39
+value	256	0	-0.23657370943081424
+value	256	1	-0.2394889794444798
+record	257	1	3	0	2	0	0	policy:trained:1:4:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:4:action	native controlled experiment; row evidence supplied	73c954a0d9c45b095e9aa182b7ef82f0ada3d79713cc523917548d042942ca39
+record	258	0	0	1	2	2	1	policy:trained:1:4:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:4:next	native controlled experiment; row evidence supplied	73c954a0d9c45b095e9aa182b7ef82f0ada3d79713cc523917548d042942ca39
+value	258	0	-0.72590373554294585
+value	258	1	0.17869012375770513
+edge	policy:trained:1:3:next	policy:trained:1:4:next
+record	259	0	0	1	2	1	0	policy:trained:1:4:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:4:reward	native controlled experiment; row evidence supplied	73c954a0d9c45b095e9aa182b7ef82f0ada3d79713cc523917548d042942ca39
+value	259	0	-0.55491877335733908
+record	260	0	0	1	2	2	0	policy:trained:1:5:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:5:state	native controlled experiment; row evidence supplied	21b8c8eab50f1af4bf07b6cf5021b0dc38d7c71d99cf41e9dc8788a5dd2e2f9c
+value	260	0	-0.72590373554294585
+value	260	1	0.17869012375770513
+record	261	0	0	1	2	2	0	policy:trained:1:5:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:5:q	native controlled experiment; row evidence supplied	21b8c8eab50f1af4bf07b6cf5021b0dc38d7c71d99cf41e9dc8788a5dd2e2f9c
+value	261	0	-0.23752868412069342
+value	261	1	-0.23853400475460065
+record	262	1	3	0	2	0	0	policy:trained:1:5:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:5:action	native controlled experiment; row evidence supplied	21b8c8eab50f1af4bf07b6cf5021b0dc38d7c71d99cf41e9dc8788a5dd2e2f9c
+record	263	0	0	1.2000000000000002	2	2	1	policy:trained:1:5:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:5:next	native controlled experiment; row evidence supplied	21b8c8eab50f1af4bf07b6cf5021b0dc38d7c71d99cf41e9dc8788a5dd2e2f9c
+value	263	0	-0.69680359189539387
+value	263	1	0.11200838657083419
+edge	policy:trained:1:4:next	policy:trained:1:5:next
+record	264	0	0	1.2000000000000002	2	1	0	policy:trained:1:5:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:5:reward	native controlled experiment; row evidence supplied	21b8c8eab50f1af4bf07b6cf5021b0dc38d7c71d99cf41e9dc8788a5dd2e2f9c
+value	264	0	-0.50867171534387301
+record	265	0	0	1.2000000000000002	2	2	0	policy:trained:1:6:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:6:state	native controlled experiment; row evidence supplied	87494a95470f489c001e973c394a1cea8f65969a3c24c148b8654d2228ff7ba1
+value	265	0	-0.69680359189539387
+value	265	1	0.11200838657083419
+record	266	0	0	1.2000000000000002	2	2	0	policy:trained:1:6:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:6:q	native controlled experiment; row evidence supplied	87494a95470f489c001e973c394a1cea8f65969a3c24c148b8654d2228ff7ba1
+value	266	0	-0.23858681588421518
+value	266	1	-0.23747587299107889
+record	267	1	3	0	2	0	0	policy:trained:1:6:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_1	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:6:action	native controlled experiment; row evidence supplied	87494a95470f489c001e973c394a1cea8f65969a3c24c148b8654d2228ff7ba1
+record	268	0	0	1.4000000000000001	2	2	1	policy:trained:1:6:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:6:next	native controlled experiment; row evidence supplied	87494a95470f489c001e973c394a1cea8f65969a3c24c148b8654d2228ff7ba1
+value	268	0	-0.64204826574332619
+value	268	1	0.43052931895533081
+edge	policy:trained:1:5:next	policy:trained:1:6:next
+record	269	0	0	1.4000000000000001	2	1	0	policy:trained:1:6:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:6:reward	native controlled experiment; row evidence supplied	87494a95470f489c001e973c394a1cea8f65969a3c24c148b8654d2228ff7ba1
+value	269	0	-0.47856484916404807
+record	270	0	0	1.4000000000000001	2	2	0	policy:trained:1:7:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:7:state	native controlled experiment; row evidence supplied	b87d0ef6a3ea9bc0146a0c29c64f362e928e0ac5aa500314f7de15e1f6e565ee
+value	270	0	-0.64204826574332619
+value	270	1	0.43052931895533081
+record	271	0	0	1.4000000000000001	2	2	0	policy:trained:1:7:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:7:q	native controlled experiment; row evidence supplied	b87d0ef6a3ea9bc0146a0c29c64f362e928e0ac5aa500314f7de15e1f6e565ee
+value	271	0	-0.23283476706676209
+value	271	1	-0.24322792180853198
+record	272	1	3	0	2	0	0	policy:trained:1:7:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:7:action	native controlled experiment; row evidence supplied	b87d0ef6a3ea9bc0146a0c29c64f362e928e0ac5aa500314f7de15e1f6e565ee
+record	273	0	0	1.6000000000000001	2	2	1	policy:trained:1:7:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:7:next	native controlled experiment; row evidence supplied	b87d0ef6a3ea9bc0146a0c29c64f362e928e0ac5aa500314f7de15e1f6e565ee
+value	273	0	-0.56602539870078683
+value	273	1	0.32818843111363516
+edge	policy:trained:1:6:next	policy:trained:1:7:next
+record	274	0	0	1.6000000000000001	2	1	0	policy:trained:1:7:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:7:reward	native controlled experiment; row evidence supplied	b87d0ef6a3ea9bc0146a0c29c64f362e928e0ac5aa500314f7de15e1f6e565ee
+value	274	0	-0.36731166355359202
+record	275	0	0	1.6000000000000001	2	2	0	policy:trained:1:8:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:8:state	native controlled experiment; row evidence supplied	55618552cc2e41791ed281c379dee9fd7f6befd0263ff170a889ec94d9a9cf9c
+value	275	0	-0.56602539870078683
+value	275	1	0.32818843111363516
+record	276	0	0	1.6000000000000001	2	2	0	policy:trained:1:8:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:8:q	native controlled experiment; row evidence supplied	55618552cc2e41791ed281c379dee9fd7f6befd0263ff170a889ec94d9a9cf9c
+value	276	0	-0.23434583614530133
+value	276	1	-0.24171685272999274
+record	277	1	3	0	2	0	0	policy:trained:1:8:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:8:action	native controlled experiment; row evidence supplied	55618552cc2e41791ed281c379dee9fd7f6befd0263ff170a889ec94d9a9cf9c
+record	278	0	0	1.8	2	2	1	policy:trained:1:8:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:8:next	native controlled experiment; row evidence supplied	55618552cc2e41791ed281c379dee9fd7f6befd0263ff170a889ec94d9a9cf9c
+value	278	0	-0.51122215092764289
+value	278	1	0.21910835414092336
+edge	policy:trained:1:7:next	policy:trained:1:8:next
+record	279	0	0	1.8	2	1	0	policy:trained:1:8:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:8:reward	native controlled experiment; row evidence supplied	55618552cc2e41791ed281c379dee9fd7f6befd0263ff170a889ec94d9a9cf9c
+value	279	0	-0.29335020531267175
+record	280	0	0	1.8	2	2	0	policy:trained:1:9:state	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_state	trained_1	linux-release-100	forced_rollout	vector	observed_output	state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	previous_solver_output	policy:trained:1:9:state	native controlled experiment; row evidence supplied	816dd28cb050fd95c0101d1f2f388257f9e0ad42c8c3cc5a8851c46b5b6ec3d4
+value	280	0	-0.51122215092764289
+value	280	1	0.21910835414092336
+record	281	0	0	1.8	2	2	0	policy:trained:1:9:q	8:vMAR.MLP5:0.1.252f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_q	trained_1	linux-release-100	forced_rollout	vector	observed_output	q_scores	numeric		Q_action0,Q_action1	reward	vMAR.MLP	vmar_mlp_predict	policy:trained:1:9:q	native controlled experiment; row evidence supplied	816dd28cb050fd95c0101d1f2f388257f9e0ad42c8c3cc5a8851c46b5b6ec3d4
+value	281	0	-0.23605083631324927
+value	281	1	-0.2400118525620448
+record	282	1	3	0	2	0	0	policy:trained:1:9:action	11:vMAR.MLP.RL5:0.0.152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_action	trained_1	linux-release-100	forced_rollout	categorical	observed_output	action	decision	action_0	binary_force		vMAR.MLP.RL	vmar_mlp_rl_action	policy:trained:1:9:action	native controlled experiment; row evidence supplied	816dd28cb050fd95c0101d1f2f388257f9e0ad42c8c3cc5a8851c46b5b6ec3d4
+record	283	0	0	2	2	2	1	policy:trained:1:9:next	11:vMAR.EQUDIF5:0.2.052f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_next	trained_1	linux-release-100	forced_rollout	vector	observed_output	next_state	numeric		position,velocity	position,position/time	vMAR.EQUDIF	vmar_equdif_ffi_integrate	policy:trained:1:9:next	native controlled experiment; row evidence supplied	816dd28cb050fd95c0101d1f2f388257f9e0ad42c8c3cc5a8851c46b5b6ec3d4
+value	283	0	-0.47852336746375795
+value	283	1	0.10790233733149129
+edge	policy:trained:1:8:next	policy:trained:1:9:next
+record	284	0	0	2	2	1	0	policy:trained:1:9:reward	11:F9.protocol1:152f50b72dcb2a05328d1e8bebb1f2cf01f03b712ad11331f1db973f0ebee81e6	trained_1_reward	trained_1	linux-release-100	forced_rollout	scalar	observed_output	reward	numeric		negative_state_cost	reward	F9.protocol	declared_cost_function	policy:trained:1:9:reward	native controlled experiment; row evidence supplied	816dd28cb050fd95c0101d1f2f388257f9e0ad42c8c3cc5a8851c46b5b6ec3d4
+value	284	0	-0.25189534180925444

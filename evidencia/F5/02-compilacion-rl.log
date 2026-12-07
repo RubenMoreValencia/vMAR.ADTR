@@ -1,0 +1,55 @@
+[  2%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_core.c.o
+[  4%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_state_layout.c.o
+[  6%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_neuron.c.o
+[  9%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_memory.c.o
+[ 11%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_control.c.o
+[ 13%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_custom_activation.c.o
+[ 15%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_adaptive_control.c.o
+[ 18%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_regime.c.o
+[ 20%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_trace.c.o
+[ 22%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_network.c.o
+[ 25%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_network_system.c.o
+[ 27%] Building C object vmar-mlp-dependency/vmar-core/CMakeFiles/vmar_core.dir/src/vmar_network_mechanism.c.o
+[ 29%] Linking C static library libvmar_core.a
+[ 29%] Built target vmar_core
+[ 31%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp.dir/src/mlp.c.o
+[ 34%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp.dir/src/dynamics.c.o
+[ 36%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp.dir/src/training.c.o
+[ 38%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp.dir/src/recovery.c.o
+[ 40%] Linking C static library libvmar_mlp.a
+[ 40%] Built target vmar_mlp
+[ 43%] Building C object CMakeFiles/vmar_mlp_rl.dir/src/rl_public.c.o
+[ 45%] Building C object CMakeFiles/vmar_mlp_rl.dir/Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/src/rl.c.o
+[ 47%] Building C object CMakeFiles/vmar_mlp_rl.dir/Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/src/rl_episode.c.o
+[ 50%] Building C object CMakeFiles/vmar_mlp_rl.dir/Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/adapters/rl_mlp.c.o
+[ 52%] Linking C static library libvmar_mlp_rl.a
+[ 52%] Built target vmar_mlp_rl
+[ 54%] Building C object CMakeFiles/vmar_mlp_rl_public_fixture.dir/tests/rl_public_fixture.c.o
+[ 56%] Linking C executable vmar_mlp_rl_public_fixture
+[ 56%] Built target vmar_mlp_rl_public_fixture
+[ 59%] Building C object CMakeFiles/vmar_mlp_rl_contracts.dir/tests/test_rl_public.c.o
+[ 61%] Linking C executable vmar_mlp_rl_contracts
+[ 61%] Built target vmar_mlp_rl_contracts
+[ 63%] Building C object CMakeFiles/vmar_mlp_rl_shared.dir/src/rl_public.c.o
+[ 65%] Building C object CMakeFiles/vmar_mlp_rl_shared.dir/src/ffi.c.o
+[ 68%] Building C object CMakeFiles/vmar_mlp_rl_shared.dir/Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/src/rl.c.o
+[ 70%] Building C object CMakeFiles/vmar_mlp_rl_shared.dir/Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/src/rl_episode.c.o
+[ 72%] Building C object CMakeFiles/vmar_mlp_rl_shared.dir/Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/src/simulation.c.o
+[ 75%] Building C object CMakeFiles/vmar_mlp_rl_shared.dir/Users/rubenmorevalencia/Desktop/vMAR_Proyecto/vMAR.MLP.RL/g11r_examples/adapters/rl_mlp.c.o
+[ 77%] Linking C shared library libvmar_mlp_rl.dylib
+[ 77%] Built target vmar_mlp_rl_shared
+[ 79%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp_value_study.dir/tests/run_value_study.c.o
+[ 81%] Linking C executable vmar_mlp_value_study
+[ 81%] Built target vmar_mlp_value_study
+[ 84%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp_dynamics_test.dir/tests/test_dynamics.c.o
+[ 86%] Linking C executable vmar_mlp_dynamics_test
+[ 86%] Built target vmar_mlp_dynamics_test
+[ 88%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp_recovery_test.dir/tests/test_recovery.c.o
+[ 90%] Linking C executable vmar_mlp_recovery_test
+[ 90%] Built target vmar_mlp_recovery_test
+[ 93%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp_training_test.dir/tests/test_training.c.o
+[ 95%] Linking C executable vmar_mlp_training_test
+[ 95%] Built target vmar_mlp_training_test
+[ 97%] Building C object vmar-mlp-dependency/CMakeFiles/vmar_mlp_test.dir/tests/test_mlp.c.o
+[100%] Linking C executable vmar_mlp_test
+[100%] Built target vmar_mlp_test

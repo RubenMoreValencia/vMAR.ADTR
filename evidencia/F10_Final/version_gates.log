@@ -1,0 +1,49 @@
+strict replay source mismatch: prototypes
+F9 native capture: 88 samples T=[1.000000,1.000000]
+F9 native capture: 43 samples T=[1.000000,1.000000]
+F9 independent recovery: 88/88 observations, 73 explicit edges, exact SHA-256 PASS
+F9 independent analytic/algebraic checks: 66/66 PASS; MLP training decrease observed (not independent optimizer parity)
+F9 independent intermotor network: 22/22 relations, 66/66 evidence bindings, bundle SHA PASS
+F9 scoped F6-F7-F8 maturity: independent interval PASS
+F9-Final version receipt: 5 producer fingerprints, 88 raw/normalized rows and artifact hashes PASS
+F9 MLP-ML functional network: nodes=33 points=3 supported=22 arcs=2
+F9 MLP-ML scoped maturity: [0.388889,0.722222], ED/RM unknown
+F9-Final versioned_experiment_v1 PASS: linux-release-100-versions-versioned
+F9 native capture: 88 samples T=[1.000000,1.000000]
+F9 native capture: 43 samples T=[1.000000,1.000000]
+F9 independent recovery: 88/88 observations, 73 explicit edges, exact SHA-256 PASS
+F9 independent analytic/algebraic checks: 66/66 PASS; MLP training decrease observed (not independent optimizer parity)
+F9 independent intermotor network: 22/22 relations, 66/66 evidence bindings, bundle SHA PASS
+F9 scoped F6-F7-F8 maturity: independent interval PASS
+F9-Final version receipt: 5 producer fingerprints, 88 raw/normalized rows and artifact hashes PASS
+F9 MLP-ML functional network: nodes=33 points=3 supported=22 arcs=2
+F9 MLP-ML scoped maturity: [0.388889,0.722222], ED/RM unknown
+F9-Final contract_compatible_v1 PASS: linux-release-100-versions-compatible
+F9 native capture: 88 samples T=[1.000000,1.000000]
+F9 native capture: 43 samples T=[1.000000,1.000000]
+F9 independent recovery: 88/88 observations, 73 explicit edges, exact SHA-256 PASS
+F9 MLP-ML functional network: nodes=33 points=3 supported=22 arcs=2
+F9 MLP-ML scoped maturity: [0.388889,0.722222], ED/RM unknown
+Traceback (most recent call last):
+  File "/tmp/adtrfinal/vMAR.ADTR/scripts/check_f9_reference.py", line 20, in <module>
+    for t,x in g['vMAR','decay','state'].items():close(x,math.exp(-t),4e-7);count+=1
+                                                 ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/adtrfinal/vMAR.ADTR/scripts/check_f9_reference.py", line 18, in close
+    def close(a,b,tol=1e-10):assert math.isclose(a,b,rel_tol=tol,abs_tol=tol),(a,b)
+                                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (0.9184321428571428, 0.9048374180359595)
+Traceback (most recent call last):
+  File "/tmp/adtrfinal/vMAR.ADTR/scripts/run_f9_final.py", line 46, in <module>
+    S.run([sys.executable,str(root/'scripts/check_f9_reference.py'),str(out)],check=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/opt/pyvenv/bin/python3', '/tmp/adtrfinal/vMAR.ADTR/scripts/check_f9_reference.py', '/tmp/adtrfinal/vMAR.ADTR/evidencia/F9_Final/runs/linux-release-100-versions-incompatible']' returned non-zero exit status 1.
+Missing sources (before compilation): /tmp/tmp182vn6bp/variant/missing/src/prototypes.c, /tmp/tmp182vn6bp/variant/missing/include/vmar_prototypes/calibration.h, /tmp/tmp182vn6bp/variant/missing/src/calibration.c, /tmp/tmp182vn6bp/variant/missing/src/recalibration.c, /tmp/tmp182vn6bp/variant/missing/include/vmar_prototypes/incremental.h, /tmp/tmp182vn6bp/variant/missing/src/incremental.c, /tmp/tmp182vn6bp/variant/missing/include/vmar_prototypes/recalibration.h, /tmp/tmp182vn6bp/variant/missing/include/vmar_prototypes/prototypes.h
+usage: run_f9_final.py [-h]
+                       [--mode {strict_replay_v1,versioned_experiment_v1,contract_compatible_v1}]
+                       [--engines ENGINES] [--prototypes PROTOTYPES]
+                       build run_id
+run_f9_final.py: error: run_id already exists; use a new identity
+ADTR-F9-Final version gates 6/6 PASS (strict rejection, two scoped accepts, numerical rejection, missing source, duplicate run id)

@@ -1,0 +1,22 @@
+Internal ctest changing into directory: /tmp/f6/asan
+Test project /tmp/f6/asan
+    Start 1: adtr_f2_contracts
+1/8 Test #1: adtr_f2_contracts ................   Passed    0.01 sec
+    Start 2: adtr_f3_dynamics
+2/8 Test #2: adtr_f3_dynamics .................   Passed    0.01 sec
+    Start 3: adtr_f4_ffi
+3/8 Test #3: adtr_f4_ffi ......................   Passed    0.01 sec
+    Start 4: adtr_f2_shared
+4/8 Test #4: adtr_f2_shared ...................   Passed    0.01 sec
+    Start 5: adtr_f3_shared
+5/8 Test #5: adtr_f3_shared ...................   Passed    0.01 sec
+    Start 6: adtr_f4_ffi_shared
+6/8 Test #6: adtr_f4_ffi_shared ...............   Passed    0.01 sec
+    Start 7: adtr_f6_maturity
+7/8 Test #7: adtr_f6_maturity .................   Passed    0.01 sec
+    Start 8: adtr_f6_maturity_shared
+8/8 Test #8: adtr_f6_maturity_shared ..........   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =   0.09 sec

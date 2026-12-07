@@ -1,9 +1,9 @@
 #include "fixture_f3.h"
-
-/* Assertions are part of the test contract, even for Release builds. */
 #ifdef NDEBUG
 #undef NDEBUG
 #endif
+
+
 #include <assert.h>
 #include <math.h>
 #include <stdio.h>

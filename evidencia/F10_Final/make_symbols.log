@@ -1,0 +1,1 @@
+Make shared symbol set 94/94 identical to CMake (nm -D --defined-only versus frozen F10_symbols.txt).

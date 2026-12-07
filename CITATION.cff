@@ -5,5 +5,6 @@ type: software
 authors:
   - family-names: More Valencia
     given-names: Rubén Alexander
-version: 0.3.0
+version: 1.0.0
 license: MIT
+repository-code: "https://github.com/RubenMoreValencia/vMAR.ADTR"
